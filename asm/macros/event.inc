@@ -811,6 +811,11 @@
 	trainerbattle LOCALID_NONE, \trainer, NULL, \lose_text, NULL, LOCALID_NONE, TRAINER_NONE, NULL, NULL, NULL, NULL, NULL, FALSE, TRUE, FALSE, FALSE, TRUE, FALSE, FALSE, TRUE
 	.endm
 
+	@ Starts the intro trainer battle (BATTLE_TYPE_FIRST_BATTLE)
+	.macro trainerbattle_introbattle trainer:req, lose_text:req
+	trainerbattle LOCALID_NONE, \trainer, NULL, \lose_text, NULL, LOCALID_NONE, TRAINER_NONE, NULL, NULL, NULL, NULL, NULL, FALSE, FALSE, FALSE, FALSE, TRUE, FALSE, TRUE, TRUE, RIVAL_BATTLE_TUTORIAL
+	.endm
+
 	@ Starts a double battle with the player against two trainers
 	@ Takes two trainers and defeat text for each
 	.macro trainerbattle_two_trainers trainer_a:req, lose_text_a:req, trainer_b:req, lose_text_b:req
@@ -1760,9 +1765,14 @@
 	.byte SCR_OP_SIGNMSG
 	.endm
 
-	@ Ends the effects of signmsg, returning message box frames to normal.
+	@ Ends the effects of signmsg or internalmsg, returning message box frames to normal.
 	.macro normalmsg
 	.byte SCR_OP_NORMALMSG
+	.endm
+
+	@ After using this command, all standard message boxes will use the internal monologue frame.
+	.macro internalmsg
+	.byte SCR_OP_INTERNALMSG
 	.endm
 
 	@ Used only in FireRed/LeafGreen, does nothing in Emerald.

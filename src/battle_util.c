@@ -5723,6 +5723,8 @@ enum Obedience GetAttackerObedienceForAction(void)
         return OBEYS;
     if (HasAnyBattleFlags(BATTLE_TYPE_FRONTIER))
         return OBEYS;
+    if (HasAnyBattleFlags(BATTLE_TYPE_FIRST_BATTLE))
+        return OBEYS;
     if (HasAnyBattleFlags(BATTLE_TYPE_RECORDED))
         return OBEYS;
     if (B_OBEDIENCE_MECHANICS < GEN_8 && !IsOtherTrainer(gBattleMons[gBattlerAttacker].otId, gBattleMons[gBattlerAttacker].otName))

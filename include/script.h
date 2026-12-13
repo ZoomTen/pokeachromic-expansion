@@ -105,6 +105,7 @@ bool32 Script_MatchesSpecial(const u8 *script, void *funcPtr);
 void SetMovingNpcId(u16 npcId);
 
 extern u8 gMsgIsSignPost;
+extern u8 gMsgIsInternalDialog;
 extern u8 gMsgBoxIsCancelable;
 
 /* Script effects analysis.

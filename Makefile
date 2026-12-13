@@ -1,12 +1,12 @@
 GAME_VERSION ?= EMERALD
-TITLE        ?= POKEMON EMER
-GAME_CODE    ?= BPEE
-BUILD_NAME   ?= emerald
+TITLE        ?= POKEACHROMIC
+GAME_CODE    ?= BPAE
+BUILD_NAME   ?= achromic
 MAP_VERSION  ?= emerald
 
 # GBA rom header
 MAKER_CODE  := 01
-REVISION    := 0
+REVISION    := 1
 KEEP_TEMPS  ?= 0
 
 # `File name`.gba

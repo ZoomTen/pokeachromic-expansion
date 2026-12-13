@@ -2070,6 +2070,10 @@ const u16 gTradeMenuMonBox_Tilemap[] = INCBIN_U16("graphics/trade/menu_mon_box.b
 const u16 gMessageBox_Pal[] = INCGFX_U16("graphics/text_window/message_box.png", ".gbapal");
 const u8 gMessageBox_Gfx[] = INCGFX_U8("graphics/text_window/message_box.png", ".4bpp");
 const u8 gSignpostWindow_Gfx[] = INCGFX_U8("graphics/text_window/signpost.png", ".4bpp");
+const u16 gRGStdFrameAltBox_Pal[] = INCGFX_U16("graphics/text_window/frame-achr-special.png", ".gbapal");
+const u8 gRGStdFrameAltBox_Gfx[] = INCGFX_U8("graphics/text_window/frame-achr-special.png", ".4bpp");
+const u16 gACHRIntMessageBox_Pal[] = INCGFX_U16("graphics/text_window/achromic_internal_message_box.png", ".gbapal");
+const u8 gACHRIntMessageBox_Gfx[] = INCGFX_U8("graphics/text_window/achromic_internal_message_box.png", ".4bpp");
 
 const u32 gWallpaperIcon_Cross[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/icons/cross.png", ".4bpp.smol");
 const u32 gWallpaperIcon_Bolt[] = INCGFX_U32("graphics/pokemon_storage/wallpapers/icons/bolt.png", ".4bpp.smol");

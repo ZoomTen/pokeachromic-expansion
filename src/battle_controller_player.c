@@ -1921,6 +1921,9 @@ static enum TrainerPicID PlayerGetTrainerBackPicId(void)
 {
     enum TrainerPicID trainerPicId;
 
+    if (HasAnyBattleFlags(BATTLE_TYPE_FIRST_BATTLE))
+        return TRAINER_PIC_RED;
+
     if (HasAnyBattleFlags(BATTLE_TYPE_LINK))
         trainerPicId = LinkPlayerGetTrainerPicId(GetMultiplayerId());
     else

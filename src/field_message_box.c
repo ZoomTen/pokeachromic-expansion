@@ -35,6 +35,8 @@ static void Task_DrawFieldMessage(u8 taskId)
     case 0:
         if (gMsgIsSignPost)
             LoadSignPostWindowFrameGfx();
+        else if (gMsgIsInternalDialog)
+            LoadInternalDialogWindowFrameGfx();
         else
             LoadMessageBoxAndBorderGfx();
         task->tState++;

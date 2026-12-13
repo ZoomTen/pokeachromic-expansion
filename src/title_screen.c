@@ -360,6 +360,7 @@ static const struct CompressedSpriteSheet sPokemonLogoShineSpriteSheet[] =
 #define tPointless  data[2] // Incremented but never used to do anything.
 #define tBg2Y       data[3]
 #define tBg1Y       data[4]
+#define tWaitCry    data[7]
 
 // Sprite data for sVersionBannerLeftSpriteTemplate / sVersionBannerRightSpriteTemplate
 #define sAlphaBlendIdx data[0]
@@ -772,17 +773,40 @@ static void Task_TitleScreenPhase2(u8 taskId)
     gTasks[taskId].data[6] = 6;  // Unused
 }
 
+void DoTitleScroll(u8 taskId)
+{
+    SetGpuReg(REG_OFFSET_BG2Y_L, 0);
+    SetGpuReg(REG_OFFSET_BG2Y_H, 0);
+    if (++gTasks[taskId].tCounter & 1)
+    {
+        gTasks[taskId].tBg1Y++;
+        gBattle_BG1_Y = gTasks[taskId].tBg1Y / 2;
+        gBattle_BG1_X = 0;
+    }
+    UpdateLegendaryMarkingColor(gTasks[taskId].tCounter);
+}
+
 // Show Rayquaza silhouette and process main title screen input
 static void Task_TitleScreenPhase3(u8 taskId)
 {
+    DoTitleScroll(taskId);
+
     if (QUICKSTART && JOY_NEW(SELECT_BUTTON))
         Quickstart();
 
-    if (JOY_NEW(A_BUTTON) || JOY_NEW(START_BUTTON))
+    if (gTasks[taskId].tWaitCry)
     {
+        if (IsCryFinished())
+        {
+            BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
+            SetMainCallback2(CB2_GoToMainMenu);
+        }
+    }
+    else if (JOY_NEW(A_BUTTON) || JOY_NEW(START_BUTTON))
+    {
+        PlayCry_Normal(SPECIES_NECROZMA, 0);
         FadeOutBGM(4);
-        BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_WHITEALPHA);
-        SetMainCallback2(CB2_GoToMainMenu);
+        gTasks[taskId].tWaitCry = TRUE;
     }
     else if (JOY_HELD(CLEAR_SAVE_BUTTON_COMBO) == CLEAR_SAVE_BUTTON_COMBO)
     {
@@ -803,15 +827,6 @@ static void Task_TitleScreenPhase3(u8 taskId)
     }
     else
     {
-        SetGpuReg(REG_OFFSET_BG2Y_L, 0);
-        SetGpuReg(REG_OFFSET_BG2Y_H, 0);
-        if (++gTasks[taskId].tCounter & 1)
-        {
-            gTasks[taskId].tBg1Y++;
-            gBattle_BG1_Y = gTasks[taskId].tBg1Y / 2;
-            gBattle_BG1_X = 0;
-        }
-        UpdateLegendaryMarkingColor(gTasks[taskId].tCounter);
         if ((gMPlayInfo_BGM.status & 0xFFFF) == 0)
         {
             BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_WHITEALPHA);

@@ -276,7 +276,7 @@ u64 GetAiFlags(u16 trainerId, enum BattlerId battler)
             flags = AI_FLAG_SAFARI;
         else if (HasAnyBattleFlags(BATTLE_TYPE_ROAMER))
             flags = AI_FLAG_ROAMING;
-        else if (HasAnyBattleFlags(BATTLE_TYPE_FIRST_BATTLE))
+        else if (HasAnyBattleFlags(BATTLE_TYPE_FIRST_BATTLE) && !HasAnyBattleFlags(BATTLE_TYPE_TRAINER))
             flags = AI_FLAG_FIRST_BATTLE;
         else if (HasAnyBattleFlags(BATTLE_TYPE_FACTORY))
             flags = GetAiScriptsInBattleFactory();

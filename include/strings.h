@@ -205,10 +205,18 @@ extern const u8 gText_Birch_Welcome[];
 extern const u8 gText_ThisIsAPokemon[];
 extern const u8 gText_Birch_MainSpeech[];
 extern const u8 gText_Birch_AndYouAre[];
+extern const u8 gText_Birch_RijonChampion[];
 extern const u8 gText_Birch_BoyOrGirl[];
 extern const u8 gText_Birch_WhatsYourName[];
 extern const u8 gText_Birch_SoItsPlayer[];
-extern const u8 gText_Birch_YourePlayer[];
+extern const u8 gText_Birch_YoureMomPlayer[];
+extern const u8 gText_Birch_YoureMomFemale[];
+extern const u8 gText_Birch_YoureDadPlayer[];
+extern const u8 gText_Birch_YoureDadFemale[];
+extern const u8 gText_Birch_CloseFriends[];
+extern const u8 gText_Birch_Erwin[];
+extern const u8 gText_Birch_PlayerRivalGirl[];
+extern const u8 gText_Birch_PlayerRivalBoy[];
 extern const u8 gText_Birch_AreYouReady[];
 
 extern const u8 gText_BirchInTrouble[];
@@ -2094,6 +2102,8 @@ extern const u8 gText_Earthbadge[];
 
 extern const u8 gText_Boy[];
 extern const u8 gText_Girl[];
+extern const u8 gText_BirchMom[];
+extern const u8 gText_BirchDad[];
 
 
 #endif // GUARD_STRINGS_H

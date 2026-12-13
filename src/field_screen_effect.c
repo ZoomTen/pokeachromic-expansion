@@ -68,6 +68,8 @@ static const u8 sText_PlayerScurriedBackHome[] = _("{PLAYER} scurried back home,
 static const u8 sText_PlayerRegroupCenter[] = _("{PLAYER} scurried to a POKéMON CENTER,\nto regroup and reconsider the battle\nstrategy…\p");
 static const u8 sText_PlayerRegroupHome[] = _("{PLAYER} scurried back home, to regroup\nand reconsider the battle strategy…\p");
 
+static void Task_BarnDoorWipeChild(u8 taskId);
+
 // data[0] is used universally by tasks in this file as a state for switches
 #define tState       data[0]
 
@@ -100,11 +102,13 @@ void WarpFadeInScreen(void)
     {
     case 0:
         FillPalBufferBlack();
-        FadeScreen(FADE_FROM_BLACK, 0);
+        if (!FlagGet(FLAG_SYS_PREVENT_MAP_FADE))
+            FadeScreen(FADE_FROM_BLACK, 0);
         break;
     case 1:
         FillPalBufferWhite();
-        FadeScreen(FADE_FROM_WHITE, 0);
+        if (!FlagGet(FLAG_SYS_PREVENT_MAP_FADE))
+            FadeScreen(FADE_FROM_WHITE, 0);
     }
 }
 
@@ -126,10 +130,12 @@ void WarpFadeOutScreen(void)
     switch (GetMapPairFadeToType(currentMapType, GetDestinationWarpMapHeader()->mapType))
     {
     case 0:
-        FadeScreen(FADE_TO_BLACK, 0);
+        if (!FlagGet(FLAG_SYS_PREVENT_MAP_FADE))
+            FadeScreen(FADE_TO_BLACK, 0);
         break;
     case 1:
-        FadeScreen(FADE_TO_WHITE, 0);
+        if (!FlagGet(FLAG_SYS_PREVENT_MAP_FADE))
+            FadeScreen(FADE_TO_WHITE, 0);
     }
 }
 
@@ -347,6 +353,9 @@ static void Task_ExitDoor(u8 taskId)
     s16 *x = &task->data[2];
     s16 *y = &task->data[3];
 
+    if (task->tState == 0)
+        task->tState = 5;
+
     switch (task->tState)
     {
     case 0:
@@ -392,6 +401,51 @@ static void Task_ExitDoor(u8 taskId)
             UnlockPlayerFieldControls();
 
         DestroyTask(taskId);
+        break;
+    case 5:
+        HideNPCFollower();
+        SetPlayerVisibility(FALSE);
+        FreezeObjectEvents();
+        DoOutwardBarnDoorWipe();
+        WarpFadeInScreen();
+        task->tState = 6;
+        break;
+    case 6:
+        task->data[15]++;
+        if (task->data[15] == 25)
+        {
+            PlayerGetDestCoords(x, y);
+            PlaySE(GetDoorSoundEffect(*x, *y));
+            FieldAnimateDoorOpen(*x, *y);
+            task->tState = 7;
+        }
+        break;
+    case 7:
+        if (!FieldIsDoorAnimationRunning())
+        {
+            PlayerGetDestCoords(&task->data[12], &task->data[13]);
+            SetPlayerVisibility(TRUE);
+            ObjectEventSetHeldMovement(&gObjectEvents[GetObjectEventIdByLocalIdAndMap(LOCALID_PLAYER, 0, 0)], MOVEMENT_ACTION_WALK_NORMAL_DOWN);
+            task->tState = 8;
+        }
+        break;
+    case 8:
+        task->data[14]++;
+        if (task->data[14] == 14)
+        {
+            FieldAnimateDoorClose(task->data[12], task->data[13]);
+            task->tState = 9;
+        }
+        break;
+    case 9:
+        if (FieldFadeTransitionBackgroundEffectIsFinished() && IsFreezeObjectAndPlayerFinished() && !FieldIsDoorAnimationRunning() && !FuncIsActiveTask(Task_BarnDoorWipe))
+        {
+            ObjectEventClearHeldMovementIfFinished(&gObjectEvents[GetObjectEventIdByLocalIdAndMap(LOCALID_PLAYER, 0, 0)]);
+            FollowerNPC_SetIndicatorToComeOutDoor();
+            FollowerNPC_WarpSetEnd();
+            UnfreezeObjectEvents();
+            task->tState = 4;
+        }
         break;
     }
 }
@@ -1735,4 +1789,139 @@ bool32 IsDirectionalStairWarpMetatileBehavior(u16 metatileBehavior, enum Directi
             return TRUE;
     }
     return FALSE;
+}
+
+#define tState data[9]
+#define tDirection data[10]
+#define DIR_WIPE_IN 0 // From edges to center.
+#define DIR_WIPE_OUT 1 // From center to edges.
+#define tChildOffset data[0]
+
+void DoInwardBarnDoorFade(void)
+{
+    u8 taskId = CreateTask(Task_BarnDoorWipe, 80);
+    gTasks[taskId].tDirection = DIR_WIPE_IN;
+}
+
+void DoOutwardBarnDoorWipe(void)
+{
+    u8 taskId = CreateTask(Task_BarnDoorWipe, 80);
+    gTasks[taskId].tDirection = DIR_WIPE_OUT;
+}
+
+static void BarnDoorWipeSaveGpuRegs(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+    data[0] = GetGpuReg(REG_OFFSET_DISPCNT);
+    data[1] = GetGpuReg(REG_OFFSET_WININ);
+    data[2] = GetGpuReg(REG_OFFSET_WINOUT);
+    data[3] = GetGpuReg(REG_OFFSET_BLDCNT);
+    data[4] = GetGpuReg(REG_OFFSET_BLDALPHA);
+    data[5] = GetGpuReg(REG_OFFSET_WIN0H);
+    data[6] = GetGpuReg(REG_OFFSET_WIN0V);
+    data[7] = GetGpuReg(REG_OFFSET_WIN1H);
+    data[8] = GetGpuReg(REG_OFFSET_WIN1V);
+}
+
+static void BarnDoorWipeLoadGpuRegs(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+    SetGpuReg(REG_OFFSET_DISPCNT, data[0]);
+    SetGpuReg(REG_OFFSET_WININ, data[1]);
+    SetGpuReg(REG_OFFSET_WINOUT, data[2]);
+    SetGpuReg(REG_OFFSET_BLDCNT, data[3]);
+    SetGpuReg(REG_OFFSET_BLDALPHA, data[4]);
+    SetGpuReg(REG_OFFSET_WIN0H, data[5]);
+    SetGpuReg(REG_OFFSET_WIN0V, data[6]);
+    SetGpuReg(REG_OFFSET_WIN1H, data[7]);
+    SetGpuReg(REG_OFFSET_WIN1V, data[8]);
+}
+
+void Task_BarnDoorWipe(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+    switch (tState)
+    {
+    case 0:
+        BarnDoorWipeSaveGpuRegs(taskId);
+        SetGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON);
+        SetGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_WIN1_ON);
+        if (data[10] == 0)
+        {
+            SetGpuReg(REG_OFFSET_WIN0H, WIN_RANGE(0, 0));
+            SetGpuReg(REG_OFFSET_WIN1H, WIN_RANGE(240, 255));
+            SetGpuReg(REG_OFFSET_WIN0V, WIN_RANGE(0, 255));
+            SetGpuReg(REG_OFFSET_WIN1V, WIN_RANGE(0, 255));
+        }
+        else
+        {
+            SetGpuReg(REG_OFFSET_WIN0H, WIN_RANGE(0, 120));
+            SetGpuReg(REG_OFFSET_WIN0V, WIN_RANGE(0, 255));
+            SetGpuReg(REG_OFFSET_WIN1H, WIN_RANGE(120, 255));
+            SetGpuReg(REG_OFFSET_WIN1V, WIN_RANGE(0, 255));
+        }
+        SetGpuReg(REG_OFFSET_WININ, 0);
+        SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG_ALL | WINOUT_WIN01_OBJ | WINOUT_WIN01_CLR);
+        tState = 1;
+        break;
+    case 1:
+        CreateTask(Task_BarnDoorWipeChild, 80);
+        tState = 2;
+        break;
+    case 2:
+        if (!FuncIsActiveTask(Task_BarnDoorWipeChild))
+            tState = 3;
+        break;
+    case 3:
+        BarnDoorWipeLoadGpuRegs(taskId);
+        DestroyTask(taskId);
+        break;
+    }
+}
+
+static void Task_BarnDoorWipeChild(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+    u8 parentTaskId = FindTaskIdByFunc(Task_BarnDoorWipe);
+    s16 lhs, rhs;
+    if (gTasks[parentTaskId].tDirection == DIR_WIPE_IN)
+    {
+        lhs = tChildOffset;
+        rhs = 240 - tChildOffset;
+        if (lhs > 120)
+        {
+            DestroyTask(taskId);
+            return;
+        }
+    }
+    else
+    {
+        lhs = 120 - tChildOffset;
+        rhs = 120 + tChildOffset;
+        if (lhs < 0)
+        {
+            DestroyTask(taskId);
+            return;
+        }
+    }
+    SetGpuReg(REG_OFFSET_WIN0H, WIN_RANGE(0, lhs));
+    SetGpuReg(REG_OFFSET_WIN1H, WIN_RANGE(rhs, 240));
+    if (lhs <= 89)
+        tChildOffset += 4;
+    else
+        tChildOffset += 2;
+}
+
+#undef tState
+#undef tDirection
+#undef DIR_WIPE_IN
+#undef DIR_WIPE_OUT
+#undef tChildOffset
+
+bool32 FieldFadeTransitionBackgroundEffectIsFinished(void)
+{
+    if (WaitForWeatherFadeIn() == TRUE)
+        return TRUE;
+    else
+        return FALSE;
 }

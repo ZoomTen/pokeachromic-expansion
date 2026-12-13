@@ -280,7 +280,8 @@ static void CreateBattleStartTask(enum BattleTransition transition, u16 song)
     u8 taskId = CreateTask(Task_BattleStart, 1);
 
     gTasks[taskId].tTransition = transition;
-    PlayMapChosenOrBattleBGM(song);
+    if (!(gBattleTypeFlags & BATTLE_TYPE_FIRST_BATTLE))
+        PlayMapChosenOrBattleBGM(song);
 }
 
 static void Task_BattleStart_Debug(u8 taskId)
@@ -315,7 +316,8 @@ static void CreateBattleStartTask_Debug(u8 transition, u16 song)
     u8 taskId = CreateTask(Task_BattleStart_Debug, 1);
 
     gTasks[taskId].tTransition = transition;
-    PlayMapChosenOrBattleBGM(song);
+    if (!(gBattleTypeFlags & BATTLE_TYPE_FIRST_BATTLE))
+        PlayMapChosenOrBattleBGM(song);
 }
 
 #undef tState
@@ -1226,7 +1228,7 @@ static void BattleSetup_ConfigureTrainerBattle(TrainerBattleParameter *battlePar
 
     PUSH       (EventSnippet_Lock)
     PUSH_IF_SET(EventSnippet_FacePlayer, battleParams->params.facePlayer)
-    PUSH       (EventSnippet_RevealTrainer)
+    PUSH_IF_SET(EventSnippet_RevealTrainer, gSpecialVar_LastTalked != LOCALID_NONE)
 
     bool32 isTrainerDefeated = !battleParams->params.skipFlagCheck && GetTrainerFlag();
 

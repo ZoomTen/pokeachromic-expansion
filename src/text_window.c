@@ -11,45 +11,55 @@ static const u16 sStdTextWindow_Gfx[]  = INCGFX_U16("graphics/text_window/std.pn
 
 const u8 gTextWindowFrame1_Gfx[] = INCGFX_U8("graphics/text_window/1.png", ".4bpp");
 static const u8 sTextWindowFrame2_Gfx[] = INCGFX_U8("graphics/text_window/2.png", ".4bpp");
-static const u8 sTextWindowFrame3_Gfx[] = INCGFX_U8("graphics/text_window/3.png", ".4bpp");
-static const u8 sTextWindowFrame4_Gfx[] = INCGFX_U8("graphics/text_window/4.png", ".4bpp");
-static const u8 sTextWindowFrame5_Gfx[] = INCGFX_U8("graphics/text_window/5.png", ".4bpp");
-static const u8 sTextWindowFrame6_Gfx[] = INCGFX_U8("graphics/text_window/6.png", ".4bpp");
-static const u8 sTextWindowFrame7_Gfx[] = INCGFX_U8("graphics/text_window/7.png", ".4bpp");
-static const u8 sTextWindowFrame8_Gfx[] = INCGFX_U8("graphics/text_window/8.png", ".4bpp");
-static const u8 sTextWindowFrame9_Gfx[] = INCGFX_U8("graphics/text_window/9.png", ".4bpp");
-static const u8 sTextWindowFrame10_Gfx[] = INCGFX_U8("graphics/text_window/10.png", ".4bpp");
-static const u8 sTextWindowFrame11_Gfx[] = INCGFX_U8("graphics/text_window/11.png", ".4bpp");
-static const u8 sTextWindowFrame12_Gfx[] = INCGFX_U8("graphics/text_window/12.png", ".4bpp");
-static const u8 sTextWindowFrame13_Gfx[] = INCGFX_U8("graphics/text_window/13.png", ".4bpp");
-static const u8 sTextWindowFrame14_Gfx[] = INCGFX_U8("graphics/text_window/14.png", ".4bpp");
-static const u8 sTextWindowFrame15_Gfx[] = INCGFX_U8("graphics/text_window/15.png", ".4bpp");
-static const u8 sTextWindowFrame16_Gfx[] = INCGFX_U8("graphics/text_window/16.png", ".4bpp");
-static const u8 sTextWindowFrame17_Gfx[] = INCGFX_U8("graphics/text_window/17.png", ".4bpp");
-static const u8 sTextWindowFrame18_Gfx[] = INCGFX_U8("graphics/text_window/18.png", ".4bpp");
-static const u8 sTextWindowFrame19_Gfx[] = INCGFX_U8("graphics/text_window/19.png", ".4bpp");
-static const u8 sTextWindowFrame20_Gfx[] = INCGFX_U8("graphics/text_window/20.png", ".4bpp");
+static const u8 sTextWindowFrame3_Gfx[] = INCGFX_U8("graphics/text_window/2a.png", ".4bpp");
+static const u8 sTextWindowFrame4_Gfx[] = INCGFX_U8("graphics/text_window/3.png", ".4bpp");
+static const u8 sTextWindowFrame5_Gfx[] = INCGFX_U8("graphics/text_window/3a.png", ".4bpp");
+static const u8 sTextWindowFrame6_Gfx[] = INCGFX_U8("graphics/text_window/4.png", ".4bpp");
+static const u8 sTextWindowFrame7_Gfx[] = INCGFX_U8("graphics/text_window/5.png", ".4bpp");
+static const u8 sTextWindowFrame8_Gfx[] = INCGFX_U8("graphics/text_window/5b.png", ".4bpp");
+static const u8 sTextWindowFrame9_Gfx[] = INCGFX_U8("graphics/text_window/5c.png", ".4bpp");
+static const u8 sTextWindowFrame10_Gfx[] = INCGFX_U8("graphics/text_window/frame-solid-hot-pink.png", ".4bpp");
+static const u8 sTextWindowFrame11_Gfx[] = INCGFX_U8("graphics/text_window/6.png", ".4bpp");
+static const u8 sTextWindowFrame12_Gfx[] = INCGFX_U8("graphics/text_window/7.png", ".4bpp");
+static const u8 sTextWindowFrame13_Gfx[] = INCGFX_U8("graphics/text_window/8.png", ".4bpp");
+static const u8 sTextWindowFrame14_Gfx[] = INCGFX_U8("graphics/text_window/10.png", ".4bpp");
+static const u8 sTextWindowFrame15_Gfx[] = INCGFX_U8("graphics/text_window/11.png", ".4bpp");
+static const u8 sTextWindowFrame16_Gfx[] = INCGFX_U8("graphics/text_window/12.png", ".4bpp");
+static const u8 sTextWindowFrame17_Gfx[] = INCGFX_U8("graphics/text_window/13.png", ".4bpp");
+static const u8 sTextWindowFrame18_Gfx[] = INCGFX_U8("graphics/text_window/14.png", ".4bpp");
+static const u8 sTextWindowFrame19_Gfx[] = INCGFX_U8("graphics/text_window/15.png", ".4bpp");
+static const u8 sTextWindowFrame20_Gfx[] = INCGFX_U8("graphics/text_window/16.png", ".4bpp");
+static const u8 sTextWindowFrame21_Gfx[] = INCGFX_U8("graphics/text_window/17.png", ".4bpp");
+static const u8 sTextWindowFrame22_Gfx[] = INCGFX_U8("graphics/text_window/18.png", ".4bpp");
+static const u8 sTextWindowFrame23_Gfx[] = INCGFX_U8("graphics/text_window/frame-yellow-dot-stripe.png", ".4bpp");
+static const u8 sTextWindowFrame24_Gfx[] = INCGFX_U8("graphics/text_window/frame-blue-dot-stripe.png", ".4bpp");
+static const u8 sTextWindowFrame25_Gfx[] = INCGFX_U8("graphics/text_window/20.png", ".4bpp");
 
 const u16 gTextWindowFrame1_Pal[] = INCGFX_U16("graphics/text_window/1.png", ".gbapal");
 static const u16 sTextWindowFrame2_Pal[] = INCGFX_U16("graphics/text_window/2.png", ".gbapal");
-static const u16 sTextWindowFrame3_Pal[] = INCGFX_U16("graphics/text_window/3.png", ".gbapal");
-static const u16 sTextWindowFrame4_Pal[] = INCGFX_U16("graphics/text_window/4.png", ".gbapal");
-static const u16 sTextWindowFrame5_Pal[] = INCGFX_U16("graphics/text_window/5.png", ".gbapal");
-static const u16 sTextWindowFrame6_Pal[] = INCGFX_U16("graphics/text_window/6.png", ".gbapal");
-static const u16 sTextWindowFrame7_Pal[] = INCGFX_U16("graphics/text_window/7.png", ".gbapal");
-static const u16 sTextWindowFrame8_Pal[] = INCGFX_U16("graphics/text_window/8.png", ".gbapal");
-static const u16 sTextWindowFrame9_Pal[] = INCGFX_U16("graphics/text_window/9.png", ".gbapal");
-static const u16 sTextWindowFrame10_Pal[] = INCGFX_U16("graphics/text_window/10.png", ".gbapal");
-static const u16 sTextWindowFrame11_Pal[] = INCGFX_U16("graphics/text_window/11.png", ".gbapal");
-static const u16 sTextWindowFrame12_Pal[] = INCGFX_U16("graphics/text_window/12.png", ".gbapal");
-static const u16 sTextWindowFrame13_Pal[] = INCGFX_U16("graphics/text_window/13.png", ".gbapal");
-static const u16 sTextWindowFrame14_Pal[] = INCGFX_U16("graphics/text_window/14.png", ".gbapal");
-static const u16 sTextWindowFrame15_Pal[] = INCGFX_U16("graphics/text_window/15.png", ".gbapal");
-static const u16 sTextWindowFrame16_Pal[] = INCGFX_U16("graphics/text_window/16.png", ".gbapal");
-static const u16 sTextWindowFrame17_Pal[] = INCGFX_U16("graphics/text_window/17.png", ".gbapal");
-static const u16 sTextWindowFrame18_Pal[] = INCGFX_U16("graphics/text_window/18.png", ".gbapal");
-static const u16 sTextWindowFrame19_Pal[] = INCGFX_U16("graphics/text_window/19.png", ".gbapal");
-static const u16 sTextWindowFrame20_Pal[] = INCGFX_U16("graphics/text_window/20.png", ".gbapal");
+static const u16 sTextWindowFrame3_Pal[] = INCGFX_U16("graphics/text_window/2a.png", ".gbapal");
+static const u16 sTextWindowFrame4_Pal[] = INCGFX_U16("graphics/text_window/3.png", ".gbapal");
+static const u16 sTextWindowFrame5_Pal[] = INCGFX_U16("graphics/text_window/3a.png", ".gbapal");
+static const u16 sTextWindowFrame6_Pal[] = INCGFX_U16("graphics/text_window/4.png", ".gbapal");
+static const u16 sTextWindowFrame7_Pal[] = INCGFX_U16("graphics/text_window/5.png", ".gbapal");
+static const u16 sTextWindowFrame8_Pal[] = INCGFX_U16("graphics/text_window/5b.png", ".gbapal");
+static const u16 sTextWindowFrame9_Pal[] = INCGFX_U16("graphics/text_window/5c.png", ".gbapal");
+static const u16 sTextWindowFrame10_Pal[] = INCGFX_U16("graphics/text_window/frame-solid-hot-pink.png", ".gbapal");
+static const u16 sTextWindowFrame11_Pal[] = INCGFX_U16("graphics/text_window/6.png", ".gbapal");
+static const u16 sTextWindowFrame12_Pal[] = INCGFX_U16("graphics/text_window/7.png", ".gbapal");
+static const u16 sTextWindowFrame13_Pal[] = INCGFX_U16("graphics/text_window/8.png", ".gbapal");
+static const u16 sTextWindowFrame14_Pal[] = INCGFX_U16("graphics/text_window/10.png", ".gbapal");
+static const u16 sTextWindowFrame15_Pal[] = INCGFX_U16("graphics/text_window/11.png", ".gbapal");
+static const u16 sTextWindowFrame16_Pal[] = INCGFX_U16("graphics/text_window/12.png", ".gbapal");
+static const u16 sTextWindowFrame17_Pal[] = INCGFX_U16("graphics/text_window/13.png", ".gbapal");
+static const u16 sTextWindowFrame18_Pal[] = INCGFX_U16("graphics/text_window/14.png", ".gbapal");
+static const u16 sTextWindowFrame19_Pal[] = INCGFX_U16("graphics/text_window/15.png", ".gbapal");
+static const u16 sTextWindowFrame20_Pal[] = INCGFX_U16("graphics/text_window/16.png", ".gbapal");
+static const u16 sTextWindowFrame21_Pal[] = INCGFX_U16("graphics/text_window/17.png", ".gbapal");
+static const u16 sTextWindowFrame22_Pal[] = INCGFX_U16("graphics/text_window/18.png", ".gbapal");
+static const u16 sTextWindowFrame23_Pal[] = INCGFX_U16("graphics/text_window/frame-yellow-dot-stripe.png", ".gbapal");
+static const u16 sTextWindowFrame24_Pal[] = INCGFX_U16("graphics/text_window/frame-blue-dot-stripe.png", ".gbapal");
+static const u16 sTextWindowFrame25_Pal[] = INCGFX_U16("graphics/text_window/20.png", ".gbapal");
 
 static const u16 sTextWindowPalettes[][16] =
 {
@@ -81,7 +91,12 @@ static const struct TilesPal sWindowFrames[WINDOW_FRAMES_COUNT] =
     {sTextWindowFrame17_Gfx, sTextWindowFrame17_Pal},
     {sTextWindowFrame18_Gfx, sTextWindowFrame18_Pal},
     {sTextWindowFrame19_Gfx, sTextWindowFrame19_Pal},
-    {sTextWindowFrame20_Gfx, sTextWindowFrame20_Pal}
+    {sTextWindowFrame20_Gfx, sTextWindowFrame20_Pal},
+    {sTextWindowFrame21_Gfx, sTextWindowFrame21_Pal},
+    {sTextWindowFrame22_Gfx, sTextWindowFrame22_Pal},
+    {sTextWindowFrame23_Gfx, sTextWindowFrame23_Pal},
+    {sTextWindowFrame24_Gfx, sTextWindowFrame24_Pal},
+    {sTextWindowFrame25_Gfx, sTextWindowFrame25_Pal}
 };
 
 static const u16 sTextWindowDexNavFrame[] = INCGFX_U16("graphics/text_window/dexnav_pal.pal", ".gbapal");
@@ -119,6 +134,11 @@ void LoadUserWindowBorderGfx_(u8 windowId, u16 destOffset, u8 palOffset)
     LoadUserWindowBorderGfx(windowId, destOffset, palOffset);
 }
 
+void LoadAlternateWindowBorderGfx_(u8 windowId, u16 destOffset, u8 palOffset)
+{
+    LoadUserWindowBorderGfx(windowId, destOffset, palOffset);
+}
+
 void LoadWindowGfx(u8 windowId, u8 frameId, u16 destOffset, u8 palOffset)
 {
     LoadBgTiles(GetWindowAttribute(windowId, WINDOW_BG), sWindowFrames[frameId].tiles, 0x120, destOffset);
@@ -128,6 +148,18 @@ void LoadWindowGfx(u8 windowId, u8 frameId, u16 destOffset, u8 palOffset)
 void LoadUserWindowBorderGfx(u8 windowId, u16 destOffset, u8 palOffset)
 {
     LoadWindowGfx(windowId, gSaveBlock2Ptr->optionsWindowFrameType, destOffset, palOffset);
+}
+
+void LoadAlternateWindowBorderGfx(u8 bg, u16 destOffset, u8 palOffset)
+{
+    LoadBgTiles(bg, gRGStdFrameAltBox_Gfx, 0x120, destOffset);
+    LoadPalette(gRGStdFrameAltBox_Pal, palOffset, PLTT_SIZE_4BPP);
+}
+
+void LoadInternalDialogWindowFrameTilesAndPal(u8 windowId, u16 destOffset, u8 palOffset)
+{
+    LoadBgTiles(GetWindowAttribute(windowId, WINDOW_BG), gACHRIntMessageBox_Gfx, 0x1C0, destOffset);
+    LoadPalette(gACHRIntMessageBox_Pal, palOffset, PLTT_SIZE_4BPP);
 }
 
 void DrawTextBorderOuter(u8 windowId, u16 tileNum, u8 palNum)
