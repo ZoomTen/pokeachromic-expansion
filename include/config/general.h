@@ -43,11 +43,9 @@
 #define BUGFIX
 
 // Various undefined behavior bugs may or may not prevent compilation with
-// newer compilers. So always fix them when using a modern compiler.
-#if MODERN || defined(BUGFIX)
+// newer compilers, so always fix them.
 #ifndef UBFIX
 #define UBFIX
-#endif
 #endif
 
 // Compatibility definition for other projects to detect pokeemerald-expansion

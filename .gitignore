@@ -23,7 +23,6 @@
 *.fwjpnfont
 sound/**/*.bin
 sound/songs/midi/*.s
-tools/agbcc
 tools/compresSmol/
 *.map
 *.bat
@@ -72,3 +71,4 @@ __pycache__
 .map_version
 memory
 compile_commands.json
+.cache/
