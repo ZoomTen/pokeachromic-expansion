@@ -1,0 +1,80 @@
+{
+  "id": "MAP_LAKES_ENTRANCE",
+  "name": "LakesEntrance",
+  "layout": "LAYOUT_LAKES_ENTRANCE",
+  "music": "MUS_RG_GAME_CORNER",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_NONE",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_TOWN",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_SOUTH_RIJON_GATE",
+      "offset": -4,
+      "direction": "up"
+    },
+    {
+      "map": "MAP_SIX_ISLAND_WATER_PATH",
+      "offset": 20,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_SIX_ISLAND_OUTCAST_ISLAND",
+      "offset": 0,
+      "direction": "right"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 14,
+      "y": 21,
+      "elevation": 0,
+      "dest_map": "MAP_SAFFRON_CITY_COPYCATS_HOUSE_1F",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 9,
+      "y": 3,
+      "elevation": 0,
+      "dest_map": "MAP_SEVEN_ISLAND_POKEMON_CENTER_1F",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 20,
+      "y": 26,
+      "elevation": 0,
+      "dest_map": "MAP_SIX_ISLAND_HOUSE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 17,
+      "y": 11,
+      "elevation": 0,
+      "dest_map": "MAP_SIX_ISLAND_MART",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 34,
+      "y": 32,
+      "elevation": 0,
+      "dest_map": "MAP_MT_EMBER_RUBY_PATH_B5_F",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 40,
+      "y": 6,
+      "elevation": 0,
+      "dest_map": "MAP_POKEMON_MANSION_3F",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

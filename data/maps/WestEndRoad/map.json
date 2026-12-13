@@ -1,0 +1,54 @@
+{
+  "id": "MAP_WEST_END_ROAD",
+  "name": "WestEndRoad",
+  "layout": "LAYOUT_WEST_END_ROAD",
+  "music": "MUS_OCEANIC_MUSEUM",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_NONE",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_UNITY_PATH",
+      "offset": -60,
+      "direction": "down"
+    },
+    {
+      "map": "MAP_HAYWARD_CITY",
+      "offset": -10,
+      "direction": "right"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 19,
+      "y": 5,
+      "elevation": 3,
+      "dest_map": "MAP_MERSON_CAVE_1F",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 32,
+      "y": 5,
+      "elevation": 0,
+      "dest_map": "MAP_MERSON_CAVE_2F",
+      "dest_warp_id": "7"
+    },
+    {
+      "x": 107,
+      "y": 4,
+      "elevation": 0,
+      "dest_map": "MAP_FUCHSIA_CITY_WARDENS_HOUSE",
+      "dest_warp_id": "1"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

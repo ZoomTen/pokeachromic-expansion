@@ -90,14 +90,14 @@
       "x": 9,
       "y": 16,
       "elevation": 3,
-      "dest_map": "MAP_LITTLEROOT_TOWN",
+      "dest_map": "MAP_SEASHORE_CITY",
       "dest_warp_id": "0"
     },
     {
       "x": 10,
       "y": 16,
       "elevation": 3,
-      "dest_map": "MAP_LITTLEROOT_TOWN",
+      "dest_map": "MAP_SEASHORE_CITY",
       "dest_warp_id": "0"
     },
     {

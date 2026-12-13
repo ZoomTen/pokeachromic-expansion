@@ -14,7 +14,7 @@ BirthIsland_Harbor_EventScript_Sailor::
 	hideobjectat LOCALID_BIRTH_ISLAND_SAILOR, MAP_BIRTH_ISLAND_HARBOR
 	setvar VAR_0x8004, LOCALID_BIRTH_ISLAND_SS_TIDAL
 	call Common_EventScript_FerryDepartIsland
-	warp MAP_LITTLEROOT_TOWN, 5, 9
+	warp MAP_SEASHORE_CITY, 5, 9
 	waitstate
 	release
 	end

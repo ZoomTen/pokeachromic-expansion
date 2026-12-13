@@ -2,17 +2,6 @@
   "layouts_table_label": "gMapLayouts",
   "layouts": [
     {
-      "id": "LAYOUT_LITTLEROOT_TOWN",
-      "name": "LittlerootTown_Layout",
-      "width": 20,
-      "height": 20,
-      "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
-      "border_filepath": "data/layouts/LittlerootTown/border.bin",
-      "blockdata_filepath": "data/layouts/LittlerootTown/map.bin",
-      "layout_version": "emerald"
-    },
-    {
       "id": "LAYOUT_LITTLEROOT_TOWN_BRENDANS_HOUSE_1F",
       "name": "LittlerootTown_BrendansHouse_1F_Layout",
       "width": 11,
@@ -21,7 +10,9 @@
       "secondary_tileset": "gTileset_BrendansMaysHouse",
       "border_filepath": "data/layouts/LittlerootTown_BrendansHouse_1F/border.bin",
       "blockdata_filepath": "data/layouts/LittlerootTown_BrendansHouse_1F/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F",
@@ -32,7 +23,9 @@
       "secondary_tileset": "gTileset_BrendansMaysHouse",
       "border_filepath": "data/layouts/LittlerootTown_BrendansHouse_2F/border.bin",
       "blockdata_filepath": "data/layouts/LittlerootTown_BrendansHouse_2F/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_EVER_GRANDE_CITY_CHAMPIONS_ROOM",
@@ -43,7 +36,9 @@
       "secondary_tileset": "gTileset_EliteFour",
       "border_filepath": "data/layouts/EverGrandeCity_ChampionsRoom/border.bin",
       "blockdata_filepath": "data/layouts/EverGrandeCity_ChampionsRoom/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_POKEMON_CENTER_1F",
@@ -54,7 +49,9 @@
       "secondary_tileset": "gTileset_PokemonCenter",
       "border_filepath": "data/layouts/PokemonCenter_1F/border.bin",
       "blockdata_filepath": "data/layouts/PokemonCenter_1F/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_POKEMON_CENTER_2F",
@@ -65,7 +62,9 @@
       "secondary_tileset": "gTileset_PokemonCenter",
       "border_filepath": "data/layouts/PokemonCenter_2F/border.bin",
       "blockdata_filepath": "data/layouts/PokemonCenter_2F/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_MART",
@@ -76,7 +75,9 @@
       "secondary_tileset": "gTileset_Shop",
       "border_filepath": "data/layouts/Mart/border.bin",
       "blockdata_filepath": "data/layouts/Mart/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_RED_CAVE1",
@@ -87,7 +88,9 @@
       "secondary_tileset": "gTileset_SecretBaseRedCave",
       "border_filepath": "data/layouts/SecretBase_RedCave1/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_RedCave1/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_BROWN_CAVE1",
@@ -98,7 +101,9 @@
       "secondary_tileset": "gTileset_SecretBaseBrownCave",
       "border_filepath": "data/layouts/SecretBase_BrownCave1/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_BrownCave1/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_BLUE_CAVE1",
@@ -109,7 +114,9 @@
       "secondary_tileset": "gTileset_SecretBaseBlueCave",
       "border_filepath": "data/layouts/SecretBase_BlueCave1/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_BlueCave1/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_YELLOW_CAVE1",
@@ -120,7 +127,9 @@
       "secondary_tileset": "gTileset_SecretBaseYellowCave",
       "border_filepath": "data/layouts/SecretBase_YellowCave1/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_YellowCave1/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_TREE1",
@@ -131,7 +140,9 @@
       "secondary_tileset": "gTileset_SecretBaseTree",
       "border_filepath": "data/layouts/SecretBase_Tree1/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_Tree1/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_SHRUB1",
@@ -142,7 +153,9 @@
       "secondary_tileset": "gTileset_SecretBaseShrub",
       "border_filepath": "data/layouts/SecretBase_Shrub1/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_Shrub1/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_RED_CAVE2",
@@ -153,7 +166,9 @@
       "secondary_tileset": "gTileset_SecretBaseRedCave",
       "border_filepath": "data/layouts/SecretBase_RedCave2/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_RedCave2/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_BROWN_CAVE2",
@@ -164,7 +179,9 @@
       "secondary_tileset": "gTileset_SecretBaseBrownCave",
       "border_filepath": "data/layouts/SecretBase_BrownCave2/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_BrownCave2/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_BLUE_CAVE2",
@@ -175,7 +192,9 @@
       "secondary_tileset": "gTileset_SecretBaseBlueCave",
       "border_filepath": "data/layouts/SecretBase_BlueCave2/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_BlueCave2/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_YELLOW_CAVE2",
@@ -186,7 +205,9 @@
       "secondary_tileset": "gTileset_SecretBaseYellowCave",
       "border_filepath": "data/layouts/SecretBase_YellowCave2/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_YellowCave2/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_TREE2",
@@ -197,7 +218,9 @@
       "secondary_tileset": "gTileset_SecretBaseTree",
       "border_filepath": "data/layouts/SecretBase_Tree2/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_Tree2/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_SHRUB2",
@@ -208,7 +231,9 @@
       "secondary_tileset": "gTileset_SecretBaseShrub",
       "border_filepath": "data/layouts/SecretBase_Shrub2/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_Shrub2/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_RED_CAVE3",
@@ -219,7 +244,9 @@
       "secondary_tileset": "gTileset_SecretBaseRedCave",
       "border_filepath": "data/layouts/SecretBase_RedCave3/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_RedCave3/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_BROWN_CAVE3",
@@ -230,7 +257,9 @@
       "secondary_tileset": "gTileset_SecretBaseBrownCave",
       "border_filepath": "data/layouts/SecretBase_BrownCave3/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_BrownCave3/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_BLUE_CAVE3",
@@ -241,7 +270,9 @@
       "secondary_tileset": "gTileset_SecretBaseBlueCave",
       "border_filepath": "data/layouts/SecretBase_BlueCave3/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_BlueCave3/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_YELLOW_CAVE3",
@@ -252,7 +283,9 @@
       "secondary_tileset": "gTileset_SecretBaseYellowCave",
       "border_filepath": "data/layouts/SecretBase_YellowCave3/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_YellowCave3/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_TREE3",
@@ -263,7 +296,9 @@
       "secondary_tileset": "gTileset_SecretBaseTree",
       "border_filepath": "data/layouts/SecretBase_Tree3/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_Tree3/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_SHRUB3",
@@ -274,7 +309,9 @@
       "secondary_tileset": "gTileset_SecretBaseShrub",
       "border_filepath": "data/layouts/SecretBase_Shrub3/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_Shrub3/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_RED_CAVE4",
@@ -285,7 +322,9 @@
       "secondary_tileset": "gTileset_SecretBaseRedCave",
       "border_filepath": "data/layouts/SecretBase_RedCave4/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_RedCave4/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_BROWN_CAVE4",
@@ -296,7 +335,9 @@
       "secondary_tileset": "gTileset_SecretBaseBrownCave",
       "border_filepath": "data/layouts/SecretBase_BrownCave4/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_BrownCave4/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_BLUE_CAVE4",
@@ -307,7 +348,9 @@
       "secondary_tileset": "gTileset_SecretBaseBlueCave",
       "border_filepath": "data/layouts/SecretBase_BlueCave4/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_BlueCave4/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_YELLOW_CAVE4",
@@ -318,7 +361,9 @@
       "secondary_tileset": "gTileset_SecretBaseYellowCave",
       "border_filepath": "data/layouts/SecretBase_YellowCave4/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_YellowCave4/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_TREE4",
@@ -329,7 +374,9 @@
       "secondary_tileset": "gTileset_SecretBaseTree",
       "border_filepath": "data/layouts/SecretBase_Tree4/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_Tree4/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SECRET_BASE_SHRUB4",
@@ -340,7 +387,9 @@
       "secondary_tileset": "gTileset_SecretBaseShrub",
       "border_filepath": "data/layouts/SecretBase_Shrub4/border.bin",
       "blockdata_filepath": "data/layouts/SecretBase_Shrub4/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_COLOSSEUM_2P",
@@ -351,7 +400,9 @@
       "secondary_tileset": "gTileset_CableClub",
       "border_filepath": "data/layouts/BattleColosseum_2P/border.bin",
       "blockdata_filepath": "data/layouts/BattleColosseum_2P/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_TRADE_CENTER",
@@ -362,7 +413,9 @@
       "secondary_tileset": "gTileset_CableClub",
       "border_filepath": "data/layouts/TradeCenter/border.bin",
       "blockdata_filepath": "data/layouts/TradeCenter/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_RECORD_CORNER",
@@ -373,7 +426,9 @@
       "secondary_tileset": "gTileset_CableClub",
       "border_filepath": "data/layouts/RecordCorner/border.bin",
       "blockdata_filepath": "data/layouts/RecordCorner/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_COLOSSEUM_4P",
@@ -384,7 +439,9 @@
       "secondary_tileset": "gTileset_CableClub",
       "border_filepath": "data/layouts/BattleColosseum_4P/border.bin",
       "blockdata_filepath": "data/layouts/BattleColosseum_4P/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_CONTEST_HALL",
@@ -395,7 +452,9 @@
       "secondary_tileset": "gTileset_Contest",
       "border_filepath": "data/layouts/ContestHall/border.bin",
       "blockdata_filepath": "data/layouts/ContestHall/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_UNUSED_CONTEST_HALL1",
@@ -406,7 +465,9 @@
       "secondary_tileset": "gTileset_Contest",
       "border_filepath": "data/layouts/UnusedContestHall1/border.bin",
       "blockdata_filepath": "data/layouts/UnusedContestHall1/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_UNUSED_CONTEST_HALL2",
@@ -417,7 +478,9 @@
       "secondary_tileset": "gTileset_Contest",
       "border_filepath": "data/layouts/UnusedContestHall2/border.bin",
       "blockdata_filepath": "data/layouts/UnusedContestHall2/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_UNUSED_CONTEST_HALL3",
@@ -428,7 +491,9 @@
       "secondary_tileset": "gTileset_Contest",
       "border_filepath": "data/layouts/UnusedContestHall3/border.bin",
       "blockdata_filepath": "data/layouts/UnusedContestHall3/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_UNUSED_CONTEST_HALL4",
@@ -439,7 +504,9 @@
       "secondary_tileset": "gTileset_Contest",
       "border_filepath": "data/layouts/UnusedContestHall4/border.bin",
       "blockdata_filepath": "data/layouts/UnusedContestHall4/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_UNUSED_CONTEST_HALL5",
@@ -450,7 +517,9 @@
       "secondary_tileset": "gTileset_Contest",
       "border_filepath": "data/layouts/UnusedContestHall5/border.bin",
       "blockdata_filepath": "data/layouts/UnusedContestHall5/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_UNUSED_CONTEST_HALL6",
@@ -461,7 +530,9 @@
       "secondary_tileset": "gTileset_Contest",
       "border_filepath": "data/layouts/UnusedContestHall6/border.bin",
       "blockdata_filepath": "data/layouts/UnusedContestHall6/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_CONTEST_HALL_BEAUTY",
@@ -472,7 +543,9 @@
       "secondary_tileset": "gTileset_Contest",
       "border_filepath": "data/layouts/ContestHallBeauty/border.bin",
       "blockdata_filepath": "data/layouts/ContestHallBeauty/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_CONTEST_HALL_TOUGH",
@@ -483,7 +556,9 @@
       "secondary_tileset": "gTileset_Contest",
       "border_filepath": "data/layouts/ContestHallTough/border.bin",
       "blockdata_filepath": "data/layouts/ContestHallTough/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_CONTEST_HALL_COOL",
@@ -494,7 +569,9 @@
       "secondary_tileset": "gTileset_Contest",
       "border_filepath": "data/layouts/ContestHallCool/border.bin",
       "blockdata_filepath": "data/layouts/ContestHallCool/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_CONTEST_HALL_SMART",
@@ -505,7 +582,9 @@
       "secondary_tileset": "gTileset_Contest",
       "border_filepath": "data/layouts/ContestHallSmart/border.bin",
       "blockdata_filepath": "data/layouts/ContestHallSmart/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_CONTEST_HALL_CUTE",
@@ -516,7 +595,9 @@
       "secondary_tileset": "gTileset_Contest",
       "border_filepath": "data/layouts/ContestHallCute/border.bin",
       "blockdata_filepath": "data/layouts/ContestHallCute/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_INSIDE_OF_TRUCK",
@@ -527,7 +608,9 @@
       "secondary_tileset": "gTileset_InsideOfTruck",
       "border_filepath": "data/layouts/InsideOfTruck/border.bin",
       "blockdata_filepath": "data/layouts/InsideOfTruck/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SAFARI_ZONE_NORTHWEST",
@@ -538,7 +621,9 @@
       "secondary_tileset": "gTileset_Lilycove",
       "border_filepath": "data/layouts/SafariZone_Northwest/border.bin",
       "blockdata_filepath": "data/layouts/SafariZone_Northwest/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SAFARI_ZONE_NORTH",
@@ -549,7 +634,9 @@
       "secondary_tileset": "gTileset_Lilycove",
       "border_filepath": "data/layouts/SafariZone_North/border.bin",
       "blockdata_filepath": "data/layouts/SafariZone_North/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SAFARI_ZONE_SOUTHWEST",
@@ -560,7 +647,9 @@
       "secondary_tileset": "gTileset_Lilycove",
       "border_filepath": "data/layouts/SafariZone_Southwest/border.bin",
       "blockdata_filepath": "data/layouts/SafariZone_Southwest/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SAFARI_ZONE_SOUTH",
@@ -571,7 +660,9 @@
       "secondary_tileset": "gTileset_Lilycove",
       "border_filepath": "data/layouts/SafariZone_South/border.bin",
       "blockdata_filepath": "data/layouts/SafariZone_South/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_TOWER_LOBBY",
@@ -582,7 +673,9 @@
       "secondary_tileset": "gTileset_BattleFrontier",
       "border_filepath": "data/layouts/BattleFrontier_BattleTowerLobby/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattleTowerLobby/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_OUTSIDE_WEST",
@@ -593,7 +686,9 @@
       "secondary_tileset": "gTileset_BattleFrontierOutsideWest",
       "border_filepath": "data/layouts/BattleFrontier_OutsideWest/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_OutsideWest/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_ELEVATOR",
@@ -604,7 +699,9 @@
       "secondary_tileset": "gTileset_BattleFrontier",
       "border_filepath": "data/layouts/BattleElevator/border.bin",
       "blockdata_filepath": "data/layouts/BattleElevator/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_TOWER_CORRIDOR",
@@ -615,7 +712,9 @@
       "secondary_tileset": "gTileset_BattleFrontier",
       "border_filepath": "data/layouts/BattleFrontier_BattleTowerCorridor/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattleTowerCorridor/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_TOWER_BATTLE_ROOM",
@@ -626,7 +725,9 @@
       "secondary_tileset": "gTileset_BattleFrontier",
       "border_filepath": "data/layouts/BattleFrontier_BattleTowerBattleRoom/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattleTowerBattleRoom/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SS_TIDAL_CORRIDOR",
@@ -637,7 +738,9 @@
       "secondary_tileset": "gTileset_InsideShip",
       "border_filepath": "data/layouts/SSTidalCorridor/border.bin",
       "blockdata_filepath": "data/layouts/SSTidalCorridor/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SS_TIDAL_LOWER_DECK",
@@ -648,7 +751,9 @@
       "secondary_tileset": "gTileset_InsideShip",
       "border_filepath": "data/layouts/SSTidalLowerDeck/border.bin",
       "blockdata_filepath": "data/layouts/SSTidalLowerDeck/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SS_TIDAL_ROOMS",
@@ -659,7 +764,9 @@
       "secondary_tileset": "gTileset_InsideShip",
       "border_filepath": "data/layouts/SSTidalRooms/border.bin",
       "blockdata_filepath": "data/layouts/SSTidalRooms/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SOUTHERN_ISLAND_EXTERIOR",
@@ -670,7 +777,9 @@
       "secondary_tileset": "gTileset_Rustboro",
       "border_filepath": "data/layouts/SouthernIsland_Exterior/border.bin",
       "blockdata_filepath": "data/layouts/SouthernIsland_Exterior/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SOUTHERN_ISLAND_INTERIOR",
@@ -681,7 +790,9 @@
       "secondary_tileset": "gTileset_Rustboro",
       "border_filepath": "data/layouts/SouthernIsland_Interior/border.bin",
       "blockdata_filepath": "data/layouts/SouthernIsland_Interior/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SAFARI_ZONE_REST_HOUSE",
@@ -692,7 +803,9 @@
       "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/SafariZone_RestHouse/border.bin",
       "blockdata_filepath": "data/layouts/SafariZone_RestHouse/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_DOME_LOBBY",
@@ -703,7 +816,9 @@
       "secondary_tileset": "gTileset_BattleDome",
       "border_filepath": "data/layouts/BattleFrontier_BattleDomeLobby/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattleDomeLobby/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_DOME_CORRIDOR",
@@ -714,7 +829,9 @@
       "secondary_tileset": "gTileset_BattleDome",
       "border_filepath": "data/layouts/BattleFrontier_BattleDomeCorridor/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattleDomeCorridor/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_DOME_PRE_BATTLE_ROOM",
@@ -725,7 +842,9 @@
       "secondary_tileset": "gTileset_BattleDome",
       "border_filepath": "data/layouts/BattleFrontier_BattleDomePreBattleRoom/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattleDomePreBattleRoom/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_DOME_BATTLE_ROOM",
@@ -736,7 +855,9 @@
       "secondary_tileset": "gTileset_BattleDome",
       "border_filepath": "data/layouts/BattleFrontier_BattleDomeBattleRoom/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattleDomeBattleRoom/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PALACE_LOBBY",
@@ -747,7 +868,9 @@
       "secondary_tileset": "gTileset_BattlePalace",
       "border_filepath": "data/layouts/BattleFrontier_BattlePalaceLobby/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattlePalaceLobby/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PALACE_CORRIDOR",
@@ -758,7 +881,9 @@
       "secondary_tileset": "gTileset_BattlePalace",
       "border_filepath": "data/layouts/BattleFrontier_BattlePalaceCorridor/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattlePalaceCorridor/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PALACE_BATTLE_ROOM",
@@ -769,7 +894,9 @@
       "secondary_tileset": "gTileset_BattlePalace",
       "border_filepath": "data/layouts/BattleFrontier_BattlePalaceBattleRoom/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattlePalaceBattleRoom/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_OUTSIDE_EAST",
@@ -780,7 +907,9 @@
       "secondary_tileset": "gTileset_BattleFrontierOutsideEast",
       "border_filepath": "data/layouts/BattleFrontier_OutsideEast/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_OutsideEast/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_FACTORY_LOBBY",
@@ -791,7 +920,9 @@
       "secondary_tileset": "gTileset_BattleFactory",
       "border_filepath": "data/layouts/BattleFrontier_BattleFactoryLobby/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattleFactoryLobby/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_FACTORY_PRE_BATTLE_ROOM",
@@ -802,7 +933,9 @@
       "secondary_tileset": "gTileset_BattleFactory",
       "border_filepath": "data/layouts/BattleFrontier_BattleFactoryPreBattleRoom/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattleFactoryPreBattleRoom/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_FACTORY_BATTLE_ROOM",
@@ -813,7 +946,9 @@
       "secondary_tileset": "gTileset_BattleFactory",
       "border_filepath": "data/layouts/BattleFrontier_BattleFactoryBattleRoom/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattleFactoryBattleRoom/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_LOBBY",
@@ -824,7 +959,9 @@
       "secondary_tileset": "gTileset_BattlePike",
       "border_filepath": "data/layouts/BattleFrontier_BattlePikeLobby/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattlePikeLobby/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_CORRIDOR",
@@ -835,7 +972,9 @@
       "secondary_tileset": "gTileset_BattlePike",
       "border_filepath": "data/layouts/BattleFrontier_BattlePikeCorridor/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattlePikeCorridor/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_THREE_PATH_ROOM",
@@ -846,7 +985,9 @@
       "secondary_tileset": "gTileset_BattlePike",
       "border_filepath": "data/layouts/BattleFrontier_BattlePikeThreePathRoom/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattlePikeThreePathRoom/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_NORMAL",
@@ -857,7 +998,9 @@
       "secondary_tileset": "gTileset_BattlePike",
       "border_filepath": "data/layouts/BattleFrontier_BattlePikeRoomNormal/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattlePikeRoomNormal/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_FINAL",
@@ -868,7 +1011,9 @@
       "secondary_tileset": "gTileset_BattlePike",
       "border_filepath": "data/layouts/BattleFrontier_BattlePikeRoomFinal/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattlePikeRoomFinal/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_ARENA_LOBBY",
@@ -879,7 +1024,9 @@
       "secondary_tileset": "gTileset_BattleArena",
       "border_filepath": "data/layouts/BattleFrontier_BattleArenaLobby/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattleArenaLobby/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_ARENA_CORRIDOR",
@@ -890,7 +1037,9 @@
       "secondary_tileset": "gTileset_BattleArena",
       "border_filepath": "data/layouts/BattleFrontier_BattleArenaCorridor/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattleArenaCorridor/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_ARENA_BATTLE_ROOM",
@@ -901,7 +1050,9 @@
       "secondary_tileset": "gTileset_BattleArena",
       "border_filepath": "data/layouts/BattleFrontier_BattleArenaBattleRoom/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattleArenaBattleRoom/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_WILD_MONS",
@@ -912,7 +1063,9 @@
       "secondary_tileset": "gTileset_BattlePike",
       "border_filepath": "data/layouts/BattleFrontier_BattlePikeRoomWildMons/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattlePikeRoomWildMons/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_UNUSED",
@@ -923,7 +1076,9 @@
       "secondary_tileset": "gTileset_BattlePike",
       "border_filepath": "data/layouts/BattleFrontier_BattlePikeRoomUnused/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattlePikeRoomUnused/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PYRAMID_LOBBY",
@@ -934,7 +1089,9 @@
       "secondary_tileset": "gTileset_BattlePyramid",
       "border_filepath": "data/layouts/BattleFrontier_BattlePyramidLobby/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattlePyramidLobby/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PYRAMID_FLOOR",
@@ -945,7 +1102,9 @@
       "secondary_tileset": "gTileset_BattlePyramid",
       "border_filepath": "data/layouts/BattleFrontier_BattlePyramidFloor/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattlePyramidFloor/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_PYRAMID_SQUARE01",
@@ -956,7 +1115,9 @@
       "secondary_tileset": "gTileset_BattlePyramid",
       "border_filepath": "data/layouts/BattlePyramidSquare01/border.bin",
       "blockdata_filepath": "data/layouts/BattlePyramidSquare01/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_PYRAMID_SQUARE02",
@@ -967,7 +1128,9 @@
       "secondary_tileset": "gTileset_BattlePyramid",
       "border_filepath": "data/layouts/BattlePyramidSquare02/border.bin",
       "blockdata_filepath": "data/layouts/BattlePyramidSquare02/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_PYRAMID_SQUARE03",
@@ -978,7 +1141,9 @@
       "secondary_tileset": "gTileset_BattlePyramid",
       "border_filepath": "data/layouts/BattlePyramidSquare03/border.bin",
       "blockdata_filepath": "data/layouts/BattlePyramidSquare03/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_PYRAMID_SQUARE04",
@@ -989,7 +1154,9 @@
       "secondary_tileset": "gTileset_BattlePyramid",
       "border_filepath": "data/layouts/BattlePyramidSquare04/border.bin",
       "blockdata_filepath": "data/layouts/BattlePyramidSquare04/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_PYRAMID_SQUARE05",
@@ -1000,7 +1167,9 @@
       "secondary_tileset": "gTileset_BattlePyramid",
       "border_filepath": "data/layouts/BattlePyramidSquare05/border.bin",
       "blockdata_filepath": "data/layouts/BattlePyramidSquare05/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_PYRAMID_SQUARE06",
@@ -1011,7 +1180,9 @@
       "secondary_tileset": "gTileset_BattlePyramid",
       "border_filepath": "data/layouts/BattlePyramidSquare06/border.bin",
       "blockdata_filepath": "data/layouts/BattlePyramidSquare06/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_PYRAMID_SQUARE07",
@@ -1022,7 +1193,9 @@
       "secondary_tileset": "gTileset_BattlePyramid",
       "border_filepath": "data/layouts/BattlePyramidSquare07/border.bin",
       "blockdata_filepath": "data/layouts/BattlePyramidSquare07/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_PYRAMID_SQUARE08",
@@ -1033,7 +1206,9 @@
       "secondary_tileset": "gTileset_BattlePyramid",
       "border_filepath": "data/layouts/BattlePyramidSquare08/border.bin",
       "blockdata_filepath": "data/layouts/BattlePyramidSquare08/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_PYRAMID_SQUARE09",
@@ -1044,7 +1219,9 @@
       "secondary_tileset": "gTileset_BattlePyramid",
       "border_filepath": "data/layouts/BattlePyramidSquare09/border.bin",
       "blockdata_filepath": "data/layouts/BattlePyramidSquare09/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_PYRAMID_SQUARE10",
@@ -1055,7 +1232,9 @@
       "secondary_tileset": "gTileset_BattlePyramid",
       "border_filepath": "data/layouts/BattlePyramidSquare10/border.bin",
       "blockdata_filepath": "data/layouts/BattlePyramidSquare10/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_PYRAMID_SQUARE11",
@@ -1066,7 +1245,9 @@
       "secondary_tileset": "gTileset_BattlePyramid",
       "border_filepath": "data/layouts/BattlePyramidSquare11/border.bin",
       "blockdata_filepath": "data/layouts/BattlePyramidSquare11/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_PYRAMID_SQUARE12",
@@ -1077,7 +1258,9 @@
       "secondary_tileset": "gTileset_BattlePyramid",
       "border_filepath": "data/layouts/BattlePyramidSquare12/border.bin",
       "blockdata_filepath": "data/layouts/BattlePyramidSquare12/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_PYRAMID_SQUARE13",
@@ -1088,7 +1271,9 @@
       "secondary_tileset": "gTileset_BattlePyramid",
       "border_filepath": "data/layouts/BattlePyramidSquare13/border.bin",
       "blockdata_filepath": "data/layouts/BattlePyramidSquare13/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_PYRAMID_SQUARE14",
@@ -1099,7 +1284,9 @@
       "secondary_tileset": "gTileset_BattlePyramid",
       "border_filepath": "data/layouts/BattlePyramidSquare14/border.bin",
       "blockdata_filepath": "data/layouts/BattlePyramidSquare14/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_PYRAMID_SQUARE15",
@@ -1110,7 +1297,9 @@
       "secondary_tileset": "gTileset_BattlePyramid",
       "border_filepath": "data/layouts/BattlePyramidSquare15/border.bin",
       "blockdata_filepath": "data/layouts/BattlePyramidSquare15/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_PYRAMID_SQUARE16",
@@ -1121,7 +1310,9 @@
       "secondary_tileset": "gTileset_BattlePyramid",
       "border_filepath": "data/layouts/BattlePyramidSquare16/border.bin",
       "blockdata_filepath": "data/layouts/BattlePyramidSquare16/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PYRAMID_TOP",
@@ -1132,7 +1323,9 @@
       "secondary_tileset": "gTileset_BattlePyramid",
       "border_filepath": "data/layouts/BattleFrontier_BattlePyramidTop/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattlePyramidTop/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_TENT_CORRIDOR",
@@ -1143,7 +1336,9 @@
       "secondary_tileset": "gTileset_BattleTent",
       "border_filepath": "data/layouts/BattleTentCorridor/border.bin",
       "blockdata_filepath": "data/layouts/BattleTentCorridor/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_TENT_BATTLE_ROOM",
@@ -1154,7 +1349,9 @@
       "secondary_tileset": "gTileset_BattleTent",
       "border_filepath": "data/layouts/BattleTentBattleRoom/border.bin",
       "blockdata_filepath": "data/layouts/BattleTentBattleRoom/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_TOWER_MULTI_PARTNER_ROOM",
@@ -1165,7 +1362,9 @@
       "secondary_tileset": "gTileset_BattleFrontier",
       "border_filepath": "data/layouts/BattleFrontier_BattleTowerMultiPartnerRoom/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattleTowerMultiPartnerRoom/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_TOWER_MULTI_CORRIDOR",
@@ -1176,7 +1375,9 @@
       "secondary_tileset": "gTileset_BattleFrontier",
       "border_filepath": "data/layouts/BattleFrontier_BattleTowerMultiCorridor/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattleTowerMultiCorridor/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_UNION_ROOM",
@@ -1187,7 +1388,9 @@
       "secondary_tileset": "gTileset_UnionRoom",
       "border_filepath": "data/layouts/UnionRoom/border.bin",
       "blockdata_filepath": "data/layouts/UnionRoom/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SAFARI_ZONE_NORTHEAST",
@@ -1198,7 +1401,9 @@
       "secondary_tileset": "gTileset_Lilycove",
       "border_filepath": "data/layouts/SafariZone_Northeast/border.bin",
       "blockdata_filepath": "data/layouts/SafariZone_Northeast/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_SAFARI_ZONE_SOUTHEAST",
@@ -1209,7 +1414,9 @@
       "secondary_tileset": "gTileset_Lilycove",
       "border_filepath": "data/layouts/SafariZone_Southeast/border.bin",
       "blockdata_filepath": "data/layouts/SafariZone_Southeast/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_RANKING_HALL",
@@ -1220,7 +1427,9 @@
       "secondary_tileset": "gTileset_BattleFrontierRankingHall",
       "border_filepath": "data/layouts/BattleFrontier_RankingHall/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_RankingHall/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_LOUNGE1",
@@ -1231,7 +1440,9 @@
       "secondary_tileset": "gTileset_BattleFrontier",
       "border_filepath": "data/layouts/BattleFrontier_Lounge1/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_Lounge1/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_EXCHANGE_SERVICE_CORNER",
@@ -1242,7 +1453,9 @@
       "secondary_tileset": "gTileset_BattleFrontier",
       "border_filepath": "data/layouts/BattleFrontier_ExchangeServiceCorner/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_ExchangeServiceCorner/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_RECEPTION_GATE",
@@ -1253,7 +1466,9 @@
       "secondary_tileset": "gTileset_BattleFrontier",
       "border_filepath": "data/layouts/BattleFrontier_ReceptionGate/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_ReceptionGate/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_FARAWAY_ISLAND_ENTRANCE",
@@ -1264,7 +1479,9 @@
       "secondary_tileset": "gTileset_Rustboro",
       "border_filepath": "data/layouts/FarawayIsland_Entrance/border.bin",
       "blockdata_filepath": "data/layouts/FarawayIsland_Entrance/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_FARAWAY_ISLAND_INTERIOR",
@@ -1275,7 +1492,9 @@
       "secondary_tileset": "gTileset_Fortree",
       "border_filepath": "data/layouts/FarawayIsland_Interior/border.bin",
       "blockdata_filepath": "data/layouts/FarawayIsland_Interior/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BIRTH_ISLAND_EXTERIOR",
@@ -1286,7 +1505,9 @@
       "secondary_tileset": "gTileset_Dewford",
       "border_filepath": "data/layouts/BirthIsland_Exterior/border.bin",
       "blockdata_filepath": "data/layouts/BirthIsland_Exterior/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_ISLAND_HARBOR",
@@ -1297,7 +1518,9 @@
       "secondary_tileset": "gTileset_IslandHarbor",
       "border_filepath": "data/layouts/IslandHarbor/border.bin",
       "blockdata_filepath": "data/layouts/IslandHarbor/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_TRAINER_HILL_ENTRANCE",
@@ -1308,7 +1531,9 @@
       "secondary_tileset": "gTileset_TrainerHill",
       "border_filepath": "data/layouts/TrainerHill_Entrance/border.bin",
       "blockdata_filepath": "data/layouts/TrainerHill_Entrance/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_TRAINER_HILL_1F",
@@ -1319,7 +1544,9 @@
       "secondary_tileset": "gTileset_TrainerHill",
       "border_filepath": "data/layouts/TrainerHill_1F/border.bin",
       "blockdata_filepath": "data/layouts/TrainerHill_1F/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_TRAINER_HILL_2F",
@@ -1330,7 +1557,9 @@
       "secondary_tileset": "gTileset_TrainerHill",
       "border_filepath": "data/layouts/TrainerHill_2F/border.bin",
       "blockdata_filepath": "data/layouts/TrainerHill_2F/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_TRAINER_HILL_3F",
@@ -1341,7 +1570,9 @@
       "secondary_tileset": "gTileset_TrainerHill",
       "border_filepath": "data/layouts/TrainerHill_3F/border.bin",
       "blockdata_filepath": "data/layouts/TrainerHill_3F/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_TRAINER_HILL_4F",
@@ -1352,7 +1583,9 @@
       "secondary_tileset": "gTileset_TrainerHill",
       "border_filepath": "data/layouts/TrainerHill_4F/border.bin",
       "blockdata_filepath": "data/layouts/TrainerHill_4F/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_TRAINER_HILL_ROOF",
@@ -1363,7 +1596,9 @@
       "secondary_tileset": "gTileset_TrainerHill",
       "border_filepath": "data/layouts/TrainerHill_Roof/border.bin",
       "blockdata_filepath": "data/layouts/TrainerHill_Roof/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_ALTERING_CAVE",
@@ -1374,7 +1609,9 @@
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/AlteringCave/border.bin",
       "blockdata_filepath": "data/layouts/AlteringCave/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_EXTERIOR",
@@ -1385,7 +1622,9 @@
       "secondary_tileset": "gTileset_Dewford",
       "border_filepath": "data/layouts/NavelRock_Exterior/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_Exterior/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_ENTRANCE",
@@ -1396,7 +1635,9 @@
       "secondary_tileset": "gTileset_NavelRock",
       "border_filepath": "data/layouts/NavelRock_Entrance/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_Entrance/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_TOP",
@@ -1407,7 +1648,9 @@
       "secondary_tileset": "gTileset_NavelRock",
       "border_filepath": "data/layouts/NavelRock_Top/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_Top/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_BOTTOM",
@@ -1418,7 +1661,9 @@
       "secondary_tileset": "gTileset_NavelRock",
       "border_filepath": "data/layouts/NavelRock_Bottom/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_Bottom/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_LADDER_ROOM1",
@@ -1429,7 +1674,9 @@
       "secondary_tileset": "gTileset_NavelRock",
       "border_filepath": "data/layouts/NavelRock_LadderRoom1/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_LadderRoom1/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_LADDER_ROOM2",
@@ -1440,7 +1687,9 @@
       "secondary_tileset": "gTileset_NavelRock",
       "border_filepath": "data/layouts/NavelRock_LadderRoom2/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_LadderRoom2/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_B1F",
@@ -1451,7 +1700,9 @@
       "secondary_tileset": "gTileset_NavelRock",
       "border_filepath": "data/layouts/NavelRock_B1F/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_B1F/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_FORK",
@@ -1462,7 +1713,9 @@
       "secondary_tileset": "gTileset_NavelRock",
       "border_filepath": "data/layouts/NavelRock_Fork/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_Fork/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_LOUNGE2",
@@ -1473,7 +1726,9 @@
       "secondary_tileset": "gTileset_BattleFrontier",
       "border_filepath": "data/layouts/BattleFrontier_Lounge2/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_Lounge2/map.bin",
-      "layout_version": "emerald"
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
     },
     {
       "id": "LAYOUT_BATTLE_FRONTIER_SCOTTS_HOUSE",
@@ -1484,6 +1739,3778 @@
       "secondary_tileset": "gTileset_BattleFrontier",
       "border_filepath": "data/layouts/BattleFrontier_ScottsHouse/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_ScottsHouse/map.bin",
+      "layout_version": "emerald",
+      "border_width": 2,
+      "border_height": 2
+    },
+    {
+      "id": "LAYOUT_CASTRO_FOREST",
+      "name": "CastroForest_Layout",
+      "width": 54,
+      "height": 69,
+      "border_width": 3,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonBerryForest",
+      "border_filepath": "data/layouts/CastroForest/border.bin",
+      "blockdata_filepath": "data/layouts/CastroForest/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MERSON_CAVE_1F",
+      "name": "MersonCave_1F_Layout",
+      "width": 60,
+      "height": 60,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonRockTunnel",
+      "border_filepath": "data/layouts/MersonCave_1F/border.bin",
+      "blockdata_filepath": "data/layouts/MersonCave_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MERSON_CAVE_2F",
+      "name": "MersonCave_2F_Layout",
+      "width": 49,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonRockTunnel",
+      "border_filepath": "data/layouts/MersonCave_2F/border.bin",
+      "blockdata_filepath": "data/layouts/MersonCave_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MERSON_CAVE_B1_F",
+      "name": "MersonCave_B1F_Layout",
+      "width": 48,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonRockTunnel",
+      "border_filepath": "data/layouts/MersonCave_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/MersonCave_B1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SSMARINA_EXTERIOR",
+      "name": "SSMarina_Exterior_Layout",
+      "width": 70,
+      "height": 32,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonIslandHarbor",
+      "border_filepath": "data/layouts/SSMarina_Exterior/border.bin",
+      "blockdata_filepath": "data/layouts/SSMarina_Exterior/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SSMARINA_1_F_CORRIDOR",
+      "name": "SSMarina_1F_Corridor_Layout",
+      "width": 31,
+      "height": 21,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSSAnne",
+      "border_filepath": "data/layouts/SSMarina_1F_Corridor/border.bin",
+      "blockdata_filepath": "data/layouts/SSMarina_1F_Corridor/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SSMARINA_2_F_CORRIDOR",
+      "name": "SSMarina_2F_Corridor_Layout",
+      "width": 34,
+      "height": 16,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSSAnne",
+      "border_filepath": "data/layouts/SSMarina_2F_Corridor/border.bin",
+      "blockdata_filepath": "data/layouts/SSMarina_2F_Corridor/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SSMARINA_3_F_CORRIDOR",
+      "name": "SSMarina_3F_Corridor_Layout",
+      "width": 22,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSSAnne",
+      "border_filepath": "data/layouts/SSMarina_3F_Corridor/border.bin",
+      "blockdata_filepath": "data/layouts/SSMarina_3F_Corridor/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SSMARINA_B1_F_CORRIDOR",
+      "name": "SSMarina_B1F_Corridor_Layout",
+      "width": 23,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSSAnne",
+      "border_filepath": "data/layouts/SSMarina_B1F_Corridor/border.bin",
+      "blockdata_filepath": "data/layouts/SSMarina_B1F_Corridor/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SSMARINA_DECK",
+      "name": "SSMarina_Deck_Layout",
+      "width": 24,
+      "height": 19,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSSAnne",
+      "border_filepath": "data/layouts/SSMarina_Deck/border.bin",
+      "blockdata_filepath": "data/layouts/SSMarina_Deck/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SSMARINA_KITCHEN",
+      "name": "SSMarina_Kitchen_Layout",
+      "width": 17,
+      "height": 14,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonRestaurantHotel",
+      "border_filepath": "data/layouts/SSMarina_Kitchen/border.bin",
+      "blockdata_filepath": "data/layouts/SSMarina_Kitchen/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SSMARINA_CAPTAINS_OFFICE",
+      "name": "SSMarina_CaptainsOffice_Layout",
+      "width": 9,
+      "height": 10,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSSAnne",
+      "border_filepath": "data/layouts/SSMarina_CaptainsOffice/border.bin",
+      "blockdata_filepath": "data/layouts/SSMarina_CaptainsOffice/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SSMARINA_1_F_ROOM1",
+      "name": "SSMarina_1F_Room1_Layout",
+      "width": 6,
+      "height": 8,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSSAnne",
+      "border_filepath": "data/layouts/SSMarina_1F_Room1/border.bin",
+      "blockdata_filepath": "data/layouts/SSMarina_1F_Room1/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SSMARINA_2_F_ROOM1",
+      "name": "SSMarina_2F_Room1_Layout",
+      "width": 6,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSSAnne",
+      "border_filepath": "data/layouts/SSMarina_2F_Room1/border.bin",
+      "blockdata_filepath": "data/layouts/SSMarina_2F_Room1/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_UNDERGROUND_PATH_NORTH_ENTRANCE",
+      "name": "UndergroundPath_NorthEntrance_Layout",
+      "width": 13,
+      "height": 10,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding2",
+      "border_filepath": "data/layouts/UndergroundPath_NorthEntrance/border.bin",
+      "blockdata_filepath": "data/layouts/UndergroundPath_NorthEntrance/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
+      "name": "UndergroundPath_NorthSouthTunnel_Layout",
+      "width": 8,
+      "height": 63,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonUndergroundPath",
+      "border_filepath": "data/layouts/UndergroundPath_NorthSouthTunnel/border.bin",
+      "blockdata_filepath": "data/layouts/UndergroundPath_NorthSouthTunnel/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_UNDERGROUND_PATH_EAST_WEST_TUNNEL",
+      "name": "UndergroundPath_EastWestTunnel_Layout",
+      "width": 80,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonUndergroundPath",
+      "border_filepath": "data/layouts/UndergroundPath_EastWestTunnel/border.bin",
+      "blockdata_filepath": "data/layouts/UndergroundPath_EastWestTunnel/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DIGLETTS_CAVE_NORTH_ENTRANCE",
+      "name": "DiglettsCave_NorthEntrance_Layout",
+      "width": 10,
+      "height": 8,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonMtEmber",
+      "border_filepath": "data/layouts/DiglettsCave_NorthEntrance/border.bin",
+      "blockdata_filepath": "data/layouts/DiglettsCave_NorthEntrance/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DIGLETTS_CAVE_B1_F",
+      "name": "DiglettsCave_B1F_Layout",
+      "width": 85,
+      "height": 80,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonMtEmber",
+      "border_filepath": "data/layouts/DiglettsCave_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/DiglettsCave_B1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_VICTORY_ROAD_1F",
+      "name": "VictoryRoad_1F_Layout",
+      "width": 48,
+      "height": 22,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeafoamIslands",
+      "border_filepath": "data/layouts/VictoryRoad_1F/border.bin",
+      "blockdata_filepath": "data/layouts/VictoryRoad_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_VICTORY_ROAD_2F",
+      "name": "VictoryRoad_2F_Layout",
+      "width": 51,
+      "height": 22,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/VictoryRoad_2F/border.bin",
+      "blockdata_filepath": "data/layouts/VictoryRoad_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_VICTORY_ROAD_3F",
+      "name": "VictoryRoad_3F_Layout",
+      "width": 45,
+      "height": 22,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/VictoryRoad_3F/border.bin",
+      "blockdata_filepath": "data/layouts/VictoryRoad_3F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROCKET_HIDEOUT_B1_F",
+      "name": "RocketHideout_B1F_Layout",
+      "width": 28,
+      "height": 34,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSilphCo",
+      "border_filepath": "data/layouts/RocketHideout_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/RocketHideout_B1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROCKET_HIDEOUT_B2_F",
+      "name": "RocketHideout_B2F_Layout",
+      "width": 32,
+      "height": 22,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSilphCo",
+      "border_filepath": "data/layouts/RocketHideout_B2F/border.bin",
+      "blockdata_filepath": "data/layouts/RocketHideout_B2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROCKET_HIDEOUT_ELEVATOR",
+      "name": "RocketHideout_Elevator_Layout",
+      "width": 5,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSilphCo",
+      "border_filepath": "data/layouts/RocketHideout_Elevator/border.bin",
+      "blockdata_filepath": "data/layouts/RocketHideout_Elevator/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SILPH_CO_1F",
+      "name": "SilphCo_1F_Layout",
+      "width": 36,
+      "height": 22,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonDepartmentStore",
+      "border_filepath": "data/layouts/SilphCo_1F/border.bin",
+      "blockdata_filepath": "data/layouts/SilphCo_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SILPH_CO_2F",
+      "name": "SilphCo_2F_Layout",
+      "width": 36,
+      "height": 22,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSilphCo",
+      "border_filepath": "data/layouts/SilphCo_2F/border.bin",
+      "blockdata_filepath": "data/layouts/SilphCo_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SILPH_CO_3F",
+      "name": "SilphCo_3F_Layout",
+      "width": 36,
+      "height": 22,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSilphCo",
+      "border_filepath": "data/layouts/SilphCo_3F/border.bin",
+      "blockdata_filepath": "data/layouts/SilphCo_3F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SILPH_CO_4F",
+      "name": "SilphCo_4F_Layout",
+      "width": 36,
+      "height": 22,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSilphCo",
+      "border_filepath": "data/layouts/SilphCo_4F/border.bin",
+      "blockdata_filepath": "data/layouts/SilphCo_4F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SILPH_CO_5F",
+      "name": "SilphCo_5F_Layout",
+      "width": 36,
+      "height": 22,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSilphCo",
+      "border_filepath": "data/layouts/SilphCo_5F/border.bin",
+      "blockdata_filepath": "data/layouts/SilphCo_5F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SILPH_CO_6F",
+      "name": "SilphCo_6F_Layout",
+      "width": 31,
+      "height": 19,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSilphCo",
+      "border_filepath": "data/layouts/SilphCo_6F/border.bin",
+      "blockdata_filepath": "data/layouts/SilphCo_6F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SILPH_CO_7F",
+      "name": "SilphCo_7F_Layout",
+      "width": 31,
+      "height": 19,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSilphCo",
+      "border_filepath": "data/layouts/SilphCo_7F/border.bin",
+      "blockdata_filepath": "data/layouts/SilphCo_7F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SILPH_CO_8F",
+      "name": "SilphCo_8F_Layout",
+      "width": 31,
+      "height": 19,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSilphCo",
+      "border_filepath": "data/layouts/SilphCo_8F/border.bin",
+      "blockdata_filepath": "data/layouts/SilphCo_8F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SILPH_CO_9F",
+      "name": "SilphCo_9F_Layout",
+      "width": 31,
+      "height": 19,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGameCorner",
+      "border_filepath": "data/layouts/SilphCo_9F/border.bin",
+      "blockdata_filepath": "data/layouts/SilphCo_9F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SILPH_CO_10F",
+      "name": "SilphCo_10F_Layout",
+      "width": 17,
+      "height": 19,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSilphCo",
+      "border_filepath": "data/layouts/SilphCo_10F/border.bin",
+      "blockdata_filepath": "data/layouts/SilphCo_10F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SILPH_CO_11F",
+      "name": "SilphCo_11F_Layout",
+      "width": 17,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSilphCo",
+      "border_filepath": "data/layouts/SilphCo_11F/border.bin",
+      "blockdata_filepath": "data/layouts/SilphCo_11F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SILPH_CO_ELEVATOR",
+      "name": "SilphCo_Elevator_Layout",
+      "width": 5,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSilphCo",
+      "border_filepath": "data/layouts/SilphCo_Elevator/border.bin",
+      "blockdata_filepath": "data/layouts/SilphCo_Elevator/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_POKEMON_MANSION_1F",
+      "name": "PokemonMansion_1F_Layout",
+      "width": 38,
+      "height": 35,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonPokemonMansion",
+      "border_filepath": "data/layouts/PokemonMansion_1F/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonMansion_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_POKEMON_MANSION_2F",
+      "name": "PokemonMansion_2F_Layout",
+      "width": 38,
+      "height": 38,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonPokemonMansion",
+      "border_filepath": "data/layouts/PokemonMansion_2F/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonMansion_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_POKEMON_MANSION_3F",
+      "name": "PokemonMansion_3F_Layout",
+      "width": 24,
+      "height": 14,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonRestaurantHotel",
+      "border_filepath": "data/layouts/PokemonMansion_3F/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonMansion_3F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_VIRTURIA1",
+      "name": "Virturia1_Layout",
+      "width": 26,
+      "height": 44,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonPokemonTower",
+      "border_filepath": "data/layouts/Virturia1/border.bin",
+      "blockdata_filepath": "data/layouts/Virturia1/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SAFARI_ZONE_CENTER",
+      "name": "SafariZone_Center_Layout",
+      "width": 51,
+      "height": 36,
+      "border_width": 3,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonFuchsiaCity",
+      "border_filepath": "data/layouts/SafariZone_Center/border.bin",
+      "blockdata_filepath": "data/layouts/SafariZone_Center/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SAFARI_ZONE_EAST",
+      "name": "SafariZone_East_Layout",
+      "width": 54,
+      "height": 35,
+      "border_width": 3,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonFuchsiaCity",
+      "border_filepath": "data/layouts/SafariZone_East/border.bin",
+      "blockdata_filepath": "data/layouts/SafariZone_East/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SAFARI_ZONE_NORTH_RIJON",
+      "name": "SafariZone_North_Rijon_Layout",
+      "width": 57,
+      "height": 40,
+      "border_width": 3,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/SafariZone_North_Rijon/border.bin",
+      "blockdata_filepath": "data/layouts/SafariZone_North_Rijon/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SAFARI_ZONE_WEST",
+      "name": "SafariZone_West_Layout",
+      "width": 48,
+      "height": 36,
+      "border_width": 3,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonFuchsiaCity",
+      "border_filepath": "data/layouts/SafariZone_West/border.bin",
+      "blockdata_filepath": "data/layouts/SafariZone_West/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SAFARI_ZONE_CENTER_REST_HOUSE",
+      "name": "SafariZone_Center_RestHouse_Layout",
+      "width": 13,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonPokemonCenter",
+      "border_filepath": "data/layouts/SafariZone_Center_RestHouse/border.bin",
+      "blockdata_filepath": "data/layouts/SafariZone_Center_RestHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SAFARI_ZONE_SECRET_HOUSE",
+      "name": "SafariZone_SecretHouse_Layout",
+      "width": 13,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSafariZoneBuilding",
+      "border_filepath": "data/layouts/SafariZone_SecretHouse/border.bin",
+      "blockdata_filepath": "data/layouts/SafariZone_SecretHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CERULEAN_CAVE_1F",
+      "name": "CeruleanCave_1F_Layout",
+      "width": 40,
+      "height": 23,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCeruleanCave",
+      "border_filepath": "data/layouts/CeruleanCave_1F/border.bin",
+      "blockdata_filepath": "data/layouts/CeruleanCave_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CERULEAN_CAVE_2F",
+      "name": "CeruleanCave_2F_Layout",
+      "width": 40,
+      "height": 23,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCeruleanCave",
+      "border_filepath": "data/layouts/CeruleanCave_2F/border.bin",
+      "blockdata_filepath": "data/layouts/CeruleanCave_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CERULEAN_CAVE_B1_F",
+      "name": "CeruleanCave_B1F_Layout",
+      "width": 40,
+      "height": 23,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCeruleanCave",
+      "border_filepath": "data/layouts/CeruleanCave_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/CeruleanCave_B1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_POKEMON_LEAGUE_LORELEIS_ROOM",
+      "name": "PokemonLeague_LoreleisRoom_Layout",
+      "width": 13,
+      "height": 13,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonPokemonLeague",
+      "border_filepath": "data/layouts/PokemonLeague_LoreleisRoom/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonLeague_LoreleisRoom/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_POKEMON_LEAGUE_BRUNOS_ROOM",
+      "name": "PokemonLeague_BrunosRoom_Layout",
+      "width": 13,
+      "height": 13,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonPokemonLeague",
+      "border_filepath": "data/layouts/PokemonLeague_BrunosRoom/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonLeague_BrunosRoom/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_POKEMON_LEAGUE_AGATHAS_ROOM",
+      "name": "PokemonLeague_AgathasRoom_Layout",
+      "width": 13,
+      "height": 13,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonPokemonLeague",
+      "border_filepath": "data/layouts/PokemonLeague_AgathasRoom/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonLeague_AgathasRoom/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_POKEMON_LEAGUE_LANCES_ROOM",
+      "name": "PokemonLeague_LancesRoom_Layout",
+      "width": 28,
+      "height": 24,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonPokemonLeague",
+      "border_filepath": "data/layouts/PokemonLeague_LancesRoom/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonLeague_LancesRoom/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_POKEMON_LEAGUE_CHAMPIONS_ROOM",
+      "name": "PokemonLeague_ChampionsRoom_Layout",
+      "width": 13,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonPokemonLeague",
+      "border_filepath": "data/layouts/PokemonLeague_ChampionsRoom/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonLeague_ChampionsRoom/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_POKEMON_LEAGUE_HALL_OF_FAME",
+      "name": "PokemonLeague_HallOfFame_Layout",
+      "width": 11,
+      "height": 13,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonHallOfFame",
+      "border_filepath": "data/layouts/PokemonLeague_HallOfFame/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonLeague_HallOfFame/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROCK_TUNNEL_1F",
+      "name": "RockTunnel_1F_Layout",
+      "width": 48,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonMtEmber",
+      "border_filepath": "data/layouts/RockTunnel_1F/border.bin",
+      "blockdata_filepath": "data/layouts/RockTunnel_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROCK_TUNNEL_B1_F",
+      "name": "RockTunnel_B1F_Layout",
+      "width": 48,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeafoamIslands",
+      "border_filepath": "data/layouts/RockTunnel_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/RockTunnel_B1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEAFOAM_ISLANDS_1F",
+      "name": "SeafoamIslands_1F_Layout",
+      "width": 50,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonNavelRock",
+      "border_filepath": "data/layouts/SeafoamIslands_1F/border.bin",
+      "blockdata_filepath": "data/layouts/SeafoamIslands_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEAFOAM_ISLANDS_B1_F",
+      "name": "SeafoamIslands_B1F_Layout",
+      "width": 38,
+      "height": 36,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonNavelRock",
+      "border_filepath": "data/layouts/SeafoamIslands_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/SeafoamIslands_B1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEAFOAM_ISLANDS_B2_F",
+      "name": "SeafoamIslands_B2F_Layout",
+      "width": 38,
+      "height": 24,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonNavelRock",
+      "border_filepath": "data/layouts/SeafoamIslands_B2F/border.bin",
+      "blockdata_filepath": "data/layouts/SeafoamIslands_B2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEAFOAM_ISLANDS_B3_F",
+      "name": "SeafoamIslands_B3F_Layout",
+      "width": 38,
+      "height": 24,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonMtEmber",
+      "border_filepath": "data/layouts/SeafoamIslands_B3F/border.bin",
+      "blockdata_filepath": "data/layouts/SeafoamIslands_B3F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEAFOAM_ISLANDS_B4_F",
+      "name": "SeafoamIslands_B4F_Layout",
+      "width": 38,
+      "height": 24,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeafoamIslands",
+      "border_filepath": "data/layouts/SeafoamIslands_B4F/border.bin",
+      "blockdata_filepath": "data/layouts/SeafoamIslands_B4F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_POKEMON_TOWER_1F",
+      "name": "PokemonTower_1F_Layout",
+      "width": 30,
+      "height": 23,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding2",
+      "border_filepath": "data/layouts/PokemonTower_1F/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonTower_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_POKEMON_TOWER_2F",
+      "name": "PokemonTower_2F_Layout",
+      "width": 40,
+      "height": 30,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonViridianGym",
+      "border_filepath": "data/layouts/PokemonTower_2F/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonTower_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_POKEMON_TOWER_3F",
+      "name": "PokemonTower_3F_Layout",
+      "width": 9,
+      "height": 12,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding2",
+      "border_filepath": "data/layouts/PokemonTower_3F/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonTower_3F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_VIRTURIA2",
+      "name": "Virturia2_Layout",
+      "width": 24,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonPokemonTower",
+      "border_filepath": "data/layouts/Virturia2/border.bin",
+      "blockdata_filepath": "data/layouts/Virturia2/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_VIRTURIA3",
+      "name": "Virturia3_Layout",
+      "width": 60,
+      "height": 80,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonPokemonTower",
+      "border_filepath": "data/layouts/Virturia3/border.bin",
+      "blockdata_filepath": "data/layouts/Virturia3/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_POKEMON_TOWER_6F",
+      "name": "PokemonTower_6F_Layout",
+      "width": 24,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonPokemonTower",
+      "border_filepath": "data/layouts/PokemonTower_6F/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonTower_6F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_POKEMON_TOWER_7F",
+      "name": "PokemonTower_7F_Layout",
+      "width": 24,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonPokemonTower",
+      "border_filepath": "data/layouts/PokemonTower_7F/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonTower_7F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_POWER_PLANT",
+      "name": "PowerPlant_Layout",
+      "width": 49,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonPowerPlant",
+      "border_filepath": "data/layouts/PowerPlant/border.bin",
+      "blockdata_filepath": "data/layouts/PowerPlant/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_EMBER_RUBY_PATH_B4_F",
+      "name": "MtEmber_RubyPath_B4F_Layout",
+      "width": 30,
+      "height": 50,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/MtEmber_RubyPath_B4F/border.bin",
+      "blockdata_filepath": "data/layouts/MtEmber_RubyPath_B4F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_EMBER_EXTERIOR",
+      "name": "MtEmber_Exterior_Layout",
+      "width": 57,
+      "height": 54,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands123",
+      "border_filepath": "data/layouts/MtEmber_Exterior/border.bin",
+      "blockdata_filepath": "data/layouts/MtEmber_Exterior/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_EMBER_SUMMIT_PATH_1F",
+      "name": "MtEmber_SummitPath_1F_Layout",
+      "width": 15,
+      "height": 18,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/MtEmber_SummitPath_1F/border.bin",
+      "blockdata_filepath": "data/layouts/MtEmber_SummitPath_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_EMBER_SUMMIT_PATH_2F",
+      "name": "MtEmber_SummitPath_2F_Layout",
+      "width": 48,
+      "height": 46,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonMtEmber",
+      "border_filepath": "data/layouts/MtEmber_SummitPath_2F/border.bin",
+      "blockdata_filepath": "data/layouts/MtEmber_SummitPath_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_EMBER_SUMMIT_PATH_3F",
+      "name": "MtEmber_SummitPath_3F_Layout",
+      "width": 15,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonMtEmber",
+      "border_filepath": "data/layouts/MtEmber_SummitPath_3F/border.bin",
+      "blockdata_filepath": "data/layouts/MtEmber_SummitPath_3F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_EMBER_SUMMIT",
+      "name": "MtEmber_Summit_Layout",
+      "width": 19,
+      "height": 22,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands123",
+      "border_filepath": "data/layouts/MtEmber_Summit/border.bin",
+      "blockdata_filepath": "data/layouts/MtEmber_Summit/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_EMBER_RUBY_PATH_B5_F",
+      "name": "MtEmber_RubyPath_B5F_Layout",
+      "width": 16,
+      "height": 15,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonPewterGym",
+      "border_filepath": "data/layouts/MtEmber_RubyPath_B5F/border.bin",
+      "blockdata_filepath": "data/layouts/MtEmber_RubyPath_B5F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_EMBER_RUBY_PATH_1F",
+      "name": "MtEmber_RubyPath_1F_Layout",
+      "width": 27,
+      "height": 19,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/MtEmber_RubyPath_1F/border.bin",
+      "blockdata_filepath": "data/layouts/MtEmber_RubyPath_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_EMBER_RUBY_PATH_B1_F",
+      "name": "MtEmber_RubyPath_B1F_Layout",
+      "width": 60,
+      "height": 60,
+      "border_width": 3,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonFuchsiaCity",
+      "border_filepath": "data/layouts/MtEmber_RubyPath_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/MtEmber_RubyPath_B1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_EMBER_RUBY_PATH_B2_F",
+      "name": "MtEmber_RubyPath_B2F_Layout",
+      "width": 16,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/MtEmber_RubyPath_B2F/border.bin",
+      "blockdata_filepath": "data/layouts/MtEmber_RubyPath_B2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_EMBER_RUBY_PATH_B3_F",
+      "name": "MtEmber_RubyPath_B3F_Layout",
+      "width": 31,
+      "height": 23,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/MtEmber_RubyPath_B3F/border.bin",
+      "blockdata_filepath": "data/layouts/MtEmber_RubyPath_B3F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_EMBER_RUBY_PATH_B1_F_STAIRS",
+      "name": "MtEmber_RubyPath_B1F_Stairs_Layout",
+      "width": 6,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/MtEmber_RubyPath_B1F_Stairs/border.bin",
+      "blockdata_filepath": "data/layouts/MtEmber_RubyPath_B1F_Stairs/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_EMBER_RUBY_PATH_B2_F_STAIRS",
+      "name": "MtEmber_RubyPath_B2F_Stairs_Layout",
+      "width": 8,
+      "height": 6,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/MtEmber_RubyPath_B2F_Stairs/border.bin",
+      "blockdata_filepath": "data/layouts/MtEmber_RubyPath_B2F_Stairs/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_THREE_ISLAND_BERRY_FOREST",
+      "name": "ThreeIsland_BerryForest_Layout",
+      "width": 57,
+      "height": 47,
+      "border_width": 3,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonBerryForest",
+      "border_filepath": "data/layouts/ThreeIsland_BerryForest/border.bin",
+      "blockdata_filepath": "data/layouts/ThreeIsland_BerryForest/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
+      "name": "FourIsland_IcefallCave_Entrance_Layout",
+      "width": 30,
+      "height": 36,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeafoamIslands",
+      "border_filepath": "data/layouts/FourIsland_IcefallCave_Entrance/border.bin",
+      "blockdata_filepath": "data/layouts/FourIsland_IcefallCave_Entrance/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FOUR_ISLAND_ICEFALL_CAVE_1F",
+      "name": "FourIsland_IcefallCave_1F_Layout",
+      "width": 20,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeafoamIslands",
+      "border_filepath": "data/layouts/FourIsland_IcefallCave_1F/border.bin",
+      "blockdata_filepath": "data/layouts/FourIsland_IcefallCave_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FOUR_ISLAND_ICEFALL_CAVE_B1_F",
+      "name": "FourIsland_IcefallCave_B1F_Layout",
+      "width": 24,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeafoamIslands",
+      "border_filepath": "data/layouts/FourIsland_IcefallCave_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/FourIsland_IcefallCave_B1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FOUR_ISLAND_ICEFALL_CAVE_BACK",
+      "name": "FourIsland_IcefallCave_Back_Layout",
+      "width": 25,
+      "height": 26,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeafoamIslands",
+      "border_filepath": "data/layouts/FourIsland_IcefallCave_Back/border.bin",
+      "blockdata_filepath": "data/layouts/FourIsland_IcefallCave_Back/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_ROCKET_WAREHOUSE",
+      "name": "FiveIsland_RocketWarehouse_Layout",
+      "width": 29,
+      "height": 27,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSilphCo",
+      "border_filepath": "data/layouts/FiveIsland_RocketWarehouse/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_RocketWarehouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIX_ISLAND_DOTTED_HOLE_1F",
+      "name": "SixIsland_DottedHole_1F_Layout",
+      "width": 60,
+      "height": 50,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonRockTunnel",
+      "border_filepath": "data/layouts/SixIsland_DottedHole_1F/border.bin",
+      "blockdata_filepath": "data/layouts/SixIsland_DottedHole_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIX_ISLAND_PATTERN_BUSH",
+      "name": "SixIsland_PatternBush_Layout",
+      "width": 54,
+      "height": 69,
+      "border_width": 3,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonViridianForest",
+      "border_filepath": "data/layouts/SixIsland_PatternBush/border.bin",
+      "blockdata_filepath": "data/layouts/SixIsland_PatternBush/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIX_ISLAND_ALTERING_CAVE",
+      "name": "SixIsland_AlteringCave_Layout",
+      "width": 32,
+      "height": 24,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonRockTunnel",
+      "border_filepath": "data/layouts/SixIsland_AlteringCave/border.bin",
+      "blockdata_filepath": "data/layouts/SixIsland_AlteringCave/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_EXTERIOR_RIJON",
+      "name": "NavelRock_Exterior_Rijon_Layout",
+      "width": 20,
+      "height": 23,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/NavelRock_Exterior_Rijon/border.bin",
+      "blockdata_filepath": "data/layouts/NavelRock_Exterior_Rijon/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TRAINER_TOWER_1F",
+      "name": "TrainerTower_1F_Layout",
+      "width": 18,
+      "height": 17,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonTrainerTower",
+      "border_filepath": "data/layouts/TrainerTower_1F/border.bin",
+      "blockdata_filepath": "data/layouts/TrainerTower_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TRAINER_TOWER_2F",
+      "name": "TrainerTower_2F_Layout",
+      "width": 18,
+      "height": 17,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonTrainerTower",
+      "border_filepath": "data/layouts/TrainerTower_2F/border.bin",
+      "blockdata_filepath": "data/layouts/TrainerTower_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TRAINER_TOWER_3F",
+      "name": "TrainerTower_3F_Layout",
+      "width": 18,
+      "height": 17,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonTrainerTower",
+      "border_filepath": "data/layouts/TrainerTower_3F/border.bin",
+      "blockdata_filepath": "data/layouts/TrainerTower_3F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TRAINER_TOWER_4F",
+      "name": "TrainerTower_4F_Layout",
+      "width": 18,
+      "height": 17,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonTrainerTower",
+      "border_filepath": "data/layouts/TrainerTower_4F/border.bin",
+      "blockdata_filepath": "data/layouts/TrainerTower_4F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TRAINER_TOWER_5F",
+      "name": "TrainerTower_5F_Layout",
+      "width": 18,
+      "height": 17,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonTrainerTower",
+      "border_filepath": "data/layouts/TrainerTower_5F/border.bin",
+      "blockdata_filepath": "data/layouts/TrainerTower_5F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TRAINER_TOWER_6F",
+      "name": "TrainerTower_6F_Layout",
+      "width": 18,
+      "height": 17,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonTrainerTower",
+      "border_filepath": "data/layouts/TrainerTower_6F/border.bin",
+      "blockdata_filepath": "data/layouts/TrainerTower_6F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TRAINER_TOWER_7F",
+      "name": "TrainerTower_7F_Layout",
+      "width": 18,
+      "height": 17,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonTrainerTower",
+      "border_filepath": "data/layouts/TrainerTower_7F/border.bin",
+      "blockdata_filepath": "data/layouts/TrainerTower_7F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TRAINER_TOWER_8F",
+      "name": "TrainerTower_8F_Layout",
+      "width": 18,
+      "height": 17,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonTrainerTower",
+      "border_filepath": "data/layouts/TrainerTower_8F/border.bin",
+      "blockdata_filepath": "data/layouts/TrainerTower_8F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TRAINER_TOWER_ROOF",
+      "name": "TrainerTower_Roof_Layout",
+      "width": 18,
+      "height": 16,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonTrainerTower",
+      "border_filepath": "data/layouts/TrainerTower_Roof/border.bin",
+      "blockdata_filepath": "data/layouts/TrainerTower_Roof/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TRAINER_TOWER_LOBBY",
+      "name": "TrainerTower_Lobby_Layout",
+      "width": 19,
+      "height": 17,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonTrainerTower",
+      "border_filepath": "data/layouts/TrainerTower_Lobby/border.bin",
+      "blockdata_filepath": "data/layouts/TrainerTower_Lobby/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TRAINER_TOWER_ELEVATOR",
+      "name": "TrainerTower_Elevator_Layout",
+      "width": 5,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSilphCo",
+      "border_filepath": "data/layouts/TrainerTower_Elevator/border.bin",
+      "blockdata_filepath": "data/layouts/TrainerTower_Elevator/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ENTRANCE",
+      "name": "FiveIsland_LostCave_Entrance_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/FiveIsland_LostCave_Entrance/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Entrance/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM1",
+      "name": "FiveIsland_LostCave_Room1_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/FiveIsland_LostCave_Room1/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room1/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM2",
+      "name": "FiveIsland_LostCave_Room2_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/FiveIsland_LostCave_Room2/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room2/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM3",
+      "name": "FiveIsland_LostCave_Room3_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/FiveIsland_LostCave_Room3/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room3/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM4",
+      "name": "FiveIsland_LostCave_Room4_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/FiveIsland_LostCave_Room4/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room4/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM5",
+      "name": "FiveIsland_LostCave_Room5_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/FiveIsland_LostCave_Room5/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room5/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM6",
+      "name": "FiveIsland_LostCave_Room6_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/FiveIsland_LostCave_Room6/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room6/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM7",
+      "name": "FiveIsland_LostCave_Room7_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/FiveIsland_LostCave_Room7/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room7/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM8",
+      "name": "FiveIsland_LostCave_Room8_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/FiveIsland_LostCave_Room8/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room8/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM9",
+      "name": "FiveIsland_LostCave_Room9_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/FiveIsland_LostCave_Room9/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room9/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM10",
+      "name": "FiveIsland_LostCave_Room10_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/FiveIsland_LostCave_Room10/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room10/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM11",
+      "name": "FiveIsland_LostCave_Room11_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/FiveIsland_LostCave_Room11/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room11/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM12",
+      "name": "FiveIsland_LostCave_Room12_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/FiveIsland_LostCave_Room12/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room12/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM13",
+      "name": "FiveIsland_LostCave_Room13_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/FiveIsland_LostCave_Room13/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room13/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM14",
+      "name": "FiveIsland_LostCave_Room14_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/FiveIsland_LostCave_Room14/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room14/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEVEN_ISLAND_TANOBY_RUINS_MONEAN_CHAMBER",
+      "name": "SevenIsland_TanobyRuins_MoneanChamber_Layout",
+      "width": 23,
+      "height": 17,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonTanobyRuins",
+      "border_filepath": "data/layouts/SevenIsland_TanobyRuins_MoneanChamber/border.bin",
+      "blockdata_filepath": "data/layouts/SevenIsland_TanobyRuins_MoneanChamber/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEVEN_ISLAND_TANOBY_RUINS_LIPTOO_CHAMBER",
+      "name": "SevenIsland_TanobyRuins_LiptooChamber_Layout",
+      "width": 23,
+      "height": 17,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonTanobyRuins",
+      "border_filepath": "data/layouts/SevenIsland_TanobyRuins_LiptooChamber/border.bin",
+      "blockdata_filepath": "data/layouts/SevenIsland_TanobyRuins_LiptooChamber/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEVEN_ISLAND_TANOBY_RUINS_WEEPTH_CHAMBER",
+      "name": "SevenIsland_TanobyRuins_WeepthChamber_Layout",
+      "width": 23,
+      "height": 17,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonTanobyRuins",
+      "border_filepath": "data/layouts/SevenIsland_TanobyRuins_WeepthChamber/border.bin",
+      "blockdata_filepath": "data/layouts/SevenIsland_TanobyRuins_WeepthChamber/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEVEN_ISLAND_TANOBY_RUINS_DILFORD_CHAMBER",
+      "name": "SevenIsland_TanobyRuins_DilfordChamber_Layout",
+      "width": 23,
+      "height": 17,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonTanobyRuins",
+      "border_filepath": "data/layouts/SevenIsland_TanobyRuins_DilfordChamber/border.bin",
+      "blockdata_filepath": "data/layouts/SevenIsland_TanobyRuins_DilfordChamber/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEVEN_ISLAND_TANOBY_RUINS_SCUFIB_CHAMBER",
+      "name": "SevenIsland_TanobyRuins_ScufibChamber_Layout",
+      "width": 23,
+      "height": 17,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonTanobyRuins",
+      "border_filepath": "data/layouts/SevenIsland_TanobyRuins_ScufibChamber/border.bin",
+      "blockdata_filepath": "data/layouts/SevenIsland_TanobyRuins_ScufibChamber/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEVEN_ISLAND_TANOBY_RUINS_RIXY_CHAMBER",
+      "name": "SevenIsland_TanobyRuins_RixyChamber_Layout",
+      "width": 23,
+      "height": 17,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonTanobyRuins",
+      "border_filepath": "data/layouts/SevenIsland_TanobyRuins_RixyChamber/border.bin",
+      "blockdata_filepath": "data/layouts/SevenIsland_TanobyRuins_RixyChamber/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEVEN_ISLAND_TANOBY_RUINS_VIAPOIS_CHAMBER",
+      "name": "SevenIsland_TanobyRuins_ViapoisChamber_Layout",
+      "width": 23,
+      "height": 17,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonTanobyRuins",
+      "border_filepath": "data/layouts/SevenIsland_TanobyRuins_ViapoisChamber/border.bin",
+      "blockdata_filepath": "data/layouts/SevenIsland_TanobyRuins_ViapoisChamber/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEVEN_ISLAND_SEVAULT_CANYON_TANOBY_KEY",
+      "name": "SevenIsland_SevaultCanyon_TanobyKey_Layout",
+      "width": 15,
+      "height": 16,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonDiglettsCave",
+      "border_filepath": "data/layouts/SevenIsland_SevaultCanyon_TanobyKey/border.bin",
+      "blockdata_filepath": "data/layouts/SevenIsland_SevaultCanyon_TanobyKey/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_1F",
+      "name": "NavelRock_1F_Layout",
+      "width": 17,
+      "height": 26,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/NavelRock_1F/border.bin",
+      "blockdata_filepath": "data/layouts/NavelRock_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_BASE",
+      "name": "NavelRock_Base_Layout",
+      "width": 21,
+      "height": 23,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonNavelRock",
+      "border_filepath": "data/layouts/NavelRock_Base/border.bin",
+      "blockdata_filepath": "data/layouts/NavelRock_Base/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B1_F",
+      "name": "NavelRock_BasePath_B1F_Layout",
+      "width": 7,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonNavelRock",
+      "border_filepath": "data/layouts/NavelRock_BasePath_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/NavelRock_BasePath_B1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B2_F",
+      "name": "NavelRock_BasePath_B2F_Layout",
+      "width": 7,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonNavelRock",
+      "border_filepath": "data/layouts/NavelRock_BasePath_B2F/border.bin",
+      "blockdata_filepath": "data/layouts/NavelRock_BasePath_B2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B3_F",
+      "name": "NavelRock_BasePath_B3F_Layout",
+      "width": 7,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonNavelRock",
+      "border_filepath": "data/layouts/NavelRock_BasePath_B3F/border.bin",
+      "blockdata_filepath": "data/layouts/NavelRock_BasePath_B3F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B4_F",
+      "name": "NavelRock_BasePath_B4F_Layout",
+      "width": 7,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonNavelRock",
+      "border_filepath": "data/layouts/NavelRock_BasePath_B4F/border.bin",
+      "blockdata_filepath": "data/layouts/NavelRock_BasePath_B4F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B5_F",
+      "name": "NavelRock_BasePath_B5F_Layout",
+      "width": 7,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonNavelRock",
+      "border_filepath": "data/layouts/NavelRock_BasePath_B5F/border.bin",
+      "blockdata_filepath": "data/layouts/NavelRock_BasePath_B5F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B6_F",
+      "name": "NavelRock_BasePath_B6F_Layout",
+      "width": 7,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonNavelRock",
+      "border_filepath": "data/layouts/NavelRock_BasePath_B6F/border.bin",
+      "blockdata_filepath": "data/layouts/NavelRock_BasePath_B6F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B7_F",
+      "name": "NavelRock_BasePath_B7F_Layout",
+      "width": 7,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonNavelRock",
+      "border_filepath": "data/layouts/NavelRock_BasePath_B7F/border.bin",
+      "blockdata_filepath": "data/layouts/NavelRock_BasePath_B7F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B8_F",
+      "name": "NavelRock_BasePath_B8F_Layout",
+      "width": 7,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonNavelRock",
+      "border_filepath": "data/layouts/NavelRock_BasePath_B8F/border.bin",
+      "blockdata_filepath": "data/layouts/NavelRock_BasePath_B8F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B9_F",
+      "name": "NavelRock_BasePath_B9F_Layout",
+      "width": 7,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonNavelRock",
+      "border_filepath": "data/layouts/NavelRock_BasePath_B9F/border.bin",
+      "blockdata_filepath": "data/layouts/NavelRock_BasePath_B9F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B10_F",
+      "name": "NavelRock_BasePath_B10F_Layout",
+      "width": 7,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonNavelRock",
+      "border_filepath": "data/layouts/NavelRock_BasePath_B10F/border.bin",
+      "blockdata_filepath": "data/layouts/NavelRock_BasePath_B10F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B11_F",
+      "name": "NavelRock_BasePath_B11F_Layout",
+      "width": 7,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonNavelRock",
+      "border_filepath": "data/layouts/NavelRock_BasePath_B11F/border.bin",
+      "blockdata_filepath": "data/layouts/NavelRock_BasePath_B11F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_B1_F_RIJON",
+      "name": "NavelRock_B1F_Rijon_Layout",
+      "width": 17,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/NavelRock_B1F_Rijon/border.bin",
+      "blockdata_filepath": "data/layouts/NavelRock_B1F_Rijon/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_FORK_RIJON",
+      "name": "NavelRock_Fork_Rijon_Layout",
+      "width": 30,
+      "height": 100,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCave",
+      "border_filepath": "data/layouts/NavelRock_Fork_Rijon/border.bin",
+      "blockdata_filepath": "data/layouts/NavelRock_Fork_Rijon/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ONE_ISLAND_KINDLE_ROAD_EMBER_SPA",
+      "name": "OneIsland_KindleRoad_EmberSpa_Layout",
+      "width": 27,
+      "height": 39,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonMtEmber",
+      "border_filepath": "data/layouts/OneIsland_KindleRoad_EmberSpa/border.bin",
+      "blockdata_filepath": "data/layouts/OneIsland_KindleRoad_EmberSpa/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_BOULDER_CAVES_SOUTH_EXIT",
+      "name": "MtBoulderCaves_SouthExit_Layout",
+      "width": 15,
+      "height": 15,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonMtEmber",
+      "border_filepath": "data/layouts/MtBoulderCaves_SouthExit/border.bin",
+      "blockdata_filepath": "data/layouts/MtBoulderCaves_SouthExit/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_BOULDER_CAVES_NORTH_EXIT",
+      "name": "MtBoulderCaves_NorthExit_Layout",
+      "width": 15,
+      "height": 15,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonMtEmber",
+      "border_filepath": "data/layouts/MtBoulderCaves_NorthExit/border.bin",
+      "blockdata_filepath": "data/layouts/MtBoulderCaves_NorthExit/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GRAVEL_TOWN",
+      "name": "GravelTown_Layout",
+      "width": 24,
+      "height": 43,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonPalletTown",
+      "border_filepath": "data/layouts/GravelTown/border.bin",
+      "blockdata_filepath": "data/layouts/GravelTown/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEASHORE_CITY",
+      "name": "SeashoreCity_Layout",
+      "width": 48,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonPalletTown",
+      "border_filepath": "data/layouts/SeashoreCity/border.bin",
+      "blockdata_filepath": "data/layouts/SeashoreCity/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_JAERU_CITY",
+      "name": "JaeruCity_Layout",
+      "width": 50,
+      "height": 52,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonViridianCity",
+      "border_filepath": "data/layouts/JaeruCity/border.bin",
+      "blockdata_filepath": "data/layouts/JaeruCity/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_HAYWARD_CITY",
+      "name": "HaywardCity_Layout",
+      "width": 48,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCeladonCity",
+      "border_filepath": "data/layouts/HaywardCity/border.bin",
+      "blockdata_filepath": "data/layouts/HaywardCity/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MERSON_CITY",
+      "name": "MersonCity_Layout",
+      "width": 40,
+      "height": 56,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands45",
+      "border_filepath": "data/layouts/MersonCity/border.bin",
+      "blockdata_filepath": "data/layouts/MersonCity/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CASTRO_VALLEY",
+      "name": "CastroValley_Layout",
+      "width": 48,
+      "height": 48,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands45",
+      "border_filepath": "data/layouts/CastroValley/border.bin",
+      "blockdata_filepath": "data/layouts/CastroValley/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MORAGA_TOWN",
+      "name": "MoragaTown_Layout",
+      "width": 60,
+      "height": 50,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonPewterCity",
+      "border_filepath": "data/layouts/MoragaTown/border.bin",
+      "blockdata_filepath": "data/layouts/MoragaTown/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_OWSAURI_CITY",
+      "name": "OwsauriCity_Layout",
+      "width": 48,
+      "height": 52,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCeladonCity",
+      "border_filepath": "data/layouts/OwsauriCity/border.bin",
+      "blockdata_filepath": "data/layouts/OwsauriCity/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_EAGULOU_CITY",
+      "name": "EagulouCity_Layout",
+      "width": 24,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonFuchsiaCity",
+      "border_filepath": "data/layouts/EagulouCity/border.bin",
+      "blockdata_filepath": "data/layouts/EagulouCity/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_INDIGO_PLATEAU_EXTERIOR",
+      "name": "IndigoPlateau_Exterior_Layout",
+      "width": 24,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonIndigoPlateau",
+      "border_filepath": "data/layouts/IndigoPlateau_Exterior/border.bin",
+      "blockdata_filepath": "data/layouts/IndigoPlateau_Exterior/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BOTAN_CITY",
+      "name": "BotanCity_Layout",
+      "width": 48,
+      "height": 50,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSaffronCity",
+      "border_filepath": "data/layouts/BotanCity/border.bin",
+      "blockdata_filepath": "data/layouts/BotanCity/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ORIGAL_MAZE",
+      "name": "OrigalMaze_Layout",
+      "width": 80,
+      "height": 40,
+      "border_width": 3,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonViridianForest",
+      "border_filepath": "data/layouts/OrigalMaze/border.bin",
+      "blockdata_filepath": "data/layouts/OrigalMaze/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GOLDENROD_CITY",
+      "name": "GoldenrodCity_Layout",
+      "width": 60,
+      "height": 46,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCinnabarIsland",
+      "border_filepath": "data/layouts/GoldenrodCity/border.bin",
+      "blockdata_filepath": "data/layouts/GoldenrodCity/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_AZALEA_TOWN",
+      "name": "AzaleaTown_Layout",
+      "width": 60,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands123",
+      "border_filepath": "data/layouts/AzaleaTown/border.bin",
+      "blockdata_filepath": "data/layouts/AzaleaTown/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CROSSE_CIVIC",
+      "name": "CrosseCivic_Layout",
+      "width": 24,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCeruleanCity",
+      "border_filepath": "data/layouts/CrosseCivic/border.bin",
+      "blockdata_filepath": "data/layouts/CrosseCivic/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CAMPLECAPE_CITY",
+      "name": "CamplecapeCity_Layout",
+      "width": 48,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSilphCo",
+      "border_filepath": "data/layouts/CamplecapeCity/border.bin",
+      "blockdata_filepath": "data/layouts/CamplecapeCity/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KYNETON_STOP",
+      "name": "KynetonStop_Layout",
+      "width": 24,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands45",
+      "border_filepath": "data/layouts/KynetonStop/border.bin",
+      "blockdata_filepath": "data/layouts/KynetonStop/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DALEBROOK_TOWN",
+      "name": "DalebrookTown_Layout",
+      "width": 50,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands67",
+      "border_filepath": "data/layouts/DalebrookTown/border.bin",
+      "blockdata_filepath": "data/layouts/DalebrookTown/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_LAKES_ENTRANCE",
+      "name": "LakesEntrance_Layout",
+      "width": 50,
+      "height": 60,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonVermilionCity",
+      "border_filepath": "data/layouts/LakesEntrance/border.bin",
+      "blockdata_filepath": "data/layouts/LakesEntrance/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_HAYWARD_DOCKS",
+      "name": "HaywardDocks_Layout",
+      "width": 44,
+      "height": 86,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonPalletTown",
+      "border_filepath": "data/layouts/HaywardDocks/border.bin",
+      "blockdata_filepath": "data/layouts/HaywardDocks/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_UNITY_PATH",
+      "name": "UnityPath_Layout",
+      "width": 84,
+      "height": 30,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSaffronCity",
+      "border_filepath": "data/layouts/UnityPath/border.bin",
+      "blockdata_filepath": "data/layouts/UnityPath/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_WEST_END_ROAD",
+      "name": "WestEndRoad_Layout",
+      "width": 108,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands45",
+      "border_filepath": "data/layouts/WestEndRoad/border.bin",
+      "blockdata_filepath": "data/layouts/WestEndRoad/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_EQUALITY_RIVER",
+      "name": "EqualityRiver_Layout",
+      "width": 48,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands45",
+      "border_filepath": "data/layouts/EqualityRiver/border.bin",
+      "blockdata_filepath": "data/layouts/EqualityRiver/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TAN_BOAT_CREEK",
+      "name": "TanBoatCreek_Layout",
+      "width": 24,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSaffronCity",
+      "border_filepath": "data/layouts/TanBoatCreek/border.bin",
+      "blockdata_filepath": "data/layouts/TanBoatCreek/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_POWERLINE_ROAD",
+      "name": "PowerlineRoad_Layout",
+      "width": 28,
+      "height": 32,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonLavenderTown",
+      "border_filepath": "data/layouts/PowerlineRoad/border.bin",
+      "blockdata_filepath": "data/layouts/PowerlineRoad/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MERSON_PASS",
+      "name": "MersonPass_Layout",
+      "width": 42,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands45",
+      "border_filepath": "data/layouts/MersonPass/border.bin",
+      "blockdata_filepath": "data/layouts/MersonPass/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_AMBERGREEN_ROAD",
+      "name": "AmbergreenRoad_Layout",
+      "width": 90,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCeladonCity",
+      "border_filepath": "data/layouts/AmbergreenRoad/border.bin",
+      "blockdata_filepath": "data/layouts/AmbergreenRoad/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_BOULDER_RANGE",
+      "name": "MtBoulderRange_Layout",
+      "width": 32,
+      "height": 90,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonLavenderTown",
+      "border_filepath": "data/layouts/MtBoulderRange/border.bin",
+      "blockdata_filepath": "data/layouts/MtBoulderRange/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CASTRO_FIELD",
+      "name": "CastroField_Layout",
+      "width": 46,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonVermilionCity",
+      "border_filepath": "data/layouts/CastroField/border.bin",
+      "blockdata_filepath": "data/layouts/CastroField/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SOUTH_RIJON_GATE",
+      "name": "SouthRijonGate_Layout",
+      "width": 24,
+      "height": 120,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonLavenderTown",
+      "border_filepath": "data/layouts/SouthRijonGate/border.bin",
+      "blockdata_filepath": "data/layouts/SouthRijonGate/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MERSON_CAVE_OUTSIDE",
+      "name": "MersonCave_Outside_Layout",
+      "width": 30,
+      "height": 28,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands45",
+      "border_filepath": "data/layouts/MersonCave_Outside/border.bin",
+      "blockdata_filepath": "data/layouts/MersonCave_Outside/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE15",
+      "name": "Route15_Layout",
+      "width": 72,
+      "height": 30,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonIndigoPlateau",
+      "border_filepath": "data/layouts/Route15/border.bin",
+      "blockdata_filepath": "data/layouts/Route15/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE16",
+      "name": "Route16_Layout",
+      "width": 48,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCeladonCity",
+      "border_filepath": "data/layouts/Route16/border.bin",
+      "blockdata_filepath": "data/layouts/Route16/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE17",
+      "name": "Route17_Layout",
+      "width": 24,
+      "height": 160,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCeladonCity",
+      "border_filepath": "data/layouts/Route17/border.bin",
+      "blockdata_filepath": "data/layouts/Route17/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE18",
+      "name": "Route18_Layout",
+      "width": 60,
+      "height": 18,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCeladonCity",
+      "border_filepath": "data/layouts/Route18/border.bin",
+      "blockdata_filepath": "data/layouts/Route18/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE19",
+      "name": "Route19_Layout",
+      "width": 24,
+      "height": 60,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCeladonCity",
+      "border_filepath": "data/layouts/Route19/border.bin",
+      "blockdata_filepath": "data/layouts/Route19/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE20",
+      "name": "Route20_Layout",
+      "width": 120,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonFuchsiaCity",
+      "border_filepath": "data/layouts/Route20/border.bin",
+      "blockdata_filepath": "data/layouts/Route20/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE21_NORTH",
+      "name": "Route21_North_Layout",
+      "width": 56,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonPalletTown",
+      "border_filepath": "data/layouts/Route21_North/border.bin",
+      "blockdata_filepath": "data/layouts/Route21_North/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE21_SOUTH",
+      "name": "Route21_South_Layout",
+      "width": 24,
+      "height": 50,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonFuchsiaCity",
+      "border_filepath": "data/layouts/Route21_South/border.bin",
+      "blockdata_filepath": "data/layouts/Route21_South/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE22",
+      "name": "Route22_Layout",
+      "width": 48,
+      "height": 24,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands45",
+      "border_filepath": "data/layouts/Route22/border.bin",
+      "blockdata_filepath": "data/layouts/Route22/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE23",
+      "name": "Route23_Layout",
+      "width": 30,
+      "height": 92,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonIndigoPlateau",
+      "border_filepath": "data/layouts/Route23/border.bin",
+      "blockdata_filepath": "data/layouts/Route23/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE24",
+      "name": "Route24_Layout",
+      "width": 38,
+      "height": 60,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCeladonCity",
+      "border_filepath": "data/layouts/Route24/border.bin",
+      "blockdata_filepath": "data/layouts/Route24/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE25",
+      "name": "Route25_Layout",
+      "width": 58,
+      "height": 50,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands45",
+      "border_filepath": "data/layouts/Route25/border.bin",
+      "blockdata_filepath": "data/layouts/Route25/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ONE_ISLAND_KINDLE_ROAD",
+      "name": "OneIsland_KindleRoad_Layout",
+      "width": 24,
+      "height": 140,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands123",
+      "border_filepath": "data/layouts/OneIsland_KindleRoad/border.bin",
+      "blockdata_filepath": "data/layouts/OneIsland_KindleRoad/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ONE_ISLAND_TREASURE_BEACH",
+      "name": "OneIsland_TreasureBeach_Layout",
+      "width": 40,
+      "height": 64,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCinnabarIsland",
+      "border_filepath": "data/layouts/OneIsland_TreasureBeach/border.bin",
+      "blockdata_filepath": "data/layouts/OneIsland_TreasureBeach/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TWO_ISLAND_CAPE_BRINK",
+      "name": "TwoIsland_CapeBrink_Layout",
+      "width": 24,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands45",
+      "border_filepath": "data/layouts/TwoIsland_CapeBrink/border.bin",
+      "blockdata_filepath": "data/layouts/TwoIsland_CapeBrink/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_THREE_ISLAND_BOND_BRIDGE",
+      "name": "ThreeIsland_BondBridge_Layout",
+      "width": 96,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands123",
+      "border_filepath": "data/layouts/ThreeIsland_BondBridge/border.bin",
+      "blockdata_filepath": "data/layouts/ThreeIsland_BondBridge/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PROTOTYPE_SEVII_ISLE_6",
+      "name": "Prototype_SeviiIsle_6_Layout",
+      "width": 14,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonMart",
+      "border_filepath": "data/layouts/Prototype_SeviiIsle_6/border.bin",
+      "blockdata_filepath": "data/layouts/Prototype_SeviiIsle_6/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PROTOTYPE_SEVII_ISLE_7",
+      "name": "Prototype_SeviiIsle_7_Layout",
+      "width": 20,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands67",
+      "border_filepath": "data/layouts/Prototype_SeviiIsle_7/border.bin",
+      "blockdata_filepath": "data/layouts/Prototype_SeviiIsle_7/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PROTOTYPE_SEVII_ISLE_8",
+      "name": "Prototype_SeviiIsle_8_Layout",
+      "width": 84,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands67",
+      "border_filepath": "data/layouts/Prototype_SeviiIsle_8/border.bin",
+      "blockdata_filepath": "data/layouts/Prototype_SeviiIsle_8/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PROTOTYPE_SEVII_ISLE_9",
+      "name": "Prototype_SeviiIsle_9_Layout",
+      "width": 40,
+      "height": 38,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonPalletTown",
+      "border_filepath": "data/layouts/Prototype_SeviiIsle_9/border.bin",
+      "blockdata_filepath": "data/layouts/Prototype_SeviiIsle_9/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_RESORT_GORGEOUS",
+      "name": "FiveIsland_ResortGorgeous_Layout",
+      "width": 72,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands45",
+      "border_filepath": "data/layouts/FiveIsland_ResortGorgeous/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_ResortGorgeous/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_WATER_LABYRINTH",
+      "name": "FiveIsland_WaterLabyrinth_Layout",
+      "width": 72,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands45",
+      "border_filepath": "data/layouts/FiveIsland_WaterLabyrinth/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_WaterLabyrinth/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_MEMORIAL_PILLAR",
+      "name": "FiveIsland_MemorialPillar_Layout",
+      "width": 24,
+      "height": 60,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonCeruleanCity",
+      "border_filepath": "data/layouts/FiveIsland_MemorialPillar/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_MemorialPillar/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIX_ISLAND_OUTCAST_ISLAND",
+      "name": "SixIsland_OutcastIsland_Layout",
+      "width": 24,
+      "height": 80,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands67",
+      "border_filepath": "data/layouts/SixIsland_OutcastIsland/border.bin",
+      "blockdata_filepath": "data/layouts/SixIsland_OutcastIsland/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIX_ISLAND_GREEN_PATH",
+      "name": "SixIsland_GreenPath_Layout",
+      "width": 72,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands67",
+      "border_filepath": "data/layouts/SixIsland_GreenPath/border.bin",
+      "blockdata_filepath": "data/layouts/SixIsland_GreenPath/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIX_ISLAND_WATER_PATH",
+      "name": "SixIsland_WaterPath_Layout",
+      "width": 55,
+      "height": 100,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands45",
+      "border_filepath": "data/layouts/SixIsland_WaterPath/border.bin",
+      "blockdata_filepath": "data/layouts/SixIsland_WaterPath/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIX_ISLAND_RUIN_VALLEY",
+      "name": "SixIsland_RuinValley_Layout",
+      "width": 48,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands67",
+      "border_filepath": "data/layouts/SixIsland_RuinValley/border.bin",
+      "blockdata_filepath": "data/layouts/SixIsland_RuinValley/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEVEN_ISLAND_TRAINER_TOWER",
+      "name": "SevenIsland_TrainerTower_Layout",
+      "width": 46,
+      "height": 30,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands67",
+      "border_filepath": "data/layouts/SevenIsland_TrainerTower/border.bin",
+      "blockdata_filepath": "data/layouts/SevenIsland_TrainerTower/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEVEN_ISLAND_SEVAULT_CANYON_ENTRANCE",
+      "name": "SevenIsland_SevaultCanyon_Entrance_Layout",
+      "width": 24,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands67",
+      "border_filepath": "data/layouts/SevenIsland_SevaultCanyon_Entrance/border.bin",
+      "blockdata_filepath": "data/layouts/SevenIsland_SevaultCanyon_Entrance/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEVEN_ISLAND_SEVAULT_CANYON",
+      "name": "SevenIsland_SevaultCanyon_Layout",
+      "width": 24,
+      "height": 80,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands67",
+      "border_filepath": "data/layouts/SevenIsland_SevaultCanyon/border.bin",
+      "blockdata_filepath": "data/layouts/SevenIsland_SevaultCanyon/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEVEN_ISLAND_TANOBY_RUINS",
+      "name": "SevenIsland_TanobyRuins_Layout",
+      "width": 144,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonSeviiIslands67",
+      "border_filepath": "data/layouts/SevenIsland_TanobyRuins/border.bin",
+      "blockdata_filepath": "data/layouts/SevenIsland_TanobyRuins/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PALLET_TOWN_PLAYERS_HOUSE_1F",
+      "name": "PalletTown_PlayersHouse_1F_Layout",
+      "width": 50,
+      "height": 10,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding1",
+      "border_filepath": "data/layouts/PalletTown_PlayersHouse_1F/border.bin",
+      "blockdata_filepath": "data/layouts/PalletTown_PlayersHouse_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PALLET_TOWN_PLAYERS_HOUSE_2F",
+      "name": "PalletTown_PlayersHouse_2F_Layout",
+      "width": 12,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding1",
+      "border_filepath": "data/layouts/PalletTown_PlayersHouse_2F/border.bin",
+      "blockdata_filepath": "data/layouts/PalletTown_PlayersHouse_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PALLET_TOWN_RIVALS_HOUSE",
+      "name": "PalletTown_RivalsHouse_Layout",
+      "width": 13,
+      "height": 10,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonMart",
+      "border_filepath": "data/layouts/PalletTown_RivalsHouse/border.bin",
+      "blockdata_filepath": "data/layouts/PalletTown_RivalsHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PALLET_TOWN_PROFESSOR_OAKS_LAB",
+      "name": "PalletTown_ProfessorOaksLab_Layout",
+      "width": 13,
+      "height": 14,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonLab",
+      "border_filepath": "data/layouts/PalletTown_ProfessorOaksLab/border.bin",
+      "blockdata_filepath": "data/layouts/PalletTown_ProfessorOaksLab/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_VIRIDIAN_CITY_HOUSE1",
+      "name": "ViridianCity_House1_Layout",
+      "width": 11,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding2",
+      "border_filepath": "data/layouts/ViridianCity_House1/border.bin",
+      "blockdata_filepath": "data/layouts/ViridianCity_House1/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_VIRIDIAN_CITY_GYM",
+      "name": "ViridianCity_Gym_Layout",
+      "width": 20,
+      "height": 24,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSeafoamIslands",
+      "border_filepath": "data/layouts/ViridianCity_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/ViridianCity_Gym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_VIRIDIAN_CITY_HOUSE2",
+      "name": "ViridianCity_House2_Layout",
+      "width": 10,
+      "height": 18,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSchool",
+      "border_filepath": "data/layouts/ViridianCity_House2/border.bin",
+      "blockdata_filepath": "data/layouts/ViridianCity_House2/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_VIRIDIAN_CITY_POKEMON_CENTER_1F",
+      "name": "ViridianCity_PokemonCenter_1F_Layout",
+      "width": 15,
+      "height": 10,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonPokemonCenter",
+      "border_filepath": "data/layouts/ViridianCity_PokemonCenter_1F/border.bin",
+      "blockdata_filepath": "data/layouts/ViridianCity_PokemonCenter_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_VIRIDIAN_CITY_POKEMON_CENTER_2F",
+      "name": "ViridianCity_PokemonCenter_2F_Layout",
+      "width": 15,
+      "height": 10,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonPokemonCenter",
+      "border_filepath": "data/layouts/ViridianCity_PokemonCenter_2F/border.bin",
+      "blockdata_filepath": "data/layouts/ViridianCity_PokemonCenter_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PEWTER_CITY_MUSEUM_1F",
+      "name": "PewterCity_Museum_1F_Layout",
+      "width": 28,
+      "height": 28,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonMuseum",
+      "border_filepath": "data/layouts/PewterCity_Museum_1F/border.bin",
+      "blockdata_filepath": "data/layouts/PewterCity_Museum_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PEWTER_CITY_MUSEUM_2F",
+      "name": "PewterCity_Museum_2F_Layout",
+      "width": 19,
+      "height": 10,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonMuseum",
+      "border_filepath": "data/layouts/PewterCity_Museum_2F/border.bin",
+      "blockdata_filepath": "data/layouts/PewterCity_Museum_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PEWTER_CITY_GYM",
+      "name": "PewterCity_Gym_Layout",
+      "width": 13,
+      "height": 16,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSeafoamIslands",
+      "border_filepath": "data/layouts/PewterCity_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/PewterCity_Gym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PEWTER_CITY_MART",
+      "name": "PewterCity_Mart_Layout",
+      "width": 11,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonMart",
+      "border_filepath": "data/layouts/PewterCity_Mart/border.bin",
+      "blockdata_filepath": "data/layouts/PewterCity_Mart/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PEWTER_CITY_HOUSE1",
+      "name": "PewterCity_House1_Layout",
+      "width": 11,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding2",
+      "border_filepath": "data/layouts/PewterCity_House1/border.bin",
+      "blockdata_filepath": "data/layouts/PewterCity_House1/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PEWTER_CITY_HOUSE2",
+      "name": "PewterCity_House2_Layout",
+      "width": 11,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding2",
+      "border_filepath": "data/layouts/PewterCity_House2/border.bin",
+      "blockdata_filepath": "data/layouts/PewterCity_House2/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CERULEAN_CITY_HOUSE1",
+      "name": "CeruleanCity_House1_Layout",
+      "width": 10,
+      "height": 10,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding2",
+      "border_filepath": "data/layouts/CeruleanCity_House1/border.bin",
+      "blockdata_filepath": "data/layouts/CeruleanCity_House1/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CERULEAN_CITY_HOUSE2",
+      "name": "CeruleanCity_House2_Layout",
+      "width": 15,
+      "height": 14,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonCustomPrimary_721fbc",
+      "secondary_tileset": "gTileset_RijonBurgledHouse",
+      "border_filepath": "data/layouts/CeruleanCity_House2/border.bin",
+      "blockdata_filepath": "data/layouts/CeruleanCity_House2/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CERULEAN_CITY_HOUSE3",
+      "name": "CeruleanCity_House3_Layout",
+      "width": 11,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonCustomSecondary_721944",
+      "border_filepath": "data/layouts/CeruleanCity_House3/border.bin",
+      "blockdata_filepath": "data/layouts/CeruleanCity_House3/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CERULEAN_CITY_GYM",
+      "name": "CeruleanCity_Gym_Layout",
+      "width": 17,
+      "height": 64,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonCeruleanGym",
+      "border_filepath": "data/layouts/CeruleanCity_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/CeruleanCity_Gym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CERULEAN_CITY_BIKE_SHOP",
+      "name": "CeruleanCity_BikeShop_Layout",
+      "width": 11,
+      "height": 10,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonBikeShop",
+      "border_filepath": "data/layouts/CeruleanCity_BikeShop/border.bin",
+      "blockdata_filepath": "data/layouts/CeruleanCity_BikeShop/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CERULEAN_CITY_HOUSE5",
+      "name": "CeruleanCity_House5_Layout",
+      "width": 11,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonCustomSecondary_721944",
+      "border_filepath": "data/layouts/CeruleanCity_House5/border.bin",
+      "blockdata_filepath": "data/layouts/CeruleanCity_House5/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_OWSAURI_CITY_HOUSE7",
+      "name": "OwsauriCity_House7_Layout",
+      "width": 15,
+      "height": 14,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonCustomPrimary_721fbc",
+      "secondary_tileset": "gTileset_RijonBurgledHouse",
+      "border_filepath": "data/layouts/OwsauriCity_House7/border.bin",
+      "blockdata_filepath": "data/layouts/OwsauriCity_House7/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_OWSAURI_CITY_HOUSE8",
+      "name": "OwsauriCity_House8_Layout",
+      "width": 15,
+      "height": 14,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonCustomPrimary_721fbc",
+      "secondary_tileset": "gTileset_RijonBurgledHouse",
+      "border_filepath": "data/layouts/OwsauriCity_House8/border.bin",
+      "blockdata_filepath": "data/layouts/OwsauriCity_House8/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_LAVENDER_TOWN_VOLUNTEER_POKEMON_HOUSE",
+      "name": "LavenderTown_VolunteerPokemonHouse_Layout",
+      "width": 12,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonFanClubDaycare",
+      "border_filepath": "data/layouts/LavenderTown_VolunteerPokemonHouse/border.bin",
+      "blockdata_filepath": "data/layouts/LavenderTown_VolunteerPokemonHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_LAVENDER_TOWN_HOUSE1",
+      "name": "LavenderTown_House1_Layout",
+      "width": 11,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding1",
+      "border_filepath": "data/layouts/LavenderTown_House1/border.bin",
+      "blockdata_filepath": "data/layouts/LavenderTown_House1/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MERSON_CITY_HOUSE3",
+      "name": "MersonCity_House3_Layout",
+      "width": 11,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding1",
+      "border_filepath": "data/layouts/MersonCity_House3/border.bin",
+      "blockdata_filepath": "data/layouts/MersonCity_House3/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_VERMILION_CITY_POKEMON_FAN_CLUB",
+      "name": "VermilionCity_PokemonFanClub_Layout",
+      "width": 12,
+      "height": 12,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonFanClubDaycare",
+      "border_filepath": "data/layouts/VermilionCity_PokemonFanClub/border.bin",
+      "blockdata_filepath": "data/layouts/VermilionCity_PokemonFanClub/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_VERMILION_CITY_GYM",
+      "name": "VermilionCity_Gym_Layout",
+      "width": 31,
+      "height": 30,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonVermilionGym",
+      "border_filepath": "data/layouts/VermilionCity_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/VermilionCity_Gym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CELADON_CITY_DEPARTMENT_STORE_1F",
+      "name": "CeladonCity_DepartmentStore_1F_Layout",
+      "width": 13,
+      "height": 16,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonDepartmentStore",
+      "border_filepath": "data/layouts/CeladonCity_DepartmentStore_1F/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonCity_DepartmentStore_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CELADON_CITY_DEPARTMENT_STORE_2F",
+      "name": "CeladonCity_DepartmentStore_2F_Layout",
+      "width": 13,
+      "height": 15,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonDepartmentStore",
+      "border_filepath": "data/layouts/CeladonCity_DepartmentStore_2F/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonCity_DepartmentStore_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CELADON_CITY_DEPARTMENT_STORE_3F",
+      "name": "CeladonCity_DepartmentStore_3F_Layout",
+      "width": 13,
+      "height": 15,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonDepartmentStore",
+      "border_filepath": "data/layouts/CeladonCity_DepartmentStore_3F/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonCity_DepartmentStore_3F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CELADON_CITY_DEPARTMENT_STORE_4F",
+      "name": "CeladonCity_DepartmentStore_4F_Layout",
+      "width": 13,
+      "height": 15,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonDepartmentStore",
+      "border_filepath": "data/layouts/CeladonCity_DepartmentStore_4F/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonCity_DepartmentStore_4F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CELADON_CITY_DEPARTMENT_STORE_5F",
+      "name": "CeladonCity_DepartmentStore_5F_Layout",
+      "width": 13,
+      "height": 15,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonDepartmentStore",
+      "border_filepath": "data/layouts/CeladonCity_DepartmentStore_5F/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonCity_DepartmentStore_5F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CELADON_CITY_DEPARTMENT_STORE_ROOF",
+      "name": "CeladonCity_DepartmentStore_Roof_Layout",
+      "width": 19,
+      "height": 14,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonDepartmentStore",
+      "border_filepath": "data/layouts/CeladonCity_DepartmentStore_Roof/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonCity_DepartmentStore_Roof/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CELADON_CITY_DEPARTMENT_STORE_ELEVATOR",
+      "name": "CeladonCity_DepartmentStore_Elevator_Layout",
+      "width": 5,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSilphCo",
+      "border_filepath": "data/layouts/CeladonCity_DepartmentStore_Elevator/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonCity_DepartmentStore_Elevator/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CELADON_CITY_CONDOMINIUMS_1F",
+      "name": "CeladonCity_Condominiums_1F_Layout",
+      "width": 15,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonCondominiums",
+      "border_filepath": "data/layouts/CeladonCity_Condominiums_1F/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonCity_Condominiums_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CELADON_CITY_CONDOMINIUMS_2F",
+      "name": "CeladonCity_Condominiums_2F_Layout",
+      "width": 15,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonCondominiums",
+      "border_filepath": "data/layouts/CeladonCity_Condominiums_2F/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonCity_Condominiums_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CELADON_CITY_CONDOMINIUMS_3F",
+      "name": "CeladonCity_Condominiums_3F_Layout",
+      "width": 15,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonCondominiums",
+      "border_filepath": "data/layouts/CeladonCity_Condominiums_3F/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonCity_Condominiums_3F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CELADON_CITY_CONDOMINIUMS_ROOF",
+      "name": "CeladonCity_Condominiums_Roof_Layout",
+      "width": 14,
+      "height": 23,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonCondominiums",
+      "border_filepath": "data/layouts/CeladonCity_Condominiums_Roof/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonCity_Condominiums_Roof/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CELADON_CITY_CONDOMINIUMS_ROOF_ROOM",
+      "name": "CeladonCity_Condominiums_RoofRoom_Layout",
+      "width": 10,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSchool",
+      "border_filepath": "data/layouts/CeladonCity_Condominiums_RoofRoom/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonCity_Condominiums_RoofRoom/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CELADON_CITY_GAME_CORNER",
+      "name": "CeladonCity_GameCorner_Layout",
+      "width": 18,
+      "height": 15,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGameCorner",
+      "border_filepath": "data/layouts/CeladonCity_GameCorner/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonCity_GameCorner/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CELADON_CITY_GYM",
+      "name": "CeladonCity_Gym_Layout",
+      "width": 13,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonCeladonGym",
+      "border_filepath": "data/layouts/CeladonCity_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonCity_Gym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CELADON_CITY_RESTAURANT",
+      "name": "CeladonCity_Restaurant_Layout",
+      "width": 15,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonRestaurantHotel",
+      "border_filepath": "data/layouts/CeladonCity_Restaurant/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonCity_Restaurant/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CELADON_CITY_HOTEL",
+      "name": "CeladonCity_Hotel_Layout",
+      "width": 17,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonLab",
+      "border_filepath": "data/layouts/CeladonCity_Hotel/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonCity_Hotel/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE",
+      "name": "FuchsiaCity_SafariZone_Entrance_Layout",
+      "width": 9,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonPokemonCenter",
+      "border_filepath": "data/layouts/FuchsiaCity_SafariZone_Entrance/border.bin",
+      "blockdata_filepath": "data/layouts/FuchsiaCity_SafariZone_Entrance/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FUCHSIA_CITY_SAFARI_ZONE_OFFICE",
+      "name": "FuchsiaCity_SafariZone_Office_Layout",
+      "width": 20,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonRestaurantHotel",
+      "border_filepath": "data/layouts/FuchsiaCity_SafariZone_Office/border.bin",
+      "blockdata_filepath": "data/layouts/FuchsiaCity_SafariZone_Office/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FUCHSIA_CITY_GYM",
+      "name": "FuchsiaCity_Gym_Layout",
+      "width": 15,
+      "height": 23,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonFuchsiaGym",
+      "border_filepath": "data/layouts/FuchsiaCity_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/FuchsiaCity_Gym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FUCHSIA_CITY_WARDENS_HOUSE",
+      "name": "FuchsiaCity_WardensHouse_Layout",
+      "width": 13,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonCondominiums",
+      "border_filepath": "data/layouts/FuchsiaCity_WardensHouse/border.bin",
+      "blockdata_filepath": "data/layouts/FuchsiaCity_WardensHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FUCHSIA_CITY_HOUSE2",
+      "name": "FuchsiaCity_House2_Layout",
+      "width": 10,
+      "height": 10,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonMuseum",
+      "border_filepath": "data/layouts/FuchsiaCity_House2/border.bin",
+      "blockdata_filepath": "data/layouts/FuchsiaCity_House2/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CINNABAR_ISLAND_GYM",
+      "name": "CinnabarIsland_Gym_Layout",
+      "width": 30,
+      "height": 25,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonCinnabarGym",
+      "border_filepath": "data/layouts/CinnabarIsland_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/CinnabarIsland_Gym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CINNABAR_ISLAND_POKEMON_LAB_ENTRANCE",
+      "name": "CinnabarIsland_PokemonLab_Entrance_Layout",
+      "width": 28,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonLab",
+      "border_filepath": "data/layouts/CinnabarIsland_PokemonLab_Entrance/border.bin",
+      "blockdata_filepath": "data/layouts/CinnabarIsland_PokemonLab_Entrance/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CINNABAR_ISLAND_POKEMON_LAB_LOUNGE",
+      "name": "CinnabarIsland_PokemonLab_Lounge_Layout",
+      "width": 15,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonFanClubDaycare",
+      "border_filepath": "data/layouts/CinnabarIsland_PokemonLab_Lounge/border.bin",
+      "blockdata_filepath": "data/layouts/CinnabarIsland_PokemonLab_Lounge/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CINNABAR_ISLAND_POKEMON_LAB_RESEARCH_ROOM",
+      "name": "CinnabarIsland_PokemonLab_ResearchRoom_Layout",
+      "width": 15,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonLab",
+      "border_filepath": "data/layouts/CinnabarIsland_PokemonLab_ResearchRoom/border.bin",
+      "blockdata_filepath": "data/layouts/CinnabarIsland_PokemonLab_ResearchRoom/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM",
+      "name": "CinnabarIsland_PokemonLab_ExperimentRoom_Layout",
+      "width": 15,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonLab",
+      "border_filepath": "data/layouts/CinnabarIsland_PokemonLab_ExperimentRoom/border.bin",
+      "blockdata_filepath": "data/layouts/CinnabarIsland_PokemonLab_ExperimentRoom/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_INDIGO_PLATEAU_POKEMON_CENTER_1F",
+      "name": "IndigoPlateau_PokemonCenter_1F_Layout",
+      "width": 25,
+      "height": 18,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonPokemonCenter",
+      "border_filepath": "data/layouts/IndigoPlateau_PokemonCenter_1F/border.bin",
+      "blockdata_filepath": "data/layouts/IndigoPlateau_PokemonCenter_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SAFFRON_CITY_COPYCATS_HOUSE_1F",
+      "name": "SaffronCity_CopycatsHouse_1F_Layout",
+      "width": 30,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonTrainerTower",
+      "border_filepath": "data/layouts/SaffronCity_CopycatsHouse_1F/border.bin",
+      "blockdata_filepath": "data/layouts/SaffronCity_CopycatsHouse_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SAFFRON_CITY_COPYCATS_HOUSE_2F",
+      "name": "SaffronCity_CopycatsHouse_2F_Layout",
+      "width": 12,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding1",
+      "border_filepath": "data/layouts/SaffronCity_CopycatsHouse_2F/border.bin",
+      "blockdata_filepath": "data/layouts/SaffronCity_CopycatsHouse_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SAFFRON_CITY_DOJO",
+      "name": "SaffronCity_Dojo_Layout",
+      "width": 13,
+      "height": 16,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonPewterGym",
+      "border_filepath": "data/layouts/SaffronCity_Dojo/border.bin",
+      "blockdata_filepath": "data/layouts/SaffronCity_Dojo/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SAFFRON_CITY_GYM",
+      "name": "SaffronCity_Gym_Layout",
+      "width": 48,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonPalletTown",
+      "border_filepath": "data/layouts/SaffronCity_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/SaffronCity_Gym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SAFFRON_CITY_POKEMON_TRAINER_FAN_CLUB",
+      "name": "SaffronCity_PokemonTrainerFanClub_Layout",
+      "width": 11,
+      "height": 17,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonFanClubDaycare",
+      "border_filepath": "data/layouts/SaffronCity_PokemonTrainerFanClub/border.bin",
+      "blockdata_filepath": "data/layouts/SaffronCity_PokemonTrainerFanClub/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE2_CASTRO_FOREST_SOUTH_ENTRANCE",
+      "name": "Route2_CastroForest_SouthEntrance_Layout",
+      "width": 15,
+      "height": 12,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding2",
+      "border_filepath": "data/layouts/Route2_CastroForest_SouthEntrance/border.bin",
+      "blockdata_filepath": "data/layouts/Route2_CastroForest_SouthEntrance/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE5_POKEMON_DAY_CARE",
+      "name": "Route5_PokemonDayCare_Layout",
+      "width": 12,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonFanClubDaycare",
+      "border_filepath": "data/layouts/Route5_PokemonDayCare/border.bin",
+      "blockdata_filepath": "data/layouts/Route5_PokemonDayCare/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE5_SOUTH_ENTRANCE",
+      "name": "Route5_SouthEntrance_Layout",
+      "width": 9,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding2",
+      "border_filepath": "data/layouts/Route5_SouthEntrance/border.bin",
+      "blockdata_filepath": "data/layouts/Route5_SouthEntrance/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_UNKNOWN_MAP_18_01",
+      "name": "UnknownMap_18_01_Layout",
+      "width": 13,
+      "height": 12,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding2",
+      "border_filepath": "data/layouts/UnknownMap_18_01/border.bin",
+      "blockdata_filepath": "data/layouts/UnknownMap_18_01/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE7_EAST_ENTRANCE",
+      "name": "Route7_EastEntrance_Layout",
+      "width": 13,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding2",
+      "border_filepath": "data/layouts/Route7_EastEntrance/border.bin",
+      "blockdata_filepath": "data/layouts/Route7_EastEntrance/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE11_EAST_ENTRANCE_2F",
+      "name": "Route11_EastEntrance_2F_Layout",
+      "width": 13,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding2",
+      "border_filepath": "data/layouts/Route11_EastEntrance_2F/border.bin",
+      "blockdata_filepath": "data/layouts/Route11_EastEntrance_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE12_NORTH_ENTRANCE_1F",
+      "name": "Route12_NorthEntrance_1F_Layout",
+      "width": 11,
+      "height": 13,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding2",
+      "border_filepath": "data/layouts/Route12_NorthEntrance_1F/border.bin",
+      "blockdata_filepath": "data/layouts/Route12_NorthEntrance_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE12_FISHING_HOUSE",
+      "name": "Route12_FishingHouse_Layout",
+      "width": 11,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding2",
+      "border_filepath": "data/layouts/Route12_FishingHouse/border.bin",
+      "blockdata_filepath": "data/layouts/Route12_FishingHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE16_NORTH_ENTRANCE_1F",
+      "name": "Route16_NorthEntrance_1F_Layout",
+      "width": 13,
+      "height": 18,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding2",
+      "border_filepath": "data/layouts/Route16_NorthEntrance_1F/border.bin",
+      "blockdata_filepath": "data/layouts/Route16_NorthEntrance_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE22_NORTH_ENTRANCE",
+      "name": "Route22_NorthEntrance_Layout",
+      "width": 15,
+      "height": 12,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding2",
+      "border_filepath": "data/layouts/Route22_NorthEntrance/border.bin",
+      "blockdata_filepath": "data/layouts/Route22_NorthEntrance/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE25_SEA_COTTAGE",
+      "name": "Route25_SeaCottage_Layout",
+      "width": 15,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSeaCottage",
+      "border_filepath": "data/layouts/Route25_SeaCottage/border.bin",
+      "blockdata_filepath": "data/layouts/Route25_SeaCottage/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEVEN_ISLAND_HOUSE_ROOM1",
+      "name": "SevenIsland_House_Room1_Layout",
+      "width": 11,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSeafoamIslands",
+      "border_filepath": "data/layouts/SevenIsland_House_Room1/border.bin",
+      "blockdata_filepath": "data/layouts/SevenIsland_House_Room1/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEVEN_ISLAND_HOUSE_ROOM2",
+      "name": "SevenIsland_House_Room2_Layout",
+      "width": 12,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding2",
+      "border_filepath": "data/layouts/SevenIsland_House_Room2/border.bin",
+      "blockdata_filepath": "data/layouts/SevenIsland_House_Room2/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ONE_ISLAND_POKEMON_CENTER_1F",
+      "name": "OneIsland_PokemonCenter_1F_Layout",
+      "width": 19,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonPokemonCenter",
+      "border_filepath": "data/layouts/OneIsland_PokemonCenter_1F/border.bin",
+      "blockdata_filepath": "data/layouts/OneIsland_PokemonCenter_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ONE_ISLAND_POKEMON_CENTER_2F",
+      "name": "OneIsland_PokemonCenter_2F_Layout",
+      "width": 15,
+      "height": 10,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonPokemonCenter",
+      "border_filepath": "data/layouts/OneIsland_PokemonCenter_2F/border.bin",
+      "blockdata_filepath": "data/layouts/OneIsland_PokemonCenter_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ONE_ISLAND_HARBOR",
+      "name": "OneIsland_Harbor_Layout",
+      "width": 17,
+      "height": 13,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonGeneral",
+      "secondary_tileset": "gTileset_RijonIslandHarbor",
+      "border_filepath": "data/layouts/OneIsland_Harbor/border.bin",
+      "blockdata_filepath": "data/layouts/OneIsland_Harbor/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TWO_ISLAND_JOYFUL_GAME_CORNER",
+      "name": "TwoIsland_JoyfulGameCorner_Layout",
+      "width": 12,
+      "height": 10,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGameCorner",
+      "border_filepath": "data/layouts/TwoIsland_JoyfulGameCorner/border.bin",
+      "blockdata_filepath": "data/layouts/TwoIsland_JoyfulGameCorner/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_THREE_ISLAND_HOUSE1",
+      "name": "ThreeIsland_House1_Layout",
+      "width": 11,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonLab",
+      "border_filepath": "data/layouts/ThreeIsland_House1/border.bin",
+      "blockdata_filepath": "data/layouts/ThreeIsland_House1/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FOUR_ISLAND_POKEMON_DAY_CARE",
+      "name": "FourIsland_PokemonDayCare_Layout",
+      "width": 12,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonFanClubDaycare",
+      "border_filepath": "data/layouts/FourIsland_PokemonDayCare/border.bin",
+      "blockdata_filepath": "data/layouts/FourIsland_PokemonDayCare/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FOUR_ISLAND_LORELEIS_HOUSE",
+      "name": "FourIsland_LoreleisHouse_Layout",
+      "width": 11,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonSafariZoneBuilding",
+      "border_filepath": "data/layouts/FourIsland_LoreleisHouse/border.bin",
+      "blockdata_filepath": "data/layouts/FourIsland_LoreleisHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_RESORT_GORGEOUS_HOUSE",
+      "name": "FiveIsland_ResortGorgeous_House_Layout",
+      "width": 11,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonMuseum",
+      "border_filepath": "data/layouts/FiveIsland_ResortGorgeous_House/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_ResortGorgeous_House/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SEASHORE_CITY_HAYWARD_DOCKS_SOUTH_ENTRANCE",
+      "name": "SeashoreCity_HaywardDocks_SouthEntrance_Layout",
+      "width": 9,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_RijonBuilding",
+      "secondary_tileset": "gTileset_RijonGenericBuilding2",
+      "border_filepath": "data/layouts/SeashoreCity_HaywardDocks_SouthEntrance/border.bin",
+      "blockdata_filepath": "data/layouts/SeashoreCity_HaywardDocks_SouthEntrance/map.bin",
       "layout_version": "emerald"
     }
   ]

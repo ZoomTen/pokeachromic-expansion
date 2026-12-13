@@ -1,0 +1,63 @@
+{
+  "id": "MAP_MT_BOULDER_RANGE",
+  "name": "MtBoulderRange",
+  "layout": "LAYOUT_MT_BOULDER_RANGE",
+  "music": "MUS_LITTLEROOT",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_NONE",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_MERSON_CITY",
+      "offset": -6,
+      "direction": "down"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 17,
+      "y": 6,
+      "elevation": 3,
+      "dest_map": "MAP_UNDERGROUND_PATH_EAST_ENTRANCE",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 20,
+      "y": 56,
+      "elevation": 3,
+      "dest_map": "MAP_MT_BOULDER_CAVES_SOUTH_EXIT",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 18,
+      "y": 22,
+      "elevation": 3,
+      "dest_map": "MAP_POWER_PLANT",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 13,
+      "y": 19,
+      "elevation": 0,
+      "dest_map": "MAP_CELADON_CITY_CONDOMINIUMS_1F",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 23,
+      "y": 48,
+      "elevation": 3,
+      "dest_map": "MAP_MT_BOULDER_CAVES_NORTH_EXIT",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

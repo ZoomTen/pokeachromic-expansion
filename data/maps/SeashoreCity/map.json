@@ -1,0 +1,80 @@
+{
+  "id": "MAP_SEASHORE_CITY",
+  "name": "SeashoreCity",
+  "layout": "LAYOUT_SEASHORE_CITY",
+  "music": "MUS_OLDALE",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_SEASHORE_CITY",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_TOWN",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_HAYWARD_DOCKS",
+      "offset": 8,
+      "direction": "up"
+    },
+    {
+      "map": "MAP_ROUTE21_NORTH",
+      "offset": 6,
+      "direction": "down"
+    },
+    {
+      "map": "MAP_ROUTE22",
+      "offset": 10,
+      "direction": "dive"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 22,
+      "y": 30,
+      "elevation": 0,
+      "dest_map": "MAP_PALLET_TOWN_PLAYERS_HOUSE_1F",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 22,
+      "y": 22,
+      "elevation": 3,
+      "dest_map": "MAP_VIRIDIAN_CITY_HOUSE1",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 33,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_SAFFRON_CITY_GYM",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 28,
+      "y": 21,
+      "elevation": 0,
+      "dest_map": "MAP_VIRIDIAN_CITY_HOUSE2",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 30,
+      "y": 30,
+      "elevation": 0,
+      "dest_map": "MAP_PALLET_TOWN_PLAYERS_HOUSE_1F",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 19,
+      "y": 4,
+      "elevation": 3,
+      "dest_map": "MAP_SEASHORE_CITY_HAYWARD_DOCKS_SOUTH_ENTRANCE",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

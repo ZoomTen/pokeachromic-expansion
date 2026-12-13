@@ -1,0 +1,43 @@
+{
+  "id": "MAP_CINNABAR_ISLAND_GYM",
+  "name": "CinnabarIsland_Gym",
+  "layout": "LAYOUT_CINNABAR_ISLAND_GYM",
+  "music": "MUS_VERDANTURF",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_NONE",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": false,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_GYM",
+  "connections": null,
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 24,
+      "y": 23,
+      "elevation": 3,
+      "dest_map": "MAP_EAGULOU_CITY",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 25,
+      "y": 23,
+      "elevation": 3,
+      "dest_map": "MAP_EQUALITY_RIVER",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 26,
+      "y": 23,
+      "elevation": 3,
+      "dest_map": "MAP_EAGULOU_CITY",
+      "dest_warp_id": "1"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

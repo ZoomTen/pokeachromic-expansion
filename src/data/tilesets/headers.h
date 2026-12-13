@@ -832,3 +832,676 @@ const struct Tileset gTileset_UnionRoom =
     .callback = NULL,
 };
 
+
+// Rijon tilesets
+
+const struct Tileset gTileset_RijonGeneral =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_RijonGeneral,
+    .palettes = gTilesetPalettes_RijonGeneral,
+    .metatiles = gMetatiles_RijonGeneral,
+    .metatileAttributes = gMetatileAttributes_RijonGeneral,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonBuilding =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_RijonBuilding,
+    .palettes = gTilesetPalettes_RijonBuilding,
+    .metatiles = gMetatiles_RijonBuilding,
+    .metatileAttributes = gMetatileAttributes_RijonBuilding,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonCustomPrimary_721fbc =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_RijonCustomPrimary_721fbc,
+    .palettes = gTilesetPalettes_RijonCustomPrimary_721fbc,
+    .metatiles = gMetatiles_RijonCustomPrimary_721fbc,
+    .metatileAttributes = gMetatileAttributes_RijonCustomPrimary_721fbc,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonPalletTown =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonPalletTown,
+    .palettes = gTilesetPalettes_RijonPalletTown,
+    .metatiles = gMetatiles_RijonPalletTown,
+    .metatileAttributes = gMetatileAttributes_RijonPalletTown,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonViridianCity =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonViridianCity,
+    .palettes = gTilesetPalettes_RijonViridianCity,
+    .metatiles = gMetatiles_RijonViridianCity,
+    .metatileAttributes = gMetatileAttributes_RijonViridianCity,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonPewterCity =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonPewterCity,
+    .palettes = gTilesetPalettes_RijonPewterCity,
+    .metatiles = gMetatiles_RijonPewterCity,
+    .metatileAttributes = gMetatileAttributes_RijonPewterCity,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonCeruleanCity =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonCeruleanCity,
+    .palettes = gTilesetPalettes_RijonCeruleanCity,
+    .metatiles = gMetatiles_RijonCeruleanCity,
+    .metatileAttributes = gMetatileAttributes_RijonCeruleanCity,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonLavenderTown =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonLavenderTown,
+    .palettes = gTilesetPalettes_RijonLavenderTown,
+    .metatiles = gMetatiles_RijonLavenderTown,
+    .metatileAttributes = gMetatileAttributes_RijonLavenderTown,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonVermilionCity =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonVermilionCity,
+    .palettes = gTilesetPalettes_RijonVermilionCity,
+    .metatiles = gMetatiles_RijonVermilionCity,
+    .metatileAttributes = gMetatileAttributes_RijonVermilionCity,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonCeladonCity =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonCeladonCity,
+    .palettes = gTilesetPalettes_RijonCeladonCity,
+    .metatiles = gMetatiles_RijonCeladonCity,
+    .metatileAttributes = gMetatileAttributes_RijonCeladonCity,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonFuchsiaCity =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonFuchsiaCity,
+    .palettes = gTilesetPalettes_RijonFuchsiaCity,
+    .metatiles = gMetatiles_RijonFuchsiaCity,
+    .metatileAttributes = gMetatileAttributes_RijonFuchsiaCity,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonCinnabarIsland =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonCinnabarIsland,
+    .palettes = gTilesetPalettes_RijonCinnabarIsland,
+    .metatiles = gMetatiles_RijonCinnabarIsland,
+    .metatileAttributes = gMetatileAttributes_RijonCinnabarIsland,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonIndigoPlateau =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonIndigoPlateau,
+    .palettes = gTilesetPalettes_RijonIndigoPlateau,
+    .metatiles = gMetatiles_RijonIndigoPlateau,
+    .metatileAttributes = gMetatileAttributes_RijonIndigoPlateau,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonSaffronCity =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonSaffronCity,
+    .palettes = gTilesetPalettes_RijonSaffronCity,
+    .metatiles = gMetatiles_RijonSaffronCity,
+    .metatileAttributes = gMetatileAttributes_RijonSaffronCity,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonMart =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonMart,
+    .palettes = gTilesetPalettes_RijonMart,
+    .metatiles = gMetatiles_RijonMart,
+    .metatileAttributes = gMetatileAttributes_RijonMart,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonPokemonCenter =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonPokemonCenter,
+    .palettes = gTilesetPalettes_RijonPokemonCenter,
+    .metatiles = gMetatiles_RijonPokemonCenter,
+    .metatileAttributes = gMetatileAttributes_RijonPokemonCenter,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonCave =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonCave,
+    .palettes = gTilesetPalettes_RijonCave,
+    .metatiles = gMetatiles_RijonCave,
+    .metatileAttributes = gMetatileAttributes_RijonCave,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonMuseum =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonMuseum,
+    .palettes = gTilesetPalettes_RijonMuseum,
+    .metatiles = gMetatiles_RijonMuseum,
+    .metatileAttributes = gMetatileAttributes_RijonMuseum,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonBikeShop =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonBikeShop,
+    .palettes = gTilesetPalettes_RijonBikeShop,
+    .metatiles = gMetatiles_RijonBikeShop,
+    .metatileAttributes = gMetatileAttributes_RijonBikeShop,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonGenericBuilding1 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonGenericBuilding1,
+    .palettes = gTilesetPalettes_RijonGenericBuilding1,
+    .metatiles = gMetatiles_RijonGenericBuilding1,
+    .metatileAttributes = gMetatileAttributes_RijonGenericBuilding1,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonLab =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonLab,
+    .palettes = gTilesetPalettes_RijonLab,
+    .metatiles = gMetatiles_RijonLab,
+    .metatileAttributes = gMetatileAttributes_RijonLab,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonFuchsiaGym =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonFuchsiaGym,
+    .palettes = gTilesetPalettes_RijonFuchsiaGym,
+    .metatiles = gMetatiles_RijonFuchsiaGym,
+    .metatileAttributes = gMetatileAttributes_RijonFuchsiaGym,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonViridianGym =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonViridianGym,
+    .palettes = gTilesetPalettes_RijonViridianGym,
+    .metatiles = gMetatiles_RijonViridianGym,
+    .metatileAttributes = gMetatileAttributes_RijonViridianGym,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonGameCorner =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonGameCorner,
+    .palettes = gTilesetPalettes_RijonGameCorner,
+    .metatiles = gMetatiles_RijonGameCorner,
+    .metatileAttributes = gMetatileAttributes_RijonGameCorner,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonPewterGym =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonPewterGym,
+    .palettes = gTilesetPalettes_RijonPewterGym,
+    .metatiles = gMetatiles_RijonPewterGym,
+    .metatileAttributes = gMetatileAttributes_RijonPewterGym,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonCeruleanGym =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonCeruleanGym,
+    .palettes = gTilesetPalettes_RijonCeruleanGym,
+    .metatiles = gMetatiles_RijonCeruleanGym,
+    .metatileAttributes = gMetatileAttributes_RijonCeruleanGym,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonVermilionGym =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonVermilionGym,
+    .palettes = gTilesetPalettes_RijonVermilionGym,
+    .metatiles = gMetatiles_RijonVermilionGym,
+    .metatileAttributes = gMetatileAttributes_RijonVermilionGym,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonCeladonGym =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonCeladonGym,
+    .palettes = gTilesetPalettes_RijonCeladonGym,
+    .metatiles = gMetatiles_RijonCeladonGym,
+    .metatileAttributes = gMetatileAttributes_RijonCeladonGym,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonCinnabarGym =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonCinnabarGym,
+    .palettes = gTilesetPalettes_RijonCinnabarGym,
+    .metatiles = gMetatiles_RijonCinnabarGym,
+    .metatileAttributes = gMetatileAttributes_RijonCinnabarGym,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonSSAnne =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonSSAnne,
+    .palettes = gTilesetPalettes_RijonSSAnne,
+    .metatiles = gMetatiles_RijonSSAnne,
+    .metatileAttributes = gMetatileAttributes_RijonSSAnne,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonViridianForest =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonViridianForest,
+    .palettes = gTilesetPalettes_RijonViridianForest,
+    .metatiles = gMetatiles_RijonViridianForest,
+    .metatileAttributes = gMetatileAttributes_RijonViridianForest,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonRockTunnel =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonRockTunnel,
+    .palettes = gTilesetPalettes_RijonRockTunnel,
+    .metatiles = gMetatiles_RijonRockTunnel,
+    .metatileAttributes = gMetatileAttributes_RijonRockTunnel,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonDiglettsCave =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonDiglettsCave,
+    .palettes = gTilesetPalettes_RijonDiglettsCave,
+    .metatiles = gMetatiles_RijonDiglettsCave,
+    .metatileAttributes = gMetatileAttributes_RijonDiglettsCave,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonSeafoamIslands =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonSeafoamIslands,
+    .palettes = gTilesetPalettes_RijonSeafoamIslands,
+    .metatiles = gMetatiles_RijonSeafoamIslands,
+    .metatileAttributes = gMetatileAttributes_RijonSeafoamIslands,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonCeruleanCave =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonCeruleanCave,
+    .palettes = gTilesetPalettes_RijonCeruleanCave,
+    .metatiles = gMetatiles_RijonCeruleanCave,
+    .metatileAttributes = gMetatileAttributes_RijonCeruleanCave,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonDepartmentStore =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonDepartmentStore,
+    .palettes = gTilesetPalettes_RijonDepartmentStore,
+    .metatiles = gMetatiles_RijonDepartmentStore,
+    .metatileAttributes = gMetatileAttributes_RijonDepartmentStore,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonGenericBuilding2 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonGenericBuilding2,
+    .palettes = gTilesetPalettes_RijonGenericBuilding2,
+    .metatiles = gMetatiles_RijonGenericBuilding2,
+    .metatileAttributes = gMetatileAttributes_RijonGenericBuilding2,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonPowerPlant =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonPowerPlant,
+    .palettes = gTilesetPalettes_RijonPowerPlant,
+    .metatiles = gMetatiles_RijonPowerPlant,
+    .metatileAttributes = gMetatileAttributes_RijonPowerPlant,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonSeaCottage =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonSeaCottage,
+    .palettes = gTilesetPalettes_RijonSeaCottage,
+    .metatiles = gMetatiles_RijonSeaCottage,
+    .metatileAttributes = gMetatileAttributes_RijonSeaCottage,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonSilphCo =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonSilphCo,
+    .palettes = gTilesetPalettes_RijonSilphCo,
+    .metatiles = gMetatiles_RijonSilphCo,
+    .metatileAttributes = gMetatileAttributes_RijonSilphCo,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonUndergroundPath =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonUndergroundPath,
+    .palettes = gTilesetPalettes_RijonUndergroundPath,
+    .metatiles = gMetatiles_RijonUndergroundPath,
+    .metatileAttributes = gMetatileAttributes_RijonUndergroundPath,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonPokemonTower =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonPokemonTower,
+    .palettes = gTilesetPalettes_RijonPokemonTower,
+    .metatiles = gMetatiles_RijonPokemonTower,
+    .metatileAttributes = gMetatileAttributes_RijonPokemonTower,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonSafariZoneBuilding =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonSafariZoneBuilding,
+    .palettes = gTilesetPalettes_RijonSafariZoneBuilding,
+    .metatiles = gMetatiles_RijonSafariZoneBuilding,
+    .metatileAttributes = gMetatileAttributes_RijonSafariZoneBuilding,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonPokemonMansion =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonPokemonMansion,
+    .palettes = gTilesetPalettes_RijonPokemonMansion,
+    .metatiles = gMetatiles_RijonPokemonMansion,
+    .metatileAttributes = gMetatileAttributes_RijonPokemonMansion,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonRestaurantHotel =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonRestaurantHotel,
+    .palettes = gTilesetPalettes_RijonRestaurantHotel,
+    .metatiles = gMetatiles_RijonRestaurantHotel,
+    .metatileAttributes = gMetatileAttributes_RijonRestaurantHotel,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonSchool =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonSchool,
+    .palettes = gTilesetPalettes_RijonSchool,
+    .metatiles = gMetatiles_RijonSchool,
+    .metatileAttributes = gMetatileAttributes_RijonSchool,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonFanClubDaycare =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonFanClubDaycare,
+    .palettes = gTilesetPalettes_RijonFanClubDaycare,
+    .metatiles = gMetatiles_RijonFanClubDaycare,
+    .metatileAttributes = gMetatileAttributes_RijonFanClubDaycare,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonCondominiums =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonCondominiums,
+    .palettes = gTilesetPalettes_RijonCondominiums,
+    .metatiles = gMetatiles_RijonCondominiums,
+    .metatileAttributes = gMetatileAttributes_RijonCondominiums,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonBurgledHouse =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonBurgledHouse,
+    .palettes = gTilesetPalettes_RijonBurgledHouse,
+    .metatiles = gMetatiles_RijonBurgledHouse,
+    .metatileAttributes = gMetatileAttributes_RijonBurgledHouse,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonMtEmber =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonMtEmber,
+    .palettes = gTilesetPalettes_RijonMtEmber,
+    .metatiles = gMetatiles_RijonMtEmber,
+    .metatileAttributes = gMetatileAttributes_RijonMtEmber,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonBerryForest =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonBerryForest,
+    .palettes = gTilesetPalettes_RijonBerryForest,
+    .metatiles = gMetatiles_RijonBerryForest,
+    .metatileAttributes = gMetatileAttributes_RijonBerryForest,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonNavelRock =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonNavelRock,
+    .palettes = gTilesetPalettes_RijonNavelRock,
+    .metatiles = gMetatiles_RijonNavelRock,
+    .metatileAttributes = gMetatileAttributes_RijonNavelRock,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonTanobyRuins =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonTanobyRuins,
+    .palettes = gTilesetPalettes_RijonTanobyRuins,
+    .metatiles = gMetatiles_RijonTanobyRuins,
+    .metatileAttributes = gMetatileAttributes_RijonTanobyRuins,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonSeviiIslands123 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonSeviiIslands123,
+    .palettes = gTilesetPalettes_RijonSeviiIslands123,
+    .metatiles = gMetatiles_RijonSeviiIslands123,
+    .metatileAttributes = gMetatileAttributes_RijonSeviiIslands123,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonSeviiIslands45 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonSeviiIslands45,
+    .palettes = gTilesetPalettes_RijonSeviiIslands45,
+    .metatiles = gMetatiles_RijonSeviiIslands45,
+    .metatileAttributes = gMetatileAttributes_RijonSeviiIslands45,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonSeviiIslands67 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonSeviiIslands67,
+    .palettes = gTilesetPalettes_RijonSeviiIslands67,
+    .metatiles = gMetatiles_RijonSeviiIslands67,
+    .metatileAttributes = gMetatileAttributes_RijonSeviiIslands67,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonTrainerTower =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonTrainerTower,
+    .palettes = gTilesetPalettes_RijonTrainerTower,
+    .metatiles = gMetatiles_RijonTrainerTower,
+    .metatileAttributes = gMetatileAttributes_RijonTrainerTower,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonIslandHarbor =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonIslandHarbor,
+    .palettes = gTilesetPalettes_RijonIslandHarbor,
+    .metatiles = gMetatiles_RijonIslandHarbor,
+    .metatileAttributes = gMetatileAttributes_RijonIslandHarbor,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonPokemonLeague =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonPokemonLeague,
+    .palettes = gTilesetPalettes_RijonPokemonLeague,
+    .metatiles = gMetatiles_RijonPokemonLeague,
+    .metatileAttributes = gMetatileAttributes_RijonPokemonLeague,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonHallOfFame =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonHallOfFame,
+    .palettes = gTilesetPalettes_RijonHallOfFame,
+    .metatiles = gMetatiles_RijonHallOfFame,
+    .metatileAttributes = gMetatileAttributes_RijonHallOfFame,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RijonCustomSecondary_721944 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_RijonCustomSecondary_721944,
+    .palettes = gTilesetPalettes_RijonCustomSecondary_721944,
+    .metatiles = gMetatiles_RijonCustomSecondary_721944,
+    .metatileAttributes = gMetatileAttributes_RijonCustomSecondary_721944,
+    .callback = NULL,
+};

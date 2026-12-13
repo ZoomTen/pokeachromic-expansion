@@ -552,6 +552,14 @@ static void ResetTilesetAnimBuffer(void)
 
 static void AppendTilesetAnimToBuffer(const u16 *src, u16 *dest, u16 size)
 {
+    uintptr_t destEnd = (uintptr_t)dest + size;
+    uintptr_t vramEnd = (uintptr_t)(BG_VRAM + TILE_OFFSET_4BPP(NUM_TILES_TOTAL));
+
+    if (destEnd > vramEnd)
+    {
+        return;
+    }
+
     if (sTilesetDMA3TransferBufferSize < 20)
     {
         sTilesetDMA3TransferBuffer[sTilesetDMA3TransferBufferSize].src = src;

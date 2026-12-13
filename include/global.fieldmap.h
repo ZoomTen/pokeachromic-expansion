@@ -33,13 +33,12 @@ enum
 // When setting impassability manually GF sets all the collision bits
 #define MAPGRID_IMPASSABLE  MAPGRID_COLLISION_MASK
 
-// Masks/shifts for metatile attributes
-// Metatile attributes consist of an 8 bit behavior value, 4 unused bits, and a 4 bit layer type value
+// Masks/shifts for metatile attributes (FRLG 32-bit format)
 // This is the data stored in each data/tilesets/*/*/metatile_attributes.bin file
-#define METATILE_ATTR_BEHAVIOR_MASK 0x00FF // Bits 0-7
-#define METATILE_ATTR_LAYER_MASK    0xF000 // Bits 12-15
+#define METATILE_ATTR_BEHAVIOR_MASK  0x000001FF // Bits 0-8
+#define METATILE_ATTR_LAYER_MASK     0x60000000 // Bits 29-30
 #define METATILE_ATTR_BEHAVIOR_SHIFT 0
-#define METATILE_ATTR_LAYER_SHIFT   12
+#define METATILE_ATTR_LAYER_SHIFT    29
 
 #define PACK_BEHAVIOR(behavior) PACK(behavior, METATILE_ATTR_BEHAVIOR_SHIFT, METATILE_ATTR_BEHAVIOR_MASK)
 #define PACK_LAYER_TYPE(layerType) PACK(layerType, METATILE_ATTR_LAYER_SHIFT, METATILE_ATTR_LAYER_MASK)
@@ -100,7 +99,7 @@ struct Tileset
     /*0x04*/ const u32 *tiles;
     /*0x08*/ const u16 (*palettes)[16];
     /*0x0C*/ const u16 *metatiles;
-    /*0x10*/ const u16 *metatileAttributes;
+    /*0x10*/ const u32 *metatileAttributes;
     /*0x14*/ TilesetCB callback;
 };
 
@@ -112,6 +111,9 @@ struct MapLayout
     /*0x0C*/ const u16 *map;
     /*0x10*/ const struct Tileset *primaryTileset;
     /*0x14*/ const struct Tileset *secondaryTileset;
+    /*0x18*/ u8 borderWidth;
+    /*0x19*/ u8 borderHeight;
+    /*0x1A*/ u16 padding;
 };
 
 struct BackupMapLayout

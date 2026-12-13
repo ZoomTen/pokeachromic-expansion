@@ -1,0 +1,54 @@
+{
+  "id": "MAP_HAYWARD_DOCKS",
+  "name": "HaywardDocks",
+  "layout": "LAYOUT_HAYWARD_DOCKS",
+  "music": "MUS_LITTLEROOT",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_LAVARIDGE_TOWN",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_HAYWARD_CITY",
+      "offset": 4,
+      "direction": "up"
+    },
+    {
+      "map": "MAP_SEASHORE_CITY",
+      "offset": -8,
+      "direction": "down"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 11,
+      "y": 83,
+      "elevation": 3,
+      "dest_map": "MAP_SEASHORE_CITY_HAYWARD_DOCKS_SOUTH_ENTRANCE",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 9,
+      "y": 50,
+      "elevation": 3,
+      "dest_map": "MAP_UNDERGROUND_PATH_WEST_ENTRANCE",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 30,
+      "y": 33,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE2_HOUSE",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

@@ -1,0 +1,120 @@
+{
+  "id": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+  "name": "FiveIsland_RocketWarehouse",
+  "layout": "LAYOUT_FIVE_ISLAND_ROCKET_WAREHOUSE",
+  "music": "MUS_B_TOWER_RS",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_NONE",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_INDOOR_2",
+  "connections": null,
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 24,
+      "y": 25,
+      "elevation": 3,
+      "dest_map": "MAP_TWO_ISLAND_CAPE_BRINK",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 18,
+      "y": 16,
+      "elevation": 0,
+      "dest_map": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 2,
+      "y": 12,
+      "elevation": 3,
+      "dest_map": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 14,
+      "y": 6,
+      "elevation": 3,
+      "dest_map": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+      "dest_warp_id": "11"
+    },
+    {
+      "x": 16,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+      "dest_warp_id": "8"
+    },
+    {
+      "x": 18,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+      "dest_warp_id": "8"
+    },
+    {
+      "x": 16,
+      "y": 6,
+      "elevation": 0,
+      "dest_map": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+      "dest_warp_id": "9"
+    },
+    {
+      "x": 14,
+      "y": 10,
+      "elevation": 0,
+      "dest_map": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 19,
+      "y": 5,
+      "elevation": 3,
+      "dest_map": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+      "dest_warp_id": "4"
+    },
+    {
+      "x": 14,
+      "y": 8,
+      "elevation": 3,
+      "dest_map": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+      "dest_warp_id": "10"
+    },
+    {
+      "x": 16,
+      "y": 10,
+      "elevation": 3,
+      "dest_map": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 18,
+      "y": 10,
+      "elevation": 3,
+      "dest_map": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+      "dest_warp_id": "4"
+    },
+    {
+      "x": 25,
+      "y": 14,
+      "elevation": 0,
+      "dest_map": "MAP_ROCKET_HIDEOUT_B1_F",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 22,
+      "y": 7,
+      "elevation": 0,
+      "dest_map": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+      "dest_warp_id": "12"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

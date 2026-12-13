@@ -69,7 +69,7 @@ ContestHall_EventScript_Contest::
 
 ContestHall_EventScript_SetContestObjects::
 	special LoadLinkContestPlayerPalettes
-	hideobjectat LOCALID_PLAYER, MAP_LITTLEROOT_TOWN
+	hideobjectat LOCALID_PLAYER, MAP_SEASHORE_CITY
 	call ContestHall_EventScript_CreateAudience
 	end
 
@@ -410,27 +410,27 @@ ContestHall_EventScript_SetExitWarp::
 	return
 
 ContestHall_EventScript_SetExitWarpNormalContest::
-	warp MAP_LITTLEROOT_TOWN, 5, 9
+	warp MAP_SEASHORE_CITY, 5, 9
 	waitstate
 	end
 
 ContestHall_EventScript_SetExitWarpSuperContest::
-	warp MAP_LITTLEROOT_TOWN, 5, 9
+	warp MAP_SEASHORE_CITY, 5, 9
 	waitstate
 	end
 
 ContestHall_EventScript_SetExitWarpHyperContest::
-	warp MAP_LITTLEROOT_TOWN, 5, 9
+	warp MAP_SEASHORE_CITY, 5, 9
 	waitstate
 	end
 
 ContestHall_EventScript_SetExitWarpMasterContest::
-	warp MAP_LITTLEROOT_TOWN, 5, 9
+	warp MAP_SEASHORE_CITY, 5, 9
 	waitstate
 	end
 
 ContestHall_EventScript_SetExitWarpLinkContest::
-	warp MAP_LITTLEROOT_TOWN, 5, 9
+	warp MAP_SEASHORE_CITY, 5, 9
 	waitstate
 	end
 

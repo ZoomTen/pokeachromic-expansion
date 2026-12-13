@@ -1,0 +1,99 @@
+{
+  "id": "MAP_MERSON_CITY",
+  "name": "MersonCity",
+  "layout": "LAYOUT_MERSON_CITY",
+  "music": "MUS_LITTLEROOT",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_DEWFORD_TOWN",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_TOWN",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_MT_BOULDER_RANGE",
+      "offset": 6,
+      "direction": "up"
+    },
+    {
+      "map": "MAP_SOUTH_RIJON_GATE",
+      "offset": 14,
+      "direction": "down"
+    },
+    {
+      "map": "MAP_MERSON_PASS",
+      "offset": 0,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_ROUTE22",
+      "offset": 20,
+      "direction": "right"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 17,
+      "y": 43,
+      "elevation": 0,
+      "dest_map": "MAP_PEWTER_CITY_GYM",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 10,
+      "y": 5,
+      "elevation": 0,
+      "dest_map": "MAP_LAVENDER_TOWN_POKEMON_CENTER_1F",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 14,
+      "y": 36,
+      "elevation": 0,
+      "dest_map": "MAP_VERMILION_CITY_POKEMON_FAN_CLUB",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 28,
+      "y": 41,
+      "elevation": 0,
+      "dest_map": "MAP_VERMILION_CITY_HOUSE1",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 14,
+      "y": 5,
+      "elevation": 0,
+      "dest_map": "MAP_SAFFRON_CITY_POKEMON_TRAINER_FAN_CLUB",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 34,
+      "y": 11,
+      "elevation": 0,
+      "dest_map": "MAP_LAVENDER_TOWN_MART",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 32,
+      "y": 25,
+      "elevation": 0,
+      "dest_map": "MAP_SSMARINA_KITCHEN",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 24,
+      "y": 27,
+      "elevation": 0,
+      "dest_map": "MAP_MERSON_CITY_HOUSE3",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

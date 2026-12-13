@@ -1,0 +1,50 @@
+{
+  "id": "MAP_POKEMON_TOWER_1F",
+  "name": "PokemonTower_1F",
+  "layout": "LAYOUT_POKEMON_TOWER_1F",
+  "music": "MUS_LITTLEROOT",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_NONE",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_INDOOR_1",
+  "connections": null,
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 14,
+      "y": 16,
+      "elevation": 3,
+      "dest_map": "MAP_MERSON_CITY",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 15,
+      "y": 14,
+      "elevation": 3,
+      "dest_map": "MAP_BOTAN_CITY",
+      "dest_warp_id": "9"
+    },
+    {
+      "x": 16,
+      "y": 16,
+      "elevation": 3,
+      "dest_map": "MAP_MERSON_CITY",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 15,
+      "y": 6,
+      "elevation": 3,
+      "dest_map": "MAP_THREE_ISLAND_BOND_BRIDGE",
+      "dest_warp_id": "2"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

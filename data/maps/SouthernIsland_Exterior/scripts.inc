@@ -19,7 +19,7 @@ SouthernIsland_Exterior_EventScript_Sailor::
 	hideobjectat LOCALID_SOUTHERN_ISLAND_SAILOR, MAP_SOUTHERN_ISLAND_EXTERIOR
 	setvar VAR_0x8004, LOCALID_SOUTHERN_ISLAND_SS_TIDAL
 	call Common_EventScript_FerryDepartIsland
-	warp MAP_LITTLEROOT_TOWN, 5, 9
+	warp MAP_SEASHORE_CITY, 5, 9
 	waitstate
 	release
 	end

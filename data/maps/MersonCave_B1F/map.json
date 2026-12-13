@@ -1,0 +1,64 @@
+{
+  "id": "MAP_MERSON_CAVE_B1_F",
+  "name": "MersonCave_B1F",
+  "layout": "LAYOUT_MERSON_CAVE_B1_F",
+  "music": "MUS_LITTLEROOT",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_DEWFORD_TOWN",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "allow_cycling": true,
+  "allow_escaping": true,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 41,
+      "y": 32,
+      "elevation": 3,
+      "dest_map": "MAP_MERSON_CAVE_B1_F",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 6,
+      "y": 35,
+      "elevation": 3,
+      "dest_map": "MAP_MERSON_CAVE_2F",
+      "dest_warp_id": "4"
+    },
+    {
+      "x": 43,
+      "y": 24,
+      "elevation": 3,
+      "dest_map": "MAP_MERSON_CAVE_1F",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 39,
+      "y": 3,
+      "elevation": 3,
+      "dest_map": "MAP_MERSON_CAVE_B1_F",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 22,
+      "y": 38,
+      "elevation": 0,
+      "dest_map": "MAP_MERSON_CAVE_B1_F",
+      "dest_warp_id": "5"
+    },
+    {
+      "x": 41,
+      "y": 10,
+      "elevation": 0,
+      "dest_map": "MAP_MERSON_CAVE_B1_F",
+      "dest_warp_id": "4"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

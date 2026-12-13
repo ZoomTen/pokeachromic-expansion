@@ -1,0 +1,43 @@
+{
+  "id": "MAP_DIGLETTS_CAVE_B1_F",
+  "name": "DiglettsCave_B1F",
+  "layout": "LAYOUT_DIGLETTS_CAVE_B1_F",
+  "music": "MUS_LITTLEROOT",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_NONE",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "allow_cycling": true,
+  "allow_escaping": true,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 3,
+      "y": 3,
+      "elevation": 3,
+      "dest_map": "MAP_DIGLETTS_CAVE_NORTH_ENTRANCE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 59,
+      "y": 48,
+      "elevation": 3,
+      "dest_map": "MAP_SEAFOAM_ISLANDS_B3_F",
+      "dest_warp_id": "7"
+    },
+    {
+      "x": 81,
+      "y": 4,
+      "elevation": 3,
+      "dest_map": "MAP_MT_EMBER_RUBY_PATH_B2_F_STAIRS",
+      "dest_warp_id": "1"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

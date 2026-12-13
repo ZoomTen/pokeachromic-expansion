@@ -51,39 +51,58 @@ static bool8 IsCoordInIncomingConnectingMap(s32 coord, s32 srcMax, s32 destMax, 
 
 static inline u16 GetBorderBlockAt(int x, int y)
 {
-    int i = (x + 1) & 1;
-    i += ((y + 1) & 1) * 2;
-    return gMapHeader.mapLayout->border[i] | MAPGRID_IMPASSABLE;
+    const struct MapLayout *mapLayout = gMapHeader.mapLayout;
+    s32 borderWidth = mapLayout->borderWidth;
+    s32 borderHeight = mapLayout->borderHeight;
+    s32 xprime;
+    s32 yprime;
+
+    if (borderWidth == 0)
+    {
+        borderWidth = 2;
+    }
+    if (borderHeight == 0)
+    {
+        borderHeight = 2;
+    }
+
+    xprime = x - MAP_OFFSET;
+    xprime += 8 * borderWidth;
+    xprime %= borderWidth;
+
+    yprime = y - MAP_OFFSET;
+    yprime += 8 * borderHeight;
+    yprime %= borderHeight;
+
+    return mapLayout->border[xprime + yprime * borderWidth] | MAPGRID_IMPASSABLE;
 }
 
 #define AreCoordsWithinMapGridBounds(x, y) (x >= 0 && x < gBackupMapLayout.width && y >= 0 && y < gBackupMapLayout.height)
 
 #define GetMapGridBlockAt(x, y) (AreCoordsWithinMapGridBounds(x, y) ? gBackupMapLayout.map[x + gBackupMapLayout.width * y] : GetBorderBlockAt(x, y))
 
-// Masks/shifts for metatile attributes
+// Masks/shifts for metatile attributes (FRLG 32-bit format)
 // This is the format of the data stored in each data/tilesets/*/*/metatile_attributes.bin file
-static const u32 sMetatileAttrMasksEmerald[METATILE_ATTRIBUTE_COUNT] = {
-
+static const u32 sMetatileAttrMasks[METATILE_ATTRIBUTE_COUNT] = {
     [METATILE_ATTRIBUTE_BEHAVIOR]       = METATILE_ATTR_BEHAVIOR_MASK,
-    [METATILE_ATTRIBUTE_TERRAIN]        = 0xFFFFFFFF,
-    [METATILE_ATTRIBUTE_2]              = 0xFFFFFFFF,
-    [METATILE_ATTRIBUTE_3]              = 0xFFFFFFFF,
-    [METATILE_ATTRIBUTE_ENCOUNTER_TYPE] = 0xFFFFFFFF,
-    [METATILE_ATTRIBUTE_5]              = 0xFFFFFFFF,
+    [METATILE_ATTRIBUTE_TERRAIN]        = 0x00003E00,
+    [METATILE_ATTRIBUTE_2]              = 0x0003C000,
+    [METATILE_ATTRIBUTE_3]              = 0x00FC0000,
+    [METATILE_ATTRIBUTE_ENCOUNTER_TYPE] = 0x07000000,
+    [METATILE_ATTRIBUTE_5]              = 0x18000000,
     [METATILE_ATTRIBUTE_LAYER_TYPE]     = METATILE_ATTR_LAYER_MASK,
-    [METATILE_ATTRIBUTE_7]              = 0xFFFFFFFF
+    [METATILE_ATTRIBUTE_7]              = 0x80000000
 };
 
-static const u8 sMetatileAttrShiftsEmerald[METATILE_ATTRIBUTE_COUNT] = {
-
+static const u8 sMetatileAttrShifts[METATILE_ATTRIBUTE_COUNT] = {
     [METATILE_ATTRIBUTE_BEHAVIOR]       = METATILE_ATTR_BEHAVIOR_SHIFT,
-    [METATILE_ATTRIBUTE_TERRAIN]        = 0,
-    [METATILE_ATTRIBUTE_2]              = 0,
-    [METATILE_ATTRIBUTE_3]              = 0,
-    [METATILE_ATTRIBUTE_ENCOUNTER_TYPE] = 0,
-    [METATILE_ATTRIBUTE_5]              = 0,
+    [METATILE_ATTRIBUTE_TERRAIN]        = 9,
+    [METATILE_ATTRIBUTE_2]              = 14,
+    [METATILE_ATTRIBUTE_3]              = 18,
+    [METATILE_ATTRIBUTE_ENCOUNTER_TYPE] = 24,
+    [METATILE_ATTRIBUTE_5]              = 27,
     [METATILE_ATTRIBUTE_LAYER_TYPE]     = METATILE_ATTR_LAYER_SHIFT,
-    [METATILE_ATTRIBUTE_7]              = 0
+    [METATILE_ATTRIBUTE_7]              = 31
 };
 
 const struct MapHeader *const GetMapHeaderFromConnection(const struct MapConnection *connection)
@@ -430,7 +449,8 @@ u32 ExtractMetatileAttribute(u32 attributes, u8 attributeType)
     if (attributeType >= METATILE_ATTRIBUTE_COUNT) // Check for METATILE_ATTRIBUTES_ALL
         return attributes;
 
-    return (attributes & sMetatileAttrMasksEmerald[attributeType]) >> sMetatileAttrShiftsEmerald[attributeType];
+    return (attributes & sMetatileAttrMasks[attributeType])
+        >> sMetatileAttrShifts[attributeType];
 }
 
 u32 GetAttributeByMetatileIdAndMapLayout(u16 metatile, u8 attributeType)
@@ -439,12 +459,12 @@ u32 GetAttributeByMetatileIdAndMapLayout(u16 metatile, u8 attributeType)
 
     if (metatile < GetNumMetatilesInPrimary(gMapHeader.mapLayout))
     {
-        const u16 *attributes = (const u16*)gMapHeader.mapLayout->primaryTileset->metatileAttributes;
+        const u32 *attributes = gMapHeader.mapLayout->primaryTileset->metatileAttributes;
         attribute = attributes[metatile];
     }
     else if (metatile < NUM_METATILES_TOTAL)
     {
-        const u16 *attributes = (const u16*)gMapHeader.mapLayout->secondaryTileset->metatileAttributes;
+        const u32 *attributes = gMapHeader.mapLayout->secondaryTileset->metatileAttributes;
         metatile -= GetNumMetatilesInPrimary(gMapHeader.mapLayout);
         attribute = attributes[metatile];
     }
