@@ -2453,7 +2453,7 @@ static void DebugAction_Trainers_SetRematch(u8 taskId)
 {
     s32 rematchId = sDebugMenuListData->data[1];
 
-    if (rematchId == -1)
+    if (rematchId == -1 || REMATCH_TABLE_ENTRIES == 0)
     {
         FlagToggle(TRAINER_FLAGS_START + sDebugMenuListData->data[0]);
         return;
@@ -2496,7 +2496,7 @@ static void DebugAction_Trainers_TryBattle(u8 taskId)
     s32 trainer2Id = sDebugMenuListData->data[2];
     s32 partnerId = sDebugMenuListData->data[4];
     s32 rematchId = sDebugMenuListData->data[1];
-    if (sDebugMenuListData->data[1] != -1)
+    if (sDebugMenuListData->data[1] != -1 && REMATCH_TABLE_ENTRIES > 0)
     {
         s32 lastMatch = CountBattledRematchTeams(rematchId);
         if (lastMatch == REMATCHES_COUNT || gRematchTable[rematchId].trainerIds[lastMatch] == 0)

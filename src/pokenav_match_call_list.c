@@ -384,6 +384,8 @@ const u8 *GetMatchCallFlavorText(int index, int checkPageEntry)
         rematchId = state->matchCallEntries[index].headerId;
     }
 
+    if (rematchId < 0 || rematchId >= REMATCH_TABLE_ENTRIES)
+        return NULL;
     return gMatchCallFlavorTexts[rematchId][checkPageEntry];
 }
 
@@ -432,6 +434,8 @@ void BufferMatchCallNameAndDesc(struct PokenavMatchCallEntry *matchCallEntry, u8
 
 mapsec_u8_t GetMatchTableMapSectionId(int rematchIndex)
 {
+    if (rematchIndex < 0 || rematchIndex >= REMATCH_TABLE_ENTRIES)
+        return 0;
     int mapGroup = gRematchTable[rematchIndex].mapGroup;
     int mapNum = gRematchTable[rematchIndex].mapNum;
     return Overworld_GetMapHeaderByGroupAndId(mapGroup, mapNum)->regionMapSectionId;

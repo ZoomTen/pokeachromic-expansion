@@ -204,7 +204,7 @@ static const struct MatchCallStructTrainer sNormanMatchCallHeader =
     .type = MC_TYPE_LEADER,
     .mapSec = MAPSEC_PETALBURG_CITY,
     .flag = FLAG_ENABLE_NORMAN_MATCH_CALL,
-    .rematchTableIdx = REMATCH_NORMAN,
+    .rematchTableIdx = REMATCH_TABLE_ENTRIES,
     .desc = COMPOUND_STRING("RELIABLE ONE"),
     .name = COMPOUND_STRING("DAD"),
     .textData = (const match_call_text_data_t[]) {
@@ -332,7 +332,7 @@ static const struct MatchCallWally sWallyMatchCallHeader =
     .type = MC_TYPE_WALLY,
     .mapSec = 0,
     .flag = FLAG_ENABLE_WALLY_MATCH_CALL,
-    .rematchTableIdx = REMATCH_WALLY_VR,
+    .rematchTableIdx = REMATCH_TABLE_ENTRIES,
     .desc = COMPOUND_STRING("{PKMN} LOVER"),
     .textData = (const match_call_text_data_t[]) {
         { MatchCall_Text_Wally1, ALWAYS_AVAILABLE,                    NO_FLAG_TO_SET },
@@ -376,7 +376,7 @@ static const struct MatchCallStructTrainer sRoxanneMatchCallHeader =
     .type = MC_TYPE_LEADER,
     .mapSec = MAPSEC_RUSTBORO_CITY,
     .flag = FLAG_ENABLE_ROXANNE_MATCH_CALL,
-    .rematchTableIdx = REMATCH_ROXANNE,
+    .rematchTableIdx = REMATCH_TABLE_ENTRIES,
     .desc = COMPOUND_STRING("ROCKIN' WHIZ"),
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
@@ -393,7 +393,7 @@ static const struct MatchCallStructTrainer sBrawlyMatchCallHeader =
     .type = MC_TYPE_LEADER,
     .mapSec = MAPSEC_DEWFORD_TOWN,
     .flag = FLAG_ENABLE_BRAWLY_MATCH_CALL,
-    .rematchTableIdx = REMATCH_BRAWLY,
+    .rematchTableIdx = REMATCH_TABLE_ENTRIES,
     .desc = COMPOUND_STRING("THE BIG HIT"),
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
@@ -410,7 +410,7 @@ static const struct MatchCallStructTrainer sWattsonMatchCallHeader =
     .type = MC_TYPE_LEADER,
     .mapSec = MAPSEC_MAUVILLE_CITY,
     .flag = FLAG_ENABLE_WATTSON_MATCH_CALL,
-    .rematchTableIdx = REMATCH_WATTSON,
+    .rematchTableIdx = REMATCH_TABLE_ENTRIES,
     .desc = COMPOUND_STRING("SWELL SHOCK"),
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
@@ -427,7 +427,7 @@ static const struct MatchCallStructTrainer sFlanneryMatchCallHeader =
     .type = MC_TYPE_LEADER,
     .mapSec = MAPSEC_LAVARIDGE_TOWN,
     .flag = FLAG_ENABLE_FLANNERY_MATCH_CALL,
-    .rematchTableIdx = REMATCH_FLANNERY,
+    .rematchTableIdx = REMATCH_TABLE_ENTRIES,
     .desc = COMPOUND_STRING("PASSION BURN"),
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
@@ -444,7 +444,7 @@ static const struct MatchCallStructTrainer sWinonaMatchCallHeader =
     .type = MC_TYPE_LEADER,
     .mapSec = MAPSEC_FORTREE_CITY,
     .flag = FLAG_ENABLE_WINONA_MATCH_CALL,
-    .rematchTableIdx = REMATCH_WINONA,
+    .rematchTableIdx = REMATCH_TABLE_ENTRIES,
     .desc = COMPOUND_STRING("SKY TAMER"),
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
@@ -461,7 +461,7 @@ static const struct MatchCallStructTrainer sTateLizaMatchCallHeader =
     .type = MC_TYPE_LEADER,
     .mapSec = MAPSEC_MOSSDEEP_CITY,
     .flag = FLAG_ENABLE_TATE_AND_LIZA_MATCH_CALL,
-    .rematchTableIdx = REMATCH_TATE_AND_LIZA,
+    .rematchTableIdx = REMATCH_TABLE_ENTRIES,
     .desc = COMPOUND_STRING("MYSTIC DUO"),
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
@@ -478,7 +478,7 @@ static const struct MatchCallStructTrainer sJuanMatchCallHeader =
     .type = MC_TYPE_LEADER,
     .mapSec = MAPSEC_SOOTOPOLIS_CITY,
     .flag = FLAG_ENABLE_JUAN_MATCH_CALL,
-    .rematchTableIdx = REMATCH_JUAN,
+    .rematchTableIdx = REMATCH_TABLE_ENTRIES,
     .desc = COMPOUND_STRING("DANDY CHARM"),
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
@@ -496,8 +496,8 @@ static const struct MatchCallStructTrainer sSidneyMatchCallHeader =
 {
     .type = MC_TYPE_LEADER,
     .mapSec = MAPSEC_EVER_GRANDE_CITY,
-    .flag = FLAG_REGISTERED_SIDNEY,
-    .rematchTableIdx = REMATCH_SIDNEY,
+    .flag = 0,
+    .rematchTableIdx = REMATCH_TABLE_ENTRIES,
     .desc = gText_EliteFourMatchCallDesc,
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
@@ -510,8 +510,8 @@ static const struct MatchCallStructTrainer sPhoebeMatchCallHeader =
 {
     .type = MC_TYPE_LEADER,
     .mapSec = MAPSEC_EVER_GRANDE_CITY,
-    .flag = FLAG_REGISTERED_PHOEBE,
-    .rematchTableIdx = REMATCH_PHOEBE,
+    .flag = 0,
+    .rematchTableIdx = REMATCH_TABLE_ENTRIES,
     .desc = gText_EliteFourMatchCallDesc,
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
@@ -524,8 +524,8 @@ static const struct MatchCallStructTrainer sGlaciaMatchCallHeader =
 {
     .type = MC_TYPE_LEADER,
     .mapSec = MAPSEC_EVER_GRANDE_CITY,
-    .flag = FLAG_REGISTERED_GLACIA,
-    .rematchTableIdx = REMATCH_GLACIA,
+    .flag = 0,
+    .rematchTableIdx = REMATCH_TABLE_ENTRIES,
     .desc = gText_EliteFourMatchCallDesc,
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
@@ -538,8 +538,8 @@ static const struct MatchCallStructTrainer sDrakeMatchCallHeader =
 {
     .type = MC_TYPE_LEADER,
     .mapSec = MAPSEC_EVER_GRANDE_CITY,
-    .flag = FLAG_REGISTERED_DRAKE,
-    .rematchTableIdx = REMATCH_DRAKE,
+    .flag = 0,
+    .rematchTableIdx = REMATCH_TABLE_ENTRIES,
     .desc = gText_EliteFourMatchCallDesc,
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
@@ -552,8 +552,8 @@ static const struct MatchCallStructTrainer sWallaceMatchCallHeader =
 {
     .type = MC_TYPE_LEADER,
     .mapSec = MAPSEC_EVER_GRANDE_CITY,
-    .flag = FLAG_REGISTERED_WALLACE,
-    .rematchTableIdx = REMATCH_WALLACE,
+    .flag = 0,
+    .rematchTableIdx = REMATCH_TABLE_ENTRIES,
     .desc = COMPOUND_STRING("CHAMPION"),
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
@@ -715,6 +715,8 @@ static u32 MatchCallGetFunctionIndex(match_call_t matchCall)
 
 u32 GetTrainerIdxByRematchIdx(u32 rematchIdx)
 {
+    if (rematchIdx >= REMATCH_TABLE_ENTRIES)
+        return TRAINER_NONE;
     return gRematchTable[rematchIdx].trainerIds[0];
 }
 
