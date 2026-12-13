@@ -843,7 +843,7 @@ const struct Tileset gTileset_RijonGeneral =
     .palettes = gTilesetPalettes_RijonGeneral,
     .metatiles = gMetatiles_RijonGeneral,
     .metatileAttributes = gMetatileAttributes_RijonGeneral,
-    .callback = NULL,
+    .callback = InitTilesetAnim_RijonGeneral,
 };
 
 const struct Tileset gTileset_RijonBuilding =
@@ -942,7 +942,7 @@ const struct Tileset gTileset_RijonCeladonCity =
     .palettes = gTilesetPalettes_RijonCeladonCity,
     .metatiles = gMetatiles_RijonCeladonCity,
     .metatileAttributes = gMetatileAttributes_RijonCeladonCity,
-    .callback = NULL,
+    .callback = InitTilesetAnim_RijonCeladonCity,
 };
 
 const struct Tileset gTileset_RijonFuchsiaCity =
@@ -1129,7 +1129,7 @@ const struct Tileset gTileset_RijonVermilionGym =
     .palettes = gTilesetPalettes_RijonVermilionGym,
     .metatiles = gMetatiles_RijonVermilionGym,
     .metatileAttributes = gMetatileAttributes_RijonVermilionGym,
-    .callback = NULL,
+    .callback = InitTilesetAnim_RijonVermilionGym,
 };
 
 const struct Tileset gTileset_RijonCeladonGym =
@@ -1140,7 +1140,7 @@ const struct Tileset gTileset_RijonCeladonGym =
     .palettes = gTilesetPalettes_RijonCeladonGym,
     .metatiles = gMetatiles_RijonCeladonGym,
     .metatileAttributes = gMetatileAttributes_RijonCeladonGym,
-    .callback = NULL,
+    .callback = InitTilesetAnim_RijonCeladonGym,
 };
 
 const struct Tileset gTileset_RijonCinnabarGym =
@@ -1272,7 +1272,7 @@ const struct Tileset gTileset_RijonSilphCo =
     .palettes = gTilesetPalettes_RijonSilphCo,
     .metatiles = gMetatiles_RijonSilphCo,
     .metatileAttributes = gMetatileAttributes_RijonSilphCo,
-    .callback = NULL,
+    .callback = InitTilesetAnim_RijonSilphCo,
 };
 
 const struct Tileset gTileset_RijonUndergroundPath =
@@ -1382,7 +1382,7 @@ const struct Tileset gTileset_RijonMtEmber =
     .palettes = gTilesetPalettes_RijonMtEmber,
     .metatiles = gMetatiles_RijonMtEmber,
     .metatileAttributes = gMetatileAttributes_RijonMtEmber,
-    .callback = NULL,
+    .callback = InitTilesetAnim_RijonMtEmber,
 };
 
 const struct Tileset gTileset_RijonBerryForest =

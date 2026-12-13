@@ -32,4 +32,12 @@ void InitTilesetAnim_EliteFour(void);
 void InitTilesetAnim_BattleDome(void);
 void InitTilesetAnim_BattlePyramid(void);
 
+// Rijon (FRLG) tileset animations
+void InitTilesetAnim_RijonGeneral(void);
+void InitTilesetAnim_RijonCeladonCity(void);
+void InitTilesetAnim_RijonSilphCo(void);
+void InitTilesetAnim_RijonMtEmber(void);
+void InitTilesetAnim_RijonVermilionGym(void);
+void InitTilesetAnim_RijonCeladonGym(void);
+
 #endif // GUARD_TILESET_ANIMS_H

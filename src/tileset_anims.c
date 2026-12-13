@@ -1184,6 +1184,297 @@ static void BlendAnimPalette_BattleDome_FloorLights(u16 timer)
     }
 }
 
+// Rijon (FRLG) tileset animations
+
+static const u16 sTilesetAnims_RijonGeneral_Flower_Frame0[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/flower/0.png", ".4bpp");
+static const u16 sTilesetAnims_RijonGeneral_Flower_Frame1[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/flower/1.png", ".4bpp");
+static const u16 sTilesetAnims_RijonGeneral_Flower_Frame2[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/flower/2.png", ".4bpp");
+static const u16 sTilesetAnims_RijonGeneral_Flower_Frame3[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/flower/3.png", ".4bpp");
+static const u16 sTilesetAnims_RijonGeneral_Flower_Frame4[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/flower/4.png", ".4bpp");
+
+static const u16 *const sTilesetAnims_RijonGeneral_Flower[] = {
+    sTilesetAnims_RijonGeneral_Flower_Frame0,
+    sTilesetAnims_RijonGeneral_Flower_Frame1,
+    sTilesetAnims_RijonGeneral_Flower_Frame2,
+    sTilesetAnims_RijonGeneral_Flower_Frame3,
+    sTilesetAnims_RijonGeneral_Flower_Frame4
+};
+
+static const u16 sTilesetAnims_RijonGeneral_Water_Frame0[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/water_current_landwatersedge/0.png", ".4bpp");
+static const u16 sTilesetAnims_RijonGeneral_Water_Frame1[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/water_current_landwatersedge/1.png", ".4bpp");
+static const u16 sTilesetAnims_RijonGeneral_Water_Frame2[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/water_current_landwatersedge/2.png", ".4bpp");
+static const u16 sTilesetAnims_RijonGeneral_Water_Frame3[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/water_current_landwatersedge/3.png", ".4bpp");
+static const u16 sTilesetAnims_RijonGeneral_Water_Frame4[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/water_current_landwatersedge/4.png", ".4bpp");
+static const u16 sTilesetAnims_RijonGeneral_Water_Frame5[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/water_current_landwatersedge/5.png", ".4bpp");
+static const u16 sTilesetAnims_RijonGeneral_Water_Frame6[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/water_current_landwatersedge/6.png", ".4bpp");
+static const u16 sTilesetAnims_RijonGeneral_Water_Frame7[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/water_current_landwatersedge/7.png", ".4bpp");
+
+static const u16 *const sTilesetAnims_RijonGeneral_Water[] = {
+    sTilesetAnims_RijonGeneral_Water_Frame0,
+    sTilesetAnims_RijonGeneral_Water_Frame1,
+    sTilesetAnims_RijonGeneral_Water_Frame2,
+    sTilesetAnims_RijonGeneral_Water_Frame3,
+    sTilesetAnims_RijonGeneral_Water_Frame4,
+    sTilesetAnims_RijonGeneral_Water_Frame5,
+    sTilesetAnims_RijonGeneral_Water_Frame6,
+    sTilesetAnims_RijonGeneral_Water_Frame7
+};
+
+static const u16 sTilesetAnims_RijonGeneral_Sand_Frame0[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/sandwatersedge/0.png", ".4bpp");
+static const u16 sTilesetAnims_RijonGeneral_Sand_Frame1[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/sandwatersedge/1.png", ".4bpp");
+static const u16 sTilesetAnims_RijonGeneral_Sand_Frame2[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/sandwatersedge/2.png", ".4bpp");
+static const u16 sTilesetAnims_RijonGeneral_Sand_Frame3[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/sandwatersedge/3.png", ".4bpp");
+static const u16 sTilesetAnims_RijonGeneral_Sand_Frame4[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/sandwatersedge/4.png", ".4bpp");
+static const u16 sTilesetAnims_RijonGeneral_Sand_Frame5[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/sandwatersedge/5.png", ".4bpp");
+static const u16 sTilesetAnims_RijonGeneral_Sand_Frame6[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/sandwatersedge/6.png", ".4bpp");
+static const u16 sTilesetAnims_RijonGeneral_Sand_Frame7[] = INCGFX_U16("data/tilesets/primary/rijon_general/anim/sandwatersedge/7.png", ".4bpp");
+
+static const u16 *const sTilesetAnims_RijonGeneral_Sand[] = {
+    sTilesetAnims_RijonGeneral_Sand_Frame0,
+    sTilesetAnims_RijonGeneral_Sand_Frame1,
+    sTilesetAnims_RijonGeneral_Sand_Frame2,
+    sTilesetAnims_RijonGeneral_Sand_Frame3,
+    sTilesetAnims_RijonGeneral_Sand_Frame4,
+    sTilesetAnims_RijonGeneral_Sand_Frame5,
+    sTilesetAnims_RijonGeneral_Sand_Frame6,
+    sTilesetAnims_RijonGeneral_Sand_Frame7
+};
+
+static const u16 sTilesetAnims_RijonCeladonCity_Fountain_Frame0[] = INCGFX_U16("data/tilesets/secondary/rijon_celadon_city/anim/fountain/0.png", ".4bpp");
+static const u16 sTilesetAnims_RijonCeladonCity_Fountain_Frame1[] = INCGFX_U16("data/tilesets/secondary/rijon_celadon_city/anim/fountain/1.png", ".4bpp");
+static const u16 sTilesetAnims_RijonCeladonCity_Fountain_Frame2[] = INCGFX_U16("data/tilesets/secondary/rijon_celadon_city/anim/fountain/2.png", ".4bpp");
+static const u16 sTilesetAnims_RijonCeladonCity_Fountain_Frame3[] = INCGFX_U16("data/tilesets/secondary/rijon_celadon_city/anim/fountain/3.png", ".4bpp");
+static const u16 sTilesetAnims_RijonCeladonCity_Fountain_Frame4[] = INCGFX_U16("data/tilesets/secondary/rijon_celadon_city/anim/fountain/4.png", ".4bpp");
+
+static const u16 *const sTilesetAnims_RijonCeladonCity_Fountain[] = {
+    sTilesetAnims_RijonCeladonCity_Fountain_Frame0,
+    sTilesetAnims_RijonCeladonCity_Fountain_Frame1,
+    sTilesetAnims_RijonCeladonCity_Fountain_Frame2,
+    sTilesetAnims_RijonCeladonCity_Fountain_Frame3,
+    sTilesetAnims_RijonCeladonCity_Fountain_Frame4
+};
+
+static const u16 sTilesetAnims_RijonSilphCo_Fountain_Frame0[] = INCGFX_U16("data/tilesets/secondary/rijon_silph_co/anim/fountain/0.png", ".4bpp");
+static const u16 sTilesetAnims_RijonSilphCo_Fountain_Frame1[] = INCGFX_U16("data/tilesets/secondary/rijon_silph_co/anim/fountain/1.png", ".4bpp");
+static const u16 sTilesetAnims_RijonSilphCo_Fountain_Frame2[] = INCGFX_U16("data/tilesets/secondary/rijon_silph_co/anim/fountain/2.png", ".4bpp");
+static const u16 sTilesetAnims_RijonSilphCo_Fountain_Frame3[] = INCGFX_U16("data/tilesets/secondary/rijon_silph_co/anim/fountain/3.png", ".4bpp");
+
+static const u16 *const sTilesetAnims_RijonSilphCo_Fountain[] = {
+    sTilesetAnims_RijonSilphCo_Fountain_Frame0,
+    sTilesetAnims_RijonSilphCo_Fountain_Frame1,
+    sTilesetAnims_RijonSilphCo_Fountain_Frame2,
+    sTilesetAnims_RijonSilphCo_Fountain_Frame3
+};
+
+static const u16 sTilesetAnims_RijonMtEmber_Steam_Frame0[] = INCGFX_U16("data/tilesets/secondary/rijon_mt_ember/anim/steam/0.png", ".4bpp");
+static const u16 sTilesetAnims_RijonMtEmber_Steam_Frame1[] = INCGFX_U16("data/tilesets/secondary/rijon_mt_ember/anim/steam/1.png", ".4bpp");
+static const u16 sTilesetAnims_RijonMtEmber_Steam_Frame2[] = INCGFX_U16("data/tilesets/secondary/rijon_mt_ember/anim/steam/2.png", ".4bpp");
+static const u16 sTilesetAnims_RijonMtEmber_Steam_Frame3[] = INCGFX_U16("data/tilesets/secondary/rijon_mt_ember/anim/steam/3.png", ".4bpp");
+
+static const u16 *const sTilesetAnims_RijonMtEmber_Steam[] = {
+    sTilesetAnims_RijonMtEmber_Steam_Frame0,
+    sTilesetAnims_RijonMtEmber_Steam_Frame1,
+    sTilesetAnims_RijonMtEmber_Steam_Frame2,
+    sTilesetAnims_RijonMtEmber_Steam_Frame3
+};
+
+static const u16 sTilesetAnims_RijonVermilionGym_Door_Frame0[] = INCGFX_U16("data/tilesets/secondary/rijon_vermilion_gym/anim/motorizeddoor/0.png", ".4bpp");
+static const u16 sTilesetAnims_RijonVermilionGym_Door_Frame1[] = INCGFX_U16("data/tilesets/secondary/rijon_vermilion_gym/anim/motorizeddoor/1.png", ".4bpp");
+
+static const u16 *const sTilesetAnims_RijonVermilionGym_Door[] = {
+    sTilesetAnims_RijonVermilionGym_Door_Frame0,
+    sTilesetAnims_RijonVermilionGym_Door_Frame1
+};
+
+static const u16 sTilesetAnims_RijonCeladonGym_Flowers_Frame0[] = INCGFX_U16("data/tilesets/secondary/rijon_celadon_gym/anim/flowers/0.png", ".4bpp");
+static const u16 sTilesetAnims_RijonCeladonGym_Flowers_Frame1[] = INCGFX_U16("data/tilesets/secondary/rijon_celadon_gym/anim/flowers/1.png", ".4bpp");
+static const u16 sTilesetAnims_RijonCeladonGym_Flowers_Frame2[] = INCGFX_U16("data/tilesets/secondary/rijon_celadon_gym/anim/flowers/2.png", ".4bpp");
+
+static const u16 *const sTilesetAnims_RijonCeladonGym_Flowers[] = {
+    sTilesetAnims_RijonCeladonGym_Flowers_Frame0,
+    sTilesetAnims_RijonCeladonGym_Flowers_Frame1,
+    sTilesetAnims_RijonCeladonGym_Flowers_Frame2,
+    sTilesetAnims_RijonCeladonGym_Flowers_Frame1
+};
+
+static void QueueAnimTiles_RijonGeneral_Flower(u16 timer)
+{
+    u16 frame = timer % ARRAY_COUNT(sTilesetAnims_RijonGeneral_Flower);
+    AppendTilesetAnimToBuffer(
+        sTilesetAnims_RijonGeneral_Flower[frame],
+        (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(508)),
+        4 * TILE_SIZE_4BPP
+    );
+}
+
+static void QueueAnimTiles_RijonGeneral_Water(u16 timer)
+{
+    u16 frame = timer % ARRAY_COUNT(sTilesetAnims_RijonGeneral_Water);
+    AppendTilesetAnimToBuffer(
+        sTilesetAnims_RijonGeneral_Water[frame],
+        (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(416)),
+        48 * TILE_SIZE_4BPP
+    );
+}
+
+static void QueueAnimTiles_RijonGeneral_Sand(u16 timer)
+{
+    u16 frame = timer % ARRAY_COUNT(sTilesetAnims_RijonGeneral_Sand);
+    AppendTilesetAnimToBuffer(
+        sTilesetAnims_RijonGeneral_Sand[frame],
+        (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(464)),
+        18 * TILE_SIZE_4BPP
+    );
+}
+
+static void TilesetAnim_RijonGeneral(u16 timer)
+{
+    if (timer % 8 == 0)
+    {
+        QueueAnimTiles_RijonGeneral_Sand(timer / 8);
+    }
+    if (timer % 16 == 1)
+    {
+        QueueAnimTiles_RijonGeneral_Water(timer / 16);
+    }
+    if (timer % 16 == 2)
+    {
+        QueueAnimTiles_RijonGeneral_Flower(timer / 16);
+    }
+}
+
+void InitTilesetAnim_RijonGeneral(void)
+{
+    sPrimaryTilesetAnimCounter = 0;
+    sPrimaryTilesetAnimCounterMax = 640;
+    sPrimaryTilesetAnimCallback = TilesetAnim_RijonGeneral;
+}
+
+static void QueueAnimTiles_RijonCeladonCity_Fountain(u16 timer)
+{
+    u16 frame = timer % ARRAY_COUNT(sTilesetAnims_RijonCeladonCity_Fountain);
+    AppendTilesetAnimToBuffer(
+        sTilesetAnims_RijonCeladonCity_Fountain[frame],
+        (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(744)),
+        8 * TILE_SIZE_4BPP
+    );
+}
+
+static void TilesetAnim_RijonCeladonCity(u16 timer)
+{
+    if (timer % 12 == 0)
+    {
+        QueueAnimTiles_RijonCeladonCity_Fountain(timer / 12);
+    }
+}
+
+void InitTilesetAnim_RijonCeladonCity(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = 120;
+    sSecondaryTilesetAnimCallback = TilesetAnim_RijonCeladonCity;
+}
+
+static void QueueAnimTiles_RijonSilphCo_Fountain(u16 timer)
+{
+    u16 frame = timer % ARRAY_COUNT(sTilesetAnims_RijonSilphCo_Fountain);
+    AppendTilesetAnimToBuffer(
+        sTilesetAnims_RijonSilphCo_Fountain[frame],
+        (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(976)),
+        8 * TILE_SIZE_4BPP
+    );
+}
+
+static void TilesetAnim_RijonSilphCo(u16 timer)
+{
+    if (timer % 10 == 0)
+    {
+        QueueAnimTiles_RijonSilphCo_Fountain(timer / 10);
+    }
+}
+
+void InitTilesetAnim_RijonSilphCo(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = 160;
+    sSecondaryTilesetAnimCallback = TilesetAnim_RijonSilphCo;
+}
+
+static void QueueAnimTiles_RijonMtEmber_Steam(u16 timer)
+{
+    u16 frame = timer % ARRAY_COUNT(sTilesetAnims_RijonMtEmber_Steam);
+    AppendTilesetAnimToBuffer(
+        sTilesetAnims_RijonMtEmber_Steam[frame],
+        (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(896)),
+        8 * TILE_SIZE_4BPP
+    );
+}
+
+static void TilesetAnim_RijonMtEmber(u16 timer)
+{
+    if (timer % 16 == 0)
+    {
+        QueueAnimTiles_RijonMtEmber_Steam(timer / 16);
+    }
+}
+
+void InitTilesetAnim_RijonMtEmber(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = 256;
+    sSecondaryTilesetAnimCallback = TilesetAnim_RijonMtEmber;
+}
+
+static void QueueAnimTiles_RijonVermilionGym_Door(u16 timer)
+{
+    u16 frame = timer % ARRAY_COUNT(sTilesetAnims_RijonVermilionGym_Door);
+    AppendTilesetAnimToBuffer(
+        sTilesetAnims_RijonVermilionGym_Door[frame],
+        (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(880)),
+        7 * TILE_SIZE_4BPP
+    );
+}
+
+static void TilesetAnim_RijonVermilionGym(u16 timer)
+{
+    if (timer % 2 == 0)
+    {
+        QueueAnimTiles_RijonVermilionGym_Door(timer / 2);
+    }
+}
+
+void InitTilesetAnim_RijonVermilionGym(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = 240;
+    sSecondaryTilesetAnimCallback = TilesetAnim_RijonVermilionGym;
+}
+
+static void QueueAnimTiles_RijonCeladonGym_Flowers(u16 timer)
+{
+    u16 frame = timer % ARRAY_COUNT(sTilesetAnims_RijonCeladonGym_Flowers);
+    AppendTilesetAnimToBuffer(
+        sTilesetAnims_RijonCeladonGym_Flowers[frame],
+        (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(739)),
+        4 * TILE_SIZE_4BPP
+    );
+}
+
+static void TilesetAnim_RijonCeladonGym(u16 timer)
+{
+    if (timer % 16 == 0)
+    {
+        QueueAnimTiles_RijonCeladonGym_Flowers(timer / 16);
+    }
+}
+
+void InitTilesetAnim_RijonCeladonGym(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = 256;
+    sSecondaryTilesetAnimCallback = TilesetAnim_RijonCeladonGym;
+}
+
 static void BlendAnimPalette_BattleDome_FloorLightsNoBlend(u16 timer)
 {
     CpuCopy16(sTilesetAnims_BattleDomeFloorLightPals[timer % ARRAY_COUNT(sTilesetAnims_BattleDomeFloorLightPals)], &gPlttBufferUnfaded[BG_PLTT_ID(8)], PLTT_SIZE_4BPP);

@@ -39,4 +39,25 @@ extern const struct Tileset gTileset_BattleFrontierOutsideWest;
 extern const struct Tileset gTileset_BattleTent;
 extern const struct Tileset gTileset_TrainerHill;
 
+extern const struct Tileset gTileset_RijonGeneral;
+extern const struct Tileset gTileset_RijonPalletTown;
+extern const struct Tileset gTileset_RijonViridianCity;
+extern const struct Tileset gTileset_RijonPewterCity;
+extern const struct Tileset gTileset_RijonCeruleanCity;
+extern const struct Tileset gTileset_RijonLavenderTown;
+extern const struct Tileset gTileset_RijonVermilionCity;
+extern const struct Tileset gTileset_RijonCeladonCity;
+extern const struct Tileset gTileset_RijonFuchsiaCity;
+extern const struct Tileset gTileset_RijonCinnabarIsland;
+extern const struct Tileset gTileset_RijonSaffronCity;
+extern const struct Tileset gTileset_RijonPokemonCenter;
+extern const struct Tileset gTileset_RijonSSAnne;
+extern const struct Tileset gTileset_RijonDepartmentStore;
+extern const struct Tileset gTileset_RijonSeaCottage;
+extern const struct Tileset gTileset_RijonSilphCo;
+extern const struct Tileset gTileset_RijonSeviiIslands123;
+extern const struct Tileset gTileset_RijonSeviiIslands45;
+extern const struct Tileset gTileset_RijonSeviiIslands67;
+extern const struct Tileset gTileset_RijonTrainerTower;
+
 #endif //GUARD_tilesets_H

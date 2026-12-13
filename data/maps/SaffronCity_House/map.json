@@ -1,7 +1,7 @@
 {
   "id": "MAP_SAFFRON_CITY_HOUSE",
   "name": "SaffronCity_House",
-  "layout": "LAYOUT_LAVENDER_TOWN_HOUSE1",
+  "layout": "LAYOUT_ROUTE5_SOUTH_ENTRANCE",
   "music": "MUS_LITTLEROOT",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_NONE",

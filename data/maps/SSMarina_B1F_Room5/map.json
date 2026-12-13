@@ -1,7 +1,7 @@
 {
   "id": "MAP_SSMARINA_B1_F_ROOM5",
   "name": "SSMarina_B1F_Room5",
-  "layout": "LAYOUT_SSMARINA_2_F_ROOM1",
+  "layout": "LAYOUT_SSMARINA_1_F_ROOM1",
   "music": "MUS_LITTLEROOT",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_NONE",

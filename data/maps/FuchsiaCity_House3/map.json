@@ -1,7 +1,7 @@
 {
   "id": "MAP_FUCHSIA_CITY_HOUSE3",
   "name": "FuchsiaCity_House3",
-  "layout": "LAYOUT_CERULEAN_CITY_HOUSE3",
+  "layout": "LAYOUT_LAVENDER_TOWN_HOUSE1",
   "music": "MUS_RG_GAME_CORNER",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_NONE",

@@ -4,7 +4,7 @@
   "layout": "LAYOUT_MT_BOULDER_RANGE",
   "music": "MUS_LITTLEROOT",
   "region": "REGION_HOENN",
-  "region_map_section": "MAPSEC_NONE",
+  "region_map_section": "MAPSEC_MT_PYRE",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_ROUTE",
