@@ -12,6 +12,10 @@
 <!--- No merge conflicts with the target branch. --->
 <!--- If any of the above are not true, submit the PR as a draft. --->
 
+<!-- ⚠️ WARNING ⚠️ -->
+<!-- All contributions must not be generated or assisted by a large language model (AI). --->
+<!-- You can learn more about our AI policy by reading CONTRIBUTING.md, linked above. --->
+
 ## Description
 <!-- Detail the changes made, why they were made, and any important context. -->
 
@@ -24,6 +28,7 @@
 <!-- CREDITS -->
 <!-- Once your PR is submitted, leave a comment asking the bot to add you to the credits. -->
 <!-- If anybody helped with this PR, please encourage them to comment on your PR and ask the bot to add them to the credits. -->
+<!-- If somebody has contributed at any point and has indicated they wish to be credited, please ask the bot to add them to the credits. If they do not have a known GitHub account, add them to the list at bottom of `CREDITS.md`. -->
 <!-- EVERY contribution matters! -->
 <!-- https://github.com/rh-hideout/pokeemerald-expansion/wiki/CREDITS.md-Frequently-Asked-Questions -->
 
