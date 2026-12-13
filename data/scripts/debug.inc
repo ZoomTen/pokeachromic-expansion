@@ -302,7 +302,6 @@ Debug_EventScript_Mining_Minigame::
 	end
 
 Debug_EventScript_Steven_Multi::
-	call MossdeepCity_SpaceCenter_2F_EventScript_ChoosePartyForMultiBattle
 	release
 	end
 

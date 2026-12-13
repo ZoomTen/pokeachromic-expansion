@@ -91,7 +91,7 @@ SafariZone_South_EventScript_ExitEarlyEast::
 SafariZone_South_EventScript_Exit::
 	setvar VAR_SAFARI_WARP_STATE, SAFARI_WARP_MANUAL_EXIT
 	safari_exit
-	warpdoor MAP_ROUTE121_SAFARI_ZONE_ENTRANCE, 2, 5
+	warpdoor MAP_LITTLEROOT_TOWN, 5, 9
 	waitstate
 	end
 
