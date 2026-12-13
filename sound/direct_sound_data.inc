@@ -9031,10 +9031,6 @@ DirectSoundWaveData_sc88pro_accordion_duplicate::
 	.incbin "sound/direct_sound_samples/sc88pro_accordion_duplicate.bin"
 
 	.align 2
-DirectSoundWaveData_steinway_b_piano::
-	.incbin "sound/direct_sound_samples/steinway_b_piano.bin"
-
-	.align 2
 DirectSoundWaveData_sd90_classical_whistle::
 	.incbin "sound/direct_sound_samples/sd90_classical_whistle.bin"
 

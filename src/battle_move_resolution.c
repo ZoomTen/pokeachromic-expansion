@@ -2503,24 +2503,6 @@ static bool32 ShouldSkipAccuracyCalcPastFirstHit(enum BattlerId battlerAtk, enum
     return TRUE; // multiHitOn is set so skip Acc check for everything else
 }
 
-static bool32 ShouldSkipFRLGAccuracyCheck(void)
-{
-    if (!IS_FRLG)
-        return FALSE;
-
-    if ((HasAnyBattleFlags(BATTLE_TYPE_FIRST_BATTLE)
-     && (!BtlCtrl_OakOldMan_TestState2Flag(1) || !BtlCtrl_OakOldMan_TestState2Flag(2))
-     && GetMovePower(gCurrentMove) != 0
-     && GetBattlerSide(gBattlerAttacker) == B_SIDE_PLAYER))
-    {
-        return TRUE;
-    }
-
-    if (HasAnyBattleFlags(BATTLE_TYPE_POKEDUDE))
-        return TRUE;
-
-    return FALSE;
-}
 static bool32 CanRedirectToPartner(enum BattlerId battlerAtk, enum BattlerId battlerDef, enum Move move)
 {
     enum BattlerId partner = GetPartnerBattler(battlerDef);
@@ -2546,8 +2528,7 @@ static enum CancelerResult CancelerAccuracyCheck(struct BattleCalcValues *cv)
         TRY_SECOND_TARGET,
     };
 
-    if (ShouldSkipFRLGAccuracyCheck()
-     || IsStatChangeMove(cv->battlerAtk, cv->move)
+    if (IsStatChangeMove(cv->battlerAtk, cv->move)
      || ShouldSkipAccuracyCalcPastFirstHit(cv->battlerAtk, cv->abilities[cv->battlerAtk], cv->holdEffects[cv->battlerAtk], cv->moveEffect)
      || IsMaxMove(cv->move)
      || IsZMove(cv->move))

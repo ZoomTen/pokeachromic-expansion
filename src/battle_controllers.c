@@ -163,7 +163,7 @@ void SetUpBattleVarsAndBirchZigzagoon(void)
     BattleAI_SetupItems();
     BattleAI_SetupFlags();
 
-    if (!IS_FRLG && HasAnyBattleFlags(BATTLE_TYPE_FIRST_BATTLE))
+    if (HasAnyBattleFlags(BATTLE_TYPE_FIRST_BATTLE))
         CreateWildMon(SPECIES_ZIGZAGOON, 2);
 }
 
@@ -294,9 +294,7 @@ static void InitBtlControllersInternal(void)
             else if (HasAnyBattleFlags(BATTLE_TYPE_SAFARI))
                 SetBattlerControllerFunc(GetBattlerPosition(B_BATTLER_0), SetControllerToSafari);
             else if (HasAnyBattleFlags(BATTLE_TYPE_CATCH_TUTORIAL))
-                SetBattlerControllerFunc(GetBattlerPosition(B_BATTLER_0), IS_FRLG ? SetControllerToOakOrOldMan : SetControllerToWally);
-            else if (IS_FRLG && HasAnyBattleFlags(BATTLE_TYPE_FIRST_BATTLE))
-                SetBattlerControllerFunc(GetBattlerPosition(B_BATTLER_0), SetControllerToOakOrOldMan);
+                SetBattlerControllerFunc(GetBattlerPosition(B_BATTLER_0), SetControllerToWally);
             else if (isAIvsAI)
                 SetBattlerControllerFunc(GetBattlerPosition(B_BATTLER_0), SetControllerToPlayerPartner);
             else
@@ -441,11 +439,6 @@ static inline bool32 IsControllerPlayerPartner(enum BattlerId battler)
 static inline bool32 IsControllerWally(enum BattlerId battler)
 {
     return (gBattlerBattleController[battler] == BATTLE_CONTROLLER_WALLY);
-}
-
-static inline bool32 IsControllerOakOldMan(u32 battler)
-{
-    return (gBattlerBattleController[battler] == BATTLE_CONTROLLER_OAK_OLD_MAN);
 }
 
 static inline bool32 IsControllerRecordedOpponent(enum BattlerId battler)
@@ -2191,15 +2184,7 @@ void Controller_WaitForHealthBar(enum BattlerId battler)
         if (IsOnPlayerSide(battler))
             HandleLowHpMusicChange(GetBattlerMon(battler), battler);
 
-        if (IS_FRLG && GetBattlerSide(battler) == B_SIDE_OPPONENT && !BtlCtrl_OakOldMan_TestState2Flag(1) && HasAnyBattleFlags(BATTLE_TYPE_FIRST_BATTLE))
-        {
-            BtlCtrl_OakOldMan_SetState2Flag(1);
-            gBattlerControllerFuncs[battler] = PrintOakText_InflictingDamageIsKey;
-        }
-        else
-        {
-            BtlController_Complete(battler);
-        }
+        BtlController_Complete(battler);
     }
 }
 
@@ -2613,7 +2598,7 @@ void BtlController_HandleBallThrowAnim(enum BattlerId battler)
         allowCriticalCapture = TRUE;
         target = gBattlerTarget;
     }
-    else if (IsControllerSafari(battler) || IsControllerWally(battler) || IsControllerOakOldMan(battler))
+    else if (IsControllerSafari(battler) || IsControllerWally(battler))
     {
         animId = B_ANIM_BALL_THROW_WITH_TRAINER;
     }
@@ -2668,19 +2653,6 @@ void BtlController_HandlePrintString(enum BattlerId battler)
     // else
         BattlePutTextOnWindow(gDisplayedStringBattle, B_WIN_MSG);
 
-    if (HasAnyBattleFlags(BATTLE_TYPE_FIRST_BATTLE) && GetBattlerSide(battler) == B_SIDE_OPPONENT)
-    {
-        switch (*stringId)
-        {
-        case STRINGID_TRAINER1WINTEXT:
-            gBattlerControllerFuncs[battler] = PrintOakText_HowDisappointing;
-            return;
-        case STRINGID_DONTLEAVEBIRCH:
-            gBattlerControllerFuncs[battler] = PrintOakText_OakNoRunningFromATrainer;
-            return;
-        }
-    }
-
     gBattlerControllerFuncs[battler] = Controller_WaitForString;
     if (ShouldUpdateTvData(battler))
         BattleTv_SetDataBasedOnString(*stringId);
@@ -2718,7 +2690,6 @@ void BtlController_HandleHealthBarUpdate(enum BattlerId battler)
         SetBattleBarStruct(battler, gHealthboxSpriteIds[battler], maxHP, 0, hpVal);
         if (BattlerIsPlayer(battler)
          || IsControllerRecordedPartner(battler)
-         || IsControllerOakOldMan(battler)
          || IsControllerWally(battler))
             UpdateHpTextInHealthbox(gHealthboxSpriteIds[battler], HP_CURRENT, 0, maxHP);
         TestRunner_Battle_RecordHP(battler, curHP, 0);
@@ -3029,7 +3000,6 @@ void BtlController_HandleHidePartyStatusSummary(enum BattlerId battler)
 void BtlController_HandleBattleAnimation(enum BattlerId battler)
 {
     if (HasAnyBattleFlags(BATTLE_TYPE_SAFARI | BATTLE_TYPE_CATCH_TUTORIAL)
-        || IsControllerOakOldMan(battler)
         || !IsBattleSEPlaying(battler))
     {
         u8 animationId = gBattleResources->bufferA[battler][1];

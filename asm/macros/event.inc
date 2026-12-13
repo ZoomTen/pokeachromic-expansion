@@ -3013,8 +3013,6 @@
 	waitstate
 	.endm
 
-@ FRLG
-
 
 	@ Prints the provided message after playing the fanfare music (can only be MUS_LEVEL_UP or MUS_RG_OBTAIN_KEY_ITEM).
 	@ It then prints the message shown by using putitemaway.
@@ -3030,27 +3028,6 @@
 	.macro giveitem_msg msg:req, item:req, amount=1, fanfare=MUS_LEVEL_UP
 	additem \item, \amount
 	msgreceiveditem \msg, \item, \amount, \fanfare
-	.endm
-
-	@ Depends on the provided function. With the default argument, unlocks the specified entry in the Fame Checker.
-	.macro famechecker person:req, index:req, function=SetFlavorTextFlagFromSpecialVars
-	setvar VAR_0x8004, \person
-	setvar VAR_0x8005, \index
-	special \function
-	.endm
-
-	@ Sets the 'defeated' flag for all trainers in the specified gym.
-	.macro set_gym_trainers_frlg gym:req
-	setvar VAR_0x8008, \gym
-	call Common_EventScript_SetGymTrainers_Frlg
-	.endm
-
-	@ Prints a braille message, then waits for users input.
-	.macro braillemessage_wait text:req
-	setvar VAR_0x8006, 0
-	braillemessage \text
-	getbraillestringwidth \text
-	call EventScript_BrailleCursorWaitButton
 	.endm
 
 	@ Opens party menu to select up to a maximum team size for battle (outside of Frontier)

@@ -27,10 +27,6 @@ ProgrammableWaveData_7::
 	.incbin "sound/programmable_wave_samples/07.pcm"
 
     .align 2
-ProgrammableWaveData_8::
-	.incbin "sound/programmable_wave_samples/08.pcm"
-
-    .align 2
 ProgrammableWaveData_9::
 	.incbin "sound/programmable_wave_samples/09.pcm"
 

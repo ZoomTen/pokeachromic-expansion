@@ -127,16 +127,8 @@ static const u16 sRegionMapPlayerIcon_BrendanPal[] = INCGFX_U16("graphics/pokena
 static const u8 sRegionMapPlayerIcon_BrendanGfx[] = INCGFX_U8("graphics/pokenav/region_map/brendan_icon.png", ".4bpp");
 static const u16 sRegionMapPlayerIcon_MayPal[] = INCGFX_U16("graphics/pokenav/region_map/may_icon.png", ".gbapal");
 static const u8 sRegionMapPlayerIcon_MayGfx[] = INCGFX_U8("graphics/pokenav/region_map/may_icon.png", ".4bpp");
-static const u16 sRegionMapPlayerIcon_RedPal[] = INCGFX_U16("graphics/pokenav/region_map/red_icon.pal", ".gbapal");
-static const u8 sRegionMapPlayerIcon_RedGfx[] = INCGFX_U8("graphics/pokenav/region_map/red_icon.png", ".4bpp");
-static const u16 sRegionMapPlayerIcon_LeafPal[] = INCGFX_U16("graphics/pokenav/region_map/leaf_icon.pal", ".gbapal");
-static const u8 sRegionMapPlayerIcon_LeafGfx[] = INCGFX_U8("graphics/pokenav/region_map/leaf_icon.png", ".4bpp");
 
 #include "data/region_map/region_map_layout.h"
-#include "data/region_map/region_map_layout_kanto.h"
-#include "data/region_map/region_map_layout_sevii123.h"
-#include "data/region_map/region_map_layout_sevii45.h"
-#include "data/region_map/region_map_layout_sevii67.h"
 #include "data/region_map/region_map_entries.h"
 
 static const mapsec_u16_t sRegionMap_SpecialPlaceLocations[][2] =
@@ -297,34 +289,6 @@ static const u16 ALIGNED(4) sPokedexAreaMap_Pal[] = INCGFX_U16("graphics/pokedex
 static const u32 sPokedexAreaMap_Gfx[] = INCGFX_U32("graphics/pokedex/region_map.png", ".8bpp.smol", "-num_tiles 232 -Wnum_tiles");
 static const u32 sPokedexAreaMap_Tilemap[] = INCGFX_U32("graphics/pokedex/region_map.bin", ".smolTM");
 
-static const u16 ALIGNED(4) sPokedexAreaMapKanto_Pal[] = INCGFX_U16("graphics/pokedex/region_map_kanto.pal", ".gbapal");
-static const u32 sPokedexAreaMapKanto_Gfx[] = INCGFX_U32("graphics/pokedex/region_map_kanto.png", ".8bpp.smol");
-static const u32 sPokedexAreaMapKanto_Tilemap[] = INCGFX_U32("graphics/pokedex/region_map_kanto.bin", ".smolTM");
-static const u16 ALIGNED(4) sRegionMapKanto_Pal[] = INCGFX_U16("graphics/pokenav/region_map/map_kanto.pal", ".gbapal");
-static const u32 sRegionMapKanto_Gfx[] = INCGFX_U32("graphics/pokenav/region_map/map_kanto.png", ".8bpp.smol");
-static const u32 sRegionMapKanto_Tilemap[] = INCGFX_U32("graphics/pokenav/region_map/map_kanto.bin", ".smolTM");
-
-static const u16 ALIGNED(4) sPokedexAreaMapSevii123_Pal[] = INCGFX_U16("graphics/pokedex/region_map_sevii123.pal", ".gbapal");
-static const u32 sPokedexAreaMapSevii123_Gfx[] = INCGFX_U32("graphics/pokedex/region_map_sevii123.png", ".8bpp.smol");
-static const u32 sPokedexAreaMapSevii123_Tilemap[] = INCGFX_U32("graphics/pokedex/region_map_sevii123.bin", ".smolTM");
-static const u16 ALIGNED(4) sRegionMapSevii123_Pal[] = INCGFX_U16("graphics/pokenav/region_map/map_sevii_123.pal", ".gbapal");
-static const u32 sRegionMapSevii123_Gfx[] = INCGFX_U32("graphics/pokenav/region_map/map_sevii_123.png", ".8bpp.smol");
-static const u32 sRegionMapSevii123_Tilemap[] = INCGFX_U32("graphics/pokenav/region_map/map_sevii_123.bin", ".smolTM");
-
-static const u16 ALIGNED(4) sPokedexAreaMapSevii45_Pal[] = INCGFX_U16("graphics/pokedex/region_map_sevii45.pal", ".gbapal");
-static const u32 sPokedexAreaMapSevii45_Gfx[] = INCGFX_U32("graphics/pokedex/region_map_sevii45.png", ".8bpp.smol");
-static const u32 sPokedexAreaMapSevii45_Tilemap[] = INCGFX_U32("graphics/pokedex/region_map_sevii45.bin", ".smolTM");
-static const u16 ALIGNED(4) sRegionMapSevii45_Pal[] = INCGFX_U16("graphics/pokenav/region_map/map_sevii_45.pal", ".gbapal");
-static const u32 sRegionMapSevii45_Gfx[] = INCGFX_U32("graphics/pokenav/region_map/map_sevii_45.png", ".8bpp.smol");
-static const u32 sRegionMapSevii45_Tilemap[] = INCGFX_U32("graphics/pokenav/region_map/map_sevii_45.bin", ".smolTM");
-
-static const u16 ALIGNED(4) sPokedexAreaMapSevii67_Pal[] = INCGFX_U16("graphics/pokedex/region_map_sevii67.pal", ".gbapal");
-static const u32 sPokedexAreaMapSevii67_Gfx[] = INCGFX_U32("graphics/pokedex/region_map_sevii67.png", ".8bpp.smol");
-static const u32 sPokedexAreaMapSevii67_Tilemap[] = INCGFX_U32("graphics/pokedex/region_map_sevii67.bin", ".smolTM");
-static const u16 ALIGNED(4) sRegionMapSevii67_Pal[] = INCGFX_U16("graphics/pokenav/region_map/map_sevii_67.pal", ".gbapal");
-static const u32 sRegionMapSevii67_Gfx[] = INCGFX_U32("graphics/pokenav/region_map/map_sevii_67.png", ".8bpp.smol");
-static const u32 sRegionMapSevii67_Tilemap[] = INCGFX_U32("graphics/pokenav/region_map/map_sevii_67.bin", ".smolTM");
-
 const struct RegionMapInfo gRegionMapInfos[] =
 {
     [REGION_MAP_HOENN]    =
@@ -336,46 +300,6 @@ const struct RegionMapInfo gRegionMapInfos[] =
         .regionMapPalette = sRegionMapBg_Pal,
         .regionMapGfx = sRegionMapBg_GfxLZ,
         .regionMapTilemap = sRegionMapBg_TilemapLZ,
-    },
-    [REGION_MAP_KANTO]    =
-    {
-        .dexMapPalette = sPokedexAreaMapKanto_Pal,
-        .dexMapGfx = sPokedexAreaMapKanto_Gfx,
-        .dexMapTilemap = sPokedexAreaMapKanto_Tilemap,
-        .dexMapPaletteSize = sizeof(sPokedexAreaMapKanto_Pal),
-        .regionMapPalette = sRegionMapKanto_Pal,
-        .regionMapGfx = sRegionMapKanto_Gfx,
-        .regionMapTilemap = sRegionMapKanto_Tilemap,
-    },
-    [REGION_MAP_SEVII123] =
-    {
-        .dexMapPalette = sPokedexAreaMapSevii123_Pal,
-        .dexMapGfx = sPokedexAreaMapSevii123_Gfx,
-        .dexMapTilemap = sPokedexAreaMapSevii123_Tilemap,
-        .dexMapPaletteSize = sizeof(sPokedexAreaMapSevii123_Pal),
-        .regionMapPalette = sRegionMapSevii123_Pal,
-        .regionMapGfx = sRegionMapSevii123_Gfx,
-        .regionMapTilemap = sRegionMapSevii123_Tilemap,
-    },
-    [REGION_MAP_SEVII45]  =
-    {
-        .dexMapPalette = sPokedexAreaMapSevii45_Pal,
-        .dexMapGfx = sPokedexAreaMapSevii45_Gfx,
-        .dexMapTilemap = sPokedexAreaMapSevii45_Tilemap,
-        .dexMapPaletteSize = sizeof(sPokedexAreaMapSevii45_Pal),
-        .regionMapPalette = sRegionMapSevii45_Pal,
-        .regionMapGfx = sRegionMapSevii45_Gfx,
-        .regionMapTilemap = sRegionMapSevii45_Tilemap,
-    },
-    [REGION_MAP_SEVII67]  =
-    {
-        .dexMapPalette = sPokedexAreaMapSevii67_Pal,
-        .dexMapGfx = sPokedexAreaMapSevii67_Gfx,
-        .dexMapTilemap = sPokedexAreaMapSevii67_Tilemap,
-        .dexMapPaletteSize = sizeof(sPokedexAreaMapSevii67_Pal),
-        .regionMapPalette = sRegionMapSevii67_Pal,
-        .regionMapGfx = sRegionMapSevii67_Gfx,
-        .regionMapTilemap = sRegionMapSevii67_Tilemap,
     },
 };
 
@@ -1162,25 +1086,7 @@ void PokedexAreaScreen_UpdateRegionMapVariablesAndVideoRegs(s16 x, s16 y)
 
 enum RegionMapType GetRegionMapType(u32 mapSecId)
 {
-    switch (GetRegionForSectionId(mapSecId))
-    {
-    case REGION_KANTO:
-        switch (GetKantoSubregion(mapSecId))
-        {
-        case KANTO_SUBREGION_SEVII123:
-            return REGION_MAP_SEVII123;
-        case KANTO_SUBREGION_SEVII45:
-            return REGION_MAP_SEVII45;
-        case KANTO_SUBREGION_SEVII67:
-            return REGION_MAP_SEVII67;
-        case KANTO_SUBREGION_KANTO:
-        default:
-            return REGION_MAP_KANTO;
-        }
-    case REGION_HOENN:
-    default:
-        return REGION_MAP_HOENN;
-    }
+    return REGION_MAP_HOENN;
 }
 
 static mapsec_u16_t GetMapSecIdAt(u16 x, u16 y)
@@ -1192,25 +1098,7 @@ static mapsec_u16_t GetMapSecIdAt(u16 x, u16 y)
     y -= MAPCURSOR_Y_MIN;
     x -= MAPCURSOR_X_MIN;
 
-    switch (GetCurrentRegion())
-    {
-    case REGION_KANTO:
-        switch (GetKantoSubregion(gMapHeader.regionMapSectionId))
-        {
-        case KANTO_SUBREGION_SEVII123:
-                return sRegionMapSections_Sevii123[y][x];
-        case KANTO_SUBREGION_SEVII45:
-                return sRegionMapSections_Sevii45[y][x];
-        case KANTO_SUBREGION_SEVII67:
-                return sRegionMapSections_Sevii67[y][x];
-        case KANTO_SUBREGION_KANTO:
-        default:
-                return sRegionMapSections_Kanto[y][x];
-        }
-    case REGION_HOENN:
-    default:
-            return sRegionMap_MapSectionLayout[y][x];
-    }
+    return sRegionMap_MapSectionLayout[y][x];
 }
 
 static void InitMapBasedOnPlayerLocation(void)
@@ -1744,20 +1632,10 @@ void CreateRegionMapPlayerIcon(u16 tileTag, u16 paletteTag)
         sRegionMap->playerIconSprite = NULL;
         return;
     }
-    if (IS_FRLG && gSaveBlock2Ptr->playerGender == FEMALE)
-    {
-        sheet.data = sRegionMapPlayerIcon_LeafGfx;
-        palette.data = sRegionMapPlayerIcon_LeafPal;
-    }
-    else if (gSaveBlock2Ptr->playerGender == FEMALE)
+    if (gSaveBlock2Ptr->playerGender == FEMALE)
     {
         sheet.data = sRegionMapPlayerIcon_MayGfx;
         palette.data = sRegionMapPlayerIcon_MayPal;
-    }
-    else if (IS_FRLG)
-    {
-        sheet.data = sRegionMapPlayerIcon_RedGfx;
-        palette.data = sRegionMapPlayerIcon_RedPal;
     }
     LoadSpriteSheet(&sheet);
     LoadSpritePalette(&palette);
@@ -2218,106 +2096,6 @@ static const struct FlyLocation sFlyLocations[] =
         .regionMapType = REGION_MAP_HOENN,
         .mapsec = MAPSEC_EVER_GRANDE_CITY,
         .flag = FLAG_VISITED_EVER_GRANDE_CITY,
-    },
-    {
-        .regionMapType = REGION_MAP_KANTO,
-        .mapsec = MAPSEC_PALLET_TOWN,
-        .flag = FLAG_WORLD_MAP_PALLET_TOWN,
-    },
-    {
-        .regionMapType = REGION_MAP_KANTO,
-        .mapsec = MAPSEC_VIRIDIAN_CITY,
-        .flag = FLAG_WORLD_MAP_VIRIDIAN_CITY,
-    },
-    {
-        .regionMapType = REGION_MAP_KANTO,
-        .mapsec = MAPSEC_PEWTER_CITY,
-        .flag = FLAG_WORLD_MAP_PEWTER_CITY,
-    },
-    {
-        .regionMapType = REGION_MAP_KANTO,
-        .mapsec = MAPSEC_CERULEAN_CITY,
-        .flag = FLAG_WORLD_MAP_CERULEAN_CITY,
-    },
-    {
-        .regionMapType = REGION_MAP_KANTO,
-        .mapsec = MAPSEC_LAVENDER_TOWN,
-        .flag = FLAG_WORLD_MAP_LAVENDER_TOWN,
-    },
-    {
-        .regionMapType = REGION_MAP_KANTO,
-        .mapsec = MAPSEC_VERMILION_CITY,
-        .flag = FLAG_WORLD_MAP_VERMILION_CITY,
-    },
-    {
-        .regionMapType = REGION_MAP_KANTO,
-        .mapsec = MAPSEC_CELADON_CITY,
-        .flag = FLAG_WORLD_MAP_CELADON_CITY,
-    },
-    {
-        .regionMapType = REGION_MAP_KANTO,
-        .mapsec = MAPSEC_FUCHSIA_CITY,
-        .flag = FLAG_WORLD_MAP_FUCHSIA_CITY,
-    },
-    {
-        .regionMapType = REGION_MAP_KANTO,
-        .mapsec = MAPSEC_CINNABAR_ISLAND,
-        .flag = FLAG_WORLD_MAP_CINNABAR_ISLAND,
-    },
-    {
-        .regionMapType = REGION_MAP_KANTO,
-        .mapsec = MAPSEC_INDIGO_PLATEAU,
-        .flag = FLAG_WORLD_MAP_INDIGO_PLATEAU_EXTERIOR,
-    },
-    {
-        .regionMapType = REGION_MAP_KANTO,
-        .mapsec = MAPSEC_SAFFRON_CITY,
-        .flag = FLAG_WORLD_MAP_SAFFRON_CITY,
-    },
-    {
-        .regionMapType = REGION_MAP_SEVII123,
-        .mapsec = MAPSEC_ONE_ISLAND,
-        .flag = FLAG_WORLD_MAP_ONE_ISLAND,
-    },
-    {
-        .regionMapType = REGION_MAP_SEVII123,
-        .mapsec = MAPSEC_TWO_ISLAND,
-        .flag = FLAG_WORLD_MAP_TWO_ISLAND,
-    },
-    {
-        .regionMapType = REGION_MAP_SEVII123,
-        .mapsec = MAPSEC_THREE_ISLAND,
-        .flag = FLAG_WORLD_MAP_THREE_ISLAND,
-    },
-    {
-        .regionMapType = REGION_MAP_SEVII45,
-        .mapsec = MAPSEC_FOUR_ISLAND,
-        .flag = FLAG_WORLD_MAP_FOUR_ISLAND,
-    },
-    {
-        .regionMapType = REGION_MAP_SEVII45,
-        .mapsec = MAPSEC_FIVE_ISLAND,
-        .flag = FLAG_WORLD_MAP_FIVE_ISLAND,
-    },
-    {
-        .regionMapType = REGION_MAP_SEVII67,
-        .mapsec = MAPSEC_SEVEN_ISLAND,
-        .flag = FLAG_WORLD_MAP_SEVEN_ISLAND,
-    },
-    {
-        .regionMapType = REGION_MAP_SEVII67,
-        .mapsec = MAPSEC_SIX_ISLAND,
-        .flag = FLAG_WORLD_MAP_SIX_ISLAND,
-    },
-    {
-        .regionMapType = REGION_MAP_KANTO,
-        .mapsec = MAPSEC_ROUTE_4_POKECENTER,
-        .flag = FLAG_WORLD_MAP_ROUTE4_POKEMON_CENTER_1F,
-    },
-    {
-        .regionMapType = REGION_MAP_KANTO,
-        .mapsec = MAPSEC_ROUTE_10_POKECENTER,
-        .flag = FLAG_WORLD_MAP_ROUTE10_POKEMON_CENTER_1F,
     },
 };
 

@@ -5,7 +5,6 @@
 #include "clock.h"
 #include "coins.h"
 #include "credits.h"
-#include "credits_frlg.h"
 #include "data.h"
 #include "daycare.h"
 #include "debug.h"
@@ -395,7 +394,6 @@ extern const u8 DebugScript_ZeroDaycareMons[];
 
 extern const u8 Debug_ShowFieldMessageStringVar4[];
 extern const u8 Debug_CheatStart[];
-extern const u8 Debug_CheatStartFrlg[];
 extern const u8 Debug_HatchAnEgg[];
 extern const u8 PlayersHouse_2F_EventScript_SetWallClock[];
 extern const u8 PlayersHouse_2F_EventScript_CheckWallClock[];
@@ -2026,10 +2024,7 @@ static void DebugAction_Util_CheatStart(u8 taskId)
         RtcInitLocalTimeOffset(0, 0);
 
     InitTimeBasedEvents();
-    if (IS_FRLG)
-        Debug_DestroyMenu_Full_Script(taskId, Debug_CheatStartFrlg);
-    else
-        Debug_DestroyMenu_Full_Script(taskId, Debug_CheatStart);
+    Debug_DestroyMenu_Full_Script(taskId, Debug_CheatStart);
 }
 
 void BufferExpansionVersion(struct ScriptContext *ctx)
@@ -4188,81 +4183,20 @@ static void DebugAction_DestroyFollowerNPC(u8 taskId)
     X(MUS_VS_RIVAL)                 \
     X(MUS_VS_ELITE_FOUR)            \
     X(MUS_VS_AQUA_MAGMA_LEADER)     \
-    X(MUS_RG_FOLLOW_ME)             \
     X(MUS_RG_GAME_CORNER)           \
-    X(MUS_RG_ROCKET_HIDEOUT)        \
-    X(MUS_RG_GYM)                   \
-    X(MUS_RG_JIGGLYPUFF)            \
-    X(MUS_RG_INTRO_FIGHT)           \
-    X(MUS_RG_TITLE)                 \
-    X(MUS_RG_CINNABAR)              \
-    X(MUS_RG_LAVENDER)              \
-    X(MUS_RG_HEAL)                  \
-    X(MUS_RG_CYCLING)               \
-    X(MUS_RG_ENCOUNTER_ROCKET)      \
-    X(MUS_RG_ENCOUNTER_GIRL)        \
-    X(MUS_RG_ENCOUNTER_BOY)         \
-    X(MUS_RG_HALL_OF_FAME)          \
-    X(MUS_RG_VIRIDIAN_FOREST)       \
-    X(MUS_RG_MT_MOON)               \
-    X(MUS_RG_POKE_MANSION)          \
-    X(MUS_RG_CREDITS)               \
-    X(MUS_RG_ROUTE1)                \
-    X(MUS_RG_ROUTE24)               \
-    X(MUS_RG_ROUTE3)                \
-    X(MUS_RG_ROUTE11)               \
-    X(MUS_RG_VICTORY_ROAD)          \
-    X(MUS_RG_VS_GYM_LEADER)         \
-    X(MUS_RG_VS_TRAINER)            \
-    X(MUS_RG_VS_WILD)               \
-    X(MUS_RG_VS_CHAMPION)           \
-    X(MUS_RG_PALLET)                \
-    X(MUS_RG_OAK_LAB)               \
-    X(MUS_RG_OAK)                   \
-    X(MUS_RG_POKE_CENTER)           \
-    X(MUS_RG_SS_ANNE)               \
-    X(MUS_RG_SURF)                  \
-    X(MUS_RG_POKE_TOWER)            \
-    X(MUS_RG_SILPH)                 \
-    X(MUS_RG_FUCHSIA)               \
-    X(MUS_RG_CELADON)               \
-    X(MUS_RG_VICTORY_TRAINER)       \
     X(MUS_RG_VICTORY_WILD)          \
-    X(MUS_RG_VICTORY_GYM_LEADER)    \
-    X(MUS_RG_VERMILLION)            \
-    X(MUS_RG_PEWTER)                \
-    X(MUS_RG_ENCOUNTER_RIVAL)       \
-    X(MUS_RG_RIVAL_EXIT)            \
     X(MUS_RG_DEX_RATING)            \
     X(MUS_RG_OBTAIN_KEY_ITEM)       \
     X(MUS_RG_CAUGHT_INTRO)          \
-    X(MUS_RG_PHOTO)                 \
-    X(MUS_RG_GAME_FREAK)            \
-    X(MUS_RG_CAUGHT)                \
-    X(MUS_RG_NEW_GAME_INSTRUCT)     \
-    X(MUS_RG_NEW_GAME_INTRO)        \
-    X(MUS_RG_NEW_GAME_EXIT)         \
     X(MUS_RG_POKE_JUMP)             \
-    X(MUS_RG_UNION_ROOM)            \
-    X(MUS_RG_NET_CENTER)            \
     X(MUS_RG_MYSTERY_GIFT)          \
     X(MUS_RG_BERRY_PICK)            \
     X(MUS_RG_SEVII_CAVE)            \
-    X(MUS_RG_TEACHY_TV_SHOW)        \
     X(MUS_RG_SEVII_ROUTE)           \
-    X(MUS_RG_SEVII_DUNGEON)         \
-    X(MUS_RG_SEVII_123)             \
-    X(MUS_RG_SEVII_45)              \
-    X(MUS_RG_SEVII_67)              \
     X(MUS_RG_POKE_FLUTE)            \
     X(MUS_RG_VS_DEOXYS)             \
-    X(MUS_RG_VS_MEWTWO)             \
     X(MUS_RG_VS_LEGEND)             \
-    X(MUS_RG_ENCOUNTER_GYM_LEADER)  \
-    X(MUS_RG_ENCOUNTER_DEOXYS)      \
-    X(MUS_RG_TRAINER_TOWER)         \
-    X(MUS_RG_SLOW_PALLET)           \
-    X(MUS_RG_TEACHY_TV_MENU)
+    X(MUS_RG_ENCOUNTER_DEOXYS)
 
 #define SOUND_LIST_SE               \
     X(SE_USE_ITEM)                  \
@@ -4512,18 +4446,11 @@ static void DebugAction_DestroyFollowerNPC(u8 taskId)
     X(SE_M_STAT_DECREASE)           \
     X(SE_M_HAZE)                    \
     X(SE_M_HYPER_BEAM2)             \
-    X(SE_RG_DOOR)                   \
     X(SE_RG_CARD_FLIP)              \
     X(SE_RG_CARD_FLIPPING)          \
     X(SE_RG_CARD_OPEN)              \
     X(SE_RG_BAG_CURSOR)             \
-    X(SE_RG_BAG_POCKET)             \
     X(SE_RG_BALL_CLICK)             \
-    X(SE_RG_SHOP)                   \
-    X(SE_RG_SS_ANNE_HORN)           \
-    X(SE_RG_HELP_OPEN)              \
-    X(SE_RG_HELP_CLOSE)             \
-    X(SE_RG_HELP_ERROR)             \
     X(SE_RG_DEOXYS_MOVE)            \
     X(SE_RG_POKE_JUMP_SUCCESS)      \
     X(SE_RG_POKE_JUMP_FAILURE)      \

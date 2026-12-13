@@ -46,12 +46,6 @@
 #define VAR_OBJ_GFX_ID_E           0x401E
 #define VAR_OBJ_GFX_ID_F           0x401F
 
-#if IS_FRLG
-
-#include "constants/vars_frlg.h"
-
-#else
-
 // general purpose vars
 #define VAR_RECYCLE_GOODS                                0x4020
 #define VAR_REPEL_STEP_COUNT                             0x4021
@@ -315,8 +309,6 @@
 #define VAR_MAP_SCENE_POKEMON_LEAGUE                         0
 #define VAR_MAP_SCENE_TRAINER_TOWER                          0
 #define VAR_MAP_SCENE_POKEMON_CENTER_TEALA                   0
-
-#endif
 
 #define SPECIAL_VARS_START            0x8000
 // special vars

@@ -4656,8 +4656,6 @@ enum Species NationalPokedexNumToSpecies(enum NationalDexOrder nationalNum)
 
 u32 NationalToRegionalOrder(enum NationalDexOrder nationalNum)
 {
-    if (IS_FRLG)
-        return NationalToKantoOrder(nationalNum);
     return NationalToHoennOrder(nationalNum);
 }
 
@@ -4708,8 +4706,6 @@ enum NationalDexOrder SpeciesToNationalPokedexNum(enum Species species)
 
 u32 SpeciesToRegionalPokedexNum(enum Species species)
 {
-    if (IS_FRLG)
-        return SpeciesToKantoPokedexNum(species);
     return SpeciesToHoennPokedexNum(species);
 }
 
@@ -4729,8 +4725,6 @@ enum HoennDexOrder SpeciesToHoennPokedexNum(enum Species species)
 
 enum NationalDexOrder RegionalToNationalOrder(u32 regionalNum)
 {
-    if (IS_FRLG)
-        return KantoToNationalOrder(regionalNum);
     return HoennToNationalOrder(regionalNum);
 }
 
@@ -5058,17 +5052,15 @@ u16 SpeciesToPokedexNum(enum Species species)
     }
     else
     {
-        species = SpeciesToRegionalPokedexNum(species);
-        if (species <= REGIONAL_DEX_COUNT)
-            return species;
+        u32 regionalNum = SpeciesToRegionalPokedexNum(species);
+        if (regionalNum <= REGIONAL_DEX_COUNT)
+            return regionalNum;
         return 0xFFFF;
     }
 }
 
 bool32 IsSpeciesInRegionalDex(enum Species species)
 {
-    if (IS_FRLG)
-        return IsSpeciesInKantoDex(species);
     return IsSpeciesInHoennDex(species);
 }
 
@@ -5147,11 +5139,6 @@ u16 GetBattleBGM(void)
             return MUS_VS_RIVAL;
         case TRAINER_CLASS_ELITE_FOUR:
             return MUS_VS_ELITE_FOUR;
-        case TRAINER_CLASS_CHAMPION_FRLG:
-            return MUS_RG_VS_CHAMPION;
-        case TRAINER_CLASS_LEADER_FRLG:
-        case TRAINER_CLASS_ELITE_FOUR_FRLG:
-            return MUS_RG_VS_GYM_LEADER;
         case TRAINER_CLASS_SALON_MAIDEN:
         case TRAINER_CLASS_DOME_ACE:
         case TRAINER_CLASS_PALACE_MAVEN:
@@ -5161,18 +5148,12 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_PYRAMID_KING:
             return MUS_VS_FRONTIER_BRAIN;
         default:
-            if (GetCurrentRegion() == REGION_KANTO)
-                return MUS_RG_VS_TRAINER;
-            else
-                return MUS_VS_TRAINER;
+            return MUS_VS_TRAINER;
         }
     }
     else
     {
-        if (GetCurrentRegion() == REGION_KANTO)
-            return MUS_RG_VS_WILD;
-        else
-            return MUS_VS_WILD;
+        return MUS_VS_WILD;
     }
 }
 
@@ -5662,9 +5643,9 @@ enum TrainerPicID FacilityClassToPicIndex(u16 facilityClass)
 enum TrainerPicID PlayerGenderToFrontTrainerPicId(enum Gender playerGender)
 {
     if (playerGender != MALE)
-        return FacilityClassToPicIndex(IS_FRLG ? FACILITY_CLASS_LEAF : FACILITY_CLASS_MAY);
+        return FacilityClassToPicIndex(FACILITY_CLASS_MAY);
     else
-        return FacilityClassToPicIndex(IS_FRLG ? FACILITY_CLASS_RED : FACILITY_CLASS_BRENDAN);
+        return FacilityClassToPicIndex(FACILITY_CLASS_BRENDAN);
 }
 
 void HandleSetPokedexFlag(enum NationalDexOrder nationalNum, u8 caseId, u32 personality)

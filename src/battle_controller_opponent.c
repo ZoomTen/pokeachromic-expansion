@@ -39,7 +39,6 @@
 #include "constants/songs.h"
 #include "constants/trainers.h"
 #include "trainer_hill.h"
-#include "trainer_tower.h"
 #include "test_runner.h"
 #include "test/battle.h"
 
@@ -315,10 +314,6 @@ static u32 OpponentGetTrainerPicId(enum BattlerId battlerId)
     if (HasAnyBattleFlags(BATTLE_TYPE_SECRET_BASE))
     {
         trainerPicId = GetSecretBaseTrainerPicIndex();
-    }
-    else if (HasAnyBattleFlags(BATTLE_TYPE_TRAINER_TOWER) && gMapHeader.regionMapSectionId == MAPSEC_TRAINER_TOWER_2)
-    {
-        trainerPicId = GetTrainerTowerTrainerFrontSpriteId();
     }
     else if (HasAnyBattleFlags(BATTLE_TYPE_TRAINER_HILL))
     {

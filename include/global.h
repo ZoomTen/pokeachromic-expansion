@@ -22,7 +22,6 @@
 #include "constants/pokemon.h"
 #include "constants/easy_chat.h"
 #include "constants/trainer_hill.h"
-#include "constants/trainer_tower.h"
 #include "constants/items.h"
 #include "constants/moves.h"
 #include "config/save.h"
@@ -1227,14 +1226,6 @@ struct SaveBlock1
     /*0x3???*/ struct TrainerHillSave trainerHill;
 #endif //FREE_TRAINER_HILL
     /*0x3???*/ struct WaldaPhrase waldaPhrase;
-#if FREE_TRAINER_TOWER == FALSE && IS_FRLG
-    u32 towerChallengeId;
-    struct TrainerTower trainerTower[NUM_TOWER_CHALLENGE_TYPES];
-#endif //FREE_TRAINER_TOWER
-#if IS_FRLG
-    u8 rivalName[PLAYER_NAME_LENGTH + 1];
-    struct DaycareMon route5DayCareMon;
-#endif
     // sizeof: 0x3???
 };
 

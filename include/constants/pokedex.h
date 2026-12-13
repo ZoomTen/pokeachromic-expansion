@@ -1526,7 +1526,7 @@ enum KantoDexOrder
     KANTO_DEX_COUNT
 };
 
-#define REGIONAL_DEX_COUNT (IS_FRLG ? KANTO_DEX_COUNT : HOENN_DEX_COUNT)
+#define REGIONAL_DEX_COUNT HOENN_DEX_COUNT
 
 #define DECAGRAMS_IN_POUND             453592
 #define CM_PER_INCH                    2.54
